@@ -1,18 +1,20 @@
-publishing smoke-js-web-4061-1272.hang (fake camera, vite) to https://cdn.moq.dev/anon
+publishing smoke-js-web-4055-5647.hang (fake camera, vite) to https://cdn.moq.dev/anon
 [page] negotiated protocol: moq-lite-06
 [page] announced: prefix=
 [page] announce: prefix=
+[page] announced: broadcast=alluno/host/a877a31a-34ee-47d5-9d77-76277d210974 active=true
 [page] announced: broadcast=sp-blume-town-test active=true
-[page] announce: broadcast=smoke-js-web-4061-1272.hang active=true
-[page] track info: broadcast=smoke-js-web-4061-1272.hang track=catalog.json
-[page] track info: broadcast=smoke-js-web-4061-1272.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4061-1272.hang track=catalog.json
-[page] track info: broadcast=smoke-js-web-4061-1272.hang track=video
-[page] track info: broadcast=smoke-js-web-4061-1272.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4061-1272.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4061-1272.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4061-1272.hang track=video
-[page] publish error: broadcast=smoke-js-web-4061-1272.hang track=video error=remote error: 1
+[page] announced: broadcast=vs-3739fc5b58ca6bb1c05f2ca0a0789a73 active=true
+[page] announce: broadcast=smoke-js-web-4055-5647.hang active=true
+[page] track info: broadcast=smoke-js-web-4055-5647.hang track=catalog.json
+[page] track info: broadcast=smoke-js-web-4055-5647.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4055-5647.hang track=catalog.json
+[page] track info: broadcast=smoke-js-web-4055-5647.hang track=video
+[page] track info: broadcast=smoke-js-web-4055-5647.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4055-5647.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4055-5647.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4055-5647.hang track=video
+[page] publish error: broadcast=smoke-js-web-4055-5647.hang track=video error=remote error: 1
 [page] datagram send stopped: sub=1 error=remote error: 1
-[page] publish error: broadcast=smoke-js-web-4061-1272.hang track=catalog.json error=The stream was aborted by the remote server
+[page] publish error: broadcast=smoke-js-web-4055-5647.hang track=catalog.json error=The stream was aborted by the remote server
 [page] datagram send stopped: sub=0 error=The stream was aborted by the remote server
