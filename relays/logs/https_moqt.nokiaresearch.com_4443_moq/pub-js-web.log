@@ -1,13 +1,13 @@
-publishing smoke-js-web-4055-13204.hang (fake camera, vite) to https://moqt.nokiaresearch.com:4443/moq
+publishing smoke-js-web-4085-11314.hang (fake camera, vite) to https://moqt.nokiaresearch.com:4443/moq
 [page] negotiated protocol: moqt-22
 [page] subscribe_namespace written: requestId=2
 [page] announced: broadcast=moq-test-00 active=true
 [page] announced: broadcast=video active=true
 [page] announced: broadcast=simulcast active=true
 [page] announced: broadcast=demo active=true
-[page] publish ok: broadcast=smoke-js-web-4055-13204.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4055-13204.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4055-13204.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4055-13204.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4055-13204.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4055-13204.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4085-11314.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4085-11314.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4085-11314.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4085-11314.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4085-11314.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4085-11314.hang track=video
