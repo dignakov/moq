@@ -1,6 +1,6 @@
-publishing smoke-js-web-4181-15323.hang (fake camera, vite) to https://draft-18-interop.cloudflare.mediaoverquic.com:443/moq
+publishing smoke-js-web-4330-16387.hang (fake camera, vite) to https://draft-18-interop.cloudflare.mediaoverquic.com:443/moq
 [page] negotiated protocol: moqt-18
 [page] subscribe_namespace written: requestId=2
-[page] announced: broadcast=smoke-js-web-4181-15323.hang active=true
-[page] publish ok: broadcast=smoke-js-web-4181-15323.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4181-15323.hang track=video
+[page] announced: broadcast=smoke-js-web-4330-16387.hang active=true
+[page] publish ok: broadcast=smoke-js-web-4330-16387.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4330-16387.hang track=video
