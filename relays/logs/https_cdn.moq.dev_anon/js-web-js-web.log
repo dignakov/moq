@@ -9,12 +9,13 @@
 [page] announced: broadcast=moq-radio/test/my-music-dev/tags/vg active=true
 [page] announced: broadcast=moq-radio/test/my-music-dev/tags/vocaloid active=true
 [page] announced: broadcast=moq-radio/test/my-music-dev/tags/xenoblade active=true
+[page] announced: broadcast=sc-51071bc4b6bd6397704b2c28ace798dd active=true
 [page] announced: broadcast=sp-blume-town-test active=true
-[page] announced: broadcast=smoke-js-web-4330-20277.hang active=true
-[page] subscribe start: id=0 broadcast=smoke-js-web-4330-20277.hang track=catalog.json
-[page] subscribe ok: id=0 broadcast=smoke-js-web-4330-20277.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4330-20277.hang {video: Object, clock: Object}
-[page] subscribe start: id=1 broadcast=smoke-js-web-4330-20277.hang track=video
-[page] subscribe ok: id=1 broadcast=smoke-js-web-4330-20277.hang track=video
-[page] subscribe update: id=1 broadcast=smoke-js-web-4330-20277.hang track=video
-decoded 2 frames from smoke-js-web-4330-20277.hang (vite)
+[page] announced: broadcast=smoke-js-web-4327-25658.hang active=true
+[page] subscribe start: id=0 broadcast=smoke-js-web-4327-25658.hang track=catalog.json
+[page] subscribe ok: id=0 broadcast=smoke-js-web-4327-25658.hang track=catalog.json
+[page] received catalog hang smoke-js-web-4327-25658.hang {video: Object, clock: Object}
+[page] subscribe start: id=1 broadcast=smoke-js-web-4327-25658.hang track=video
+[page] subscribe ok: id=1 broadcast=smoke-js-web-4327-25658.hang track=video
+[page] subscribe update: id=1 broadcast=smoke-js-web-4327-25658.hang track=video
+decoded 1 frames from smoke-js-web-4327-25658.hang (vite)

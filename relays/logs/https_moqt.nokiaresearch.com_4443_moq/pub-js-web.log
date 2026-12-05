@@ -1,6 +1,4 @@
-publishing smoke-js-web-4330-13202.hang (fake camera, vite) to https://moqt.nokiaresearch.com:4443/moq
-[page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.
-[page] connection error: AggregateError: All promises were rejected
+publishing smoke-js-web-4327-11631.hang (fake camera, vite) to https://moqt.nokiaresearch.com:4443/moq
 [page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.
 [page] connection error: AggregateError: All promises were rejected
 [page] Failed to establish a connection to https://moqt.nokiaresearch.com:4443/moq: net::ERR_CONNECTION_REFUSED.

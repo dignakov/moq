@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-04T16:44:35Z",
-    "run_url": "https://github.com/dignakov/moq/actions/runs/47377323691",
+    "generated": "2026-12-05T16:55:00Z",
+    "run_url": "https://github.com/dignakov/moq/actions/runs/47543604251",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -20,11 +20,11 @@
         "total": 6
       },
       "https://lminiero.it:9000": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 3,
+        "passed": 6,
         "total": 6
       },
       "moqt://lminiero.it:9000": {
@@ -247,6 +247,14 @@
         "ok": false,
         "versions": [
           "moq-transport-22"
+        ],
+        "passed": 0,
+        "total": 6
+      },
+      "https://relay.moqt.research.skyway.io:443": {
+        "ok": false,
+        "versions": [
+          "moq-transport-18"
         ],
         "passed": 0,
         "total": 6
