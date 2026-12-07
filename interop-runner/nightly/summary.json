@@ -12,30 +12,6 @@
       "negotiated_versions": []
     },
     {
-      "client": "moqx",
-      "relay": "moq-dev-rs",
-      "version": "draft-18",
-      "classification": "at",
-      "mode": "docker",
-      "target": "moq-interop-relay:local",
-      "status": "pass",
-      "exit_code": 0,
-      "negotiated_versions": [
-        "draft-18"
-      ]
-    },
-    {
-      "client": "xquic-draft-18",
-      "relay": "moq-dev-rs",
-      "version": "draft-18",
-      "classification": "at",
-      "mode": "docker",
-      "target": "moq-interop-relay:local",
-      "status": "fail",
-      "exit_code": 2,
-      "negotiated_versions": []
-    },
-    {
       "client": "moq5",
       "relay": "moq-dev-rs",
       "version": "draft-18",
@@ -66,10 +42,12 @@
       "target": "moq-interop-relay:local",
       "status": "pass",
       "exit_code": 0,
-      "negotiated_versions": []
+      "negotiated_versions": [
+        "draft-18"
+      ]
     },
     {
-      "client": "quic-zig",
+      "client": "moq-wasm",
       "relay": "moq-dev-rs",
       "version": "draft-18",
       "classification": "at",
@@ -77,9 +55,7 @@
       "target": "moq-interop-relay:local",
       "status": "pass",
       "exit_code": 0,
-      "negotiated_versions": [
-        "draft-22"
-      ]
+      "negotiated_versions": []
     },
     {
       "client": "aiomoqt",
@@ -139,6 +115,17 @@
       "negotiated_versions": []
     },
     {
+      "client": "moq-mbt",
+      "relay": "moq-dev-rs",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker",
+      "target": "moq-interop-relay:local",
+      "status": "fail",
+      "exit_code": 2,
+      "negotiated_versions": []
+    },
+    {
       "client": "moqlivemock",
       "relay": "moq-dev-rs",
       "version": "draft-22",
@@ -148,6 +135,19 @@
       "status": "pass",
       "exit_code": 0,
       "negotiated_versions": []
+    },
+    {
+      "client": "moqx",
+      "relay": "moq-dev-rs",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker",
+      "target": "moq-interop-relay:local",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": [
+        "draft-22"
+      ]
     },
     {
       "client": "moxygen",
@@ -171,7 +171,61 @@
       "target": "moq-interop-relay:local",
       "status": "pass",
       "exit_code": 0,
-      "negotiated_versions": []
+      "negotiated_versions": [
+        "draft-22"
+      ]
+    },
+    {
+      "client": "stitcher-moq-media",
+      "relay": "moq-dev-rs",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker",
+      "target": "moq-interop-relay:local",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": [
+        "draft-22"
+      ]
+    },
+    {
+      "client": "moq-net-media-ts",
+      "relay": "moq-dev-rs",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker",
+      "target": "moq-interop-relay:local",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": [
+        "draft-22"
+      ]
+    },
+    {
+      "client": "xquic-client",
+      "relay": "moq-dev-rs",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker",
+      "target": "moq-interop-relay:local",
+      "status": "fail",
+      "exit_code": 2,
+      "negotiated_versions": [
+        "draft-22"
+      ]
+    },
+    {
+      "client": "quic-zig",
+      "relay": "moq-dev-rs",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker",
+      "target": "moq-interop-relay:local",
+      "status": "fail",
+      "exit_code": 2,
+      "negotiated_versions": [
+        "draft-22"
+      ]
     },
     {
       "client": "moq-dev-js",
@@ -186,33 +240,22 @@
     },
     {
       "client": "moq-dev-js",
-      "relay": "quiche-moq",
+      "relay": "moq-wasm",
       "version": "draft-18",
       "classification": "at",
-      "mode": "docker",
-      "target": "ghcr.io/englishm/moq-interop-runner-quiche-moq-relay:latest",
-      "status": "pass",
-      "exit_code": 0,
-      "negotiated_versions": []
-    },
-    {
-      "client": "moq-dev-js",
-      "relay": "xquic-draft-18",
-      "version": "draft-18",
-      "classification": "at",
-      "mode": "docker",
-      "target": "ghcr.io/englishm/moq-interop-runner-xquic-moq-relay-draft-18:latest",
+      "mode": "docker-quic",
+      "target": "ghcr.io/nttcom/moq-wasm/interop-relay:latest",
       "status": "fail",
       "exit_code": 2,
       "negotiated_versions": []
     },
     {
       "client": "moq-dev-js",
-      "relay": "quic-zig",
+      "relay": "moq-wasm",
       "version": "draft-18",
       "classification": "at",
-      "mode": "docker",
-      "target": "ghcr.io/endel/quic-zig-moq-relay:latest",
+      "mode": "docker-webtransport",
+      "target": "ghcr.io/nttcom/moq-wasm/interop-relay:latest",
       "status": "pass",
       "exit_code": 0,
       "negotiated_versions": []
@@ -230,35 +273,24 @@
     },
     {
       "client": "moq-dev-rs",
-      "relay": "quiche-moq",
+      "relay": "moq-wasm",
       "version": "draft-18",
       "classification": "at",
-      "mode": "docker",
-      "target": "ghcr.io/englishm/moq-interop-runner-quiche-moq-relay:latest",
+      "mode": "docker-quic",
+      "target": "ghcr.io/nttcom/moq-wasm/interop-relay:latest",
       "status": "pass",
       "exit_code": 0,
       "negotiated_versions": []
     },
     {
       "client": "moq-dev-rs",
-      "relay": "xquic-draft-18",
+      "relay": "moq-wasm",
       "version": "draft-18",
       "classification": "at",
-      "mode": "docker",
-      "target": "ghcr.io/englishm/moq-interop-runner-xquic-moq-relay-draft-18:latest",
-      "status": "fail",
-      "exit_code": 2,
-      "negotiated_versions": []
-    },
-    {
-      "client": "moq-dev-rs",
-      "relay": "quic-zig",
-      "version": "draft-18",
-      "classification": "at",
-      "mode": "docker",
-      "target": "ghcr.io/endel/quic-zig-moq-relay:latest",
-      "status": "fail",
-      "exit_code": 2,
+      "mode": "docker-webtransport",
+      "target": "ghcr.io/nttcom/moq-wasm/interop-relay:latest",
+      "status": "pass",
+      "exit_code": 0,
       "negotiated_versions": []
     },
     {
@@ -295,6 +327,61 @@
       "negotiated_versions": []
     },
     {
+      "client": "moq-dev-js",
+      "relay": "quiche-moq",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker",
+      "target": "ghcr.io/englishm/moq-interop-runner-quiche-moq-relay:latest",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": []
+    },
+    {
+      "client": "moq-dev-js",
+      "relay": "xquic-relay",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker-quic",
+      "target": "ghcr.io/englishm/moq-interop-runner-xquic-relay:latest",
+      "status": "fail",
+      "exit_code": 2,
+      "negotiated_versions": []
+    },
+    {
+      "client": "moq-dev-js",
+      "relay": "xquic-relay",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker-webtransport",
+      "target": "ghcr.io/englishm/moq-interop-runner-xquic-relay:latest",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": []
+    },
+    {
+      "client": "moq-dev-js",
+      "relay": "quic-zig",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker-quic",
+      "target": "ghcr.io/endel/quic-zig-moq-relay:latest",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": []
+    },
+    {
+      "client": "moq-dev-js",
+      "relay": "quic-zig",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker-webtransport",
+      "target": "ghcr.io/endel/quic-zig-moq-relay:latest",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": []
+    },
+    {
       "client": "moq-dev-rs",
       "relay": "imquic",
       "version": "draft-22",
@@ -323,11 +410,66 @@
       "classification": "ahead",
       "mode": "docker",
       "target": "ghcr.io/eyevinn/mlmrel:latest",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": []
+    },
+    {
+      "client": "moq-dev-rs",
+      "relay": "quiche-moq",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker",
+      "target": "ghcr.io/englishm/moq-interop-runner-quiche-moq-relay:latest",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": []
+    },
+    {
+      "client": "moq-dev-rs",
+      "relay": "xquic-relay",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker-quic",
+      "target": "ghcr.io/englishm/moq-interop-runner-xquic-relay:latest",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": []
+    },
+    {
+      "client": "moq-dev-rs",
+      "relay": "xquic-relay",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker-webtransport",
+      "target": "ghcr.io/englishm/moq-interop-runner-xquic-relay:latest",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": []
+    },
+    {
+      "client": "moq-dev-rs",
+      "relay": "quic-zig",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker-quic",
+      "target": "ghcr.io/endel/quic-zig-moq-relay:latest",
+      "status": "pass",
+      "exit_code": 0,
+      "negotiated_versions": []
+    },
+    {
+      "client": "moq-dev-rs",
+      "relay": "quic-zig",
+      "version": "draft-22",
+      "classification": "ahead",
+      "mode": "docker-webtransport",
+      "target": "ghcr.io/endel/quic-zig-moq-relay:latest",
       "status": "pass",
       "exit_code": 0,
       "negotiated_versions": []
     }
   ],
   "target_version": "draft-18",
-  "timestamp": "2026-11-11T15:59:38Z"
+  "timestamp": "2026-12-07T17:28:30Z"
 }
