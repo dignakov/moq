@@ -1,14 +1,14 @@
 https://cdn.moq.dev:443 connected via WebTransport
 https://cdn.moq.dev:443 negotiated ALPN: moq-lite-06
 connected version=moq-lite-06
-announced: prefix=smoke-rust-4382-17374.hang
+announced: prefix=smoke-rust-4230-31027.hang
 announce: prefix=
-announced: broadcast=smoke-rust-4382-17374.hang active=true identity=b2c50b3788b22fb03546a38111e1c6d8
-subscribe start: id=0 broadcast=smoke-rust-4382-17374.hang track=catalog.json
-subscribe ok: id=0 broadcast=smoke-rust-4382-17374.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-rust-4382-17374.hang track=0.avc3
-subscribe ok: id=1 broadcast=smoke-rust-4382-17374.hang track=0.avc3
-received 6709 bytes from smoke-rust-4382-17374.hang
+announced: broadcast=smoke-rust-4230-31027.hang active=true identity=121e93c728347ccfec0c339b2f498cc6
+subscribe start: id=0 broadcast=smoke-rust-4230-31027.hang track=catalog.json
+subscribe ok: id=0 broadcast=smoke-rust-4230-31027.hang track=catalog.json
+subscribe start: id=1 broadcast=smoke-rust-4230-31027.hang track=0.avc3
+subscribe ok: id=1 broadcast=smoke-rust-4230-31027.hang track=0.avc3
+received 6709 bytes from smoke-rust-4230-31027.hang
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
   source: "session",
   streamErrorCode: null,
@@ -42,5 +42,5 @@ broadcast discovery failed; broadcasts resolve on request only. WebTransportErro
   DATA_CLONE_ERR: 25,
   toString: [Function: toString],
 }
-subscribe error: id=0 broadcast=smoke-rust-4382-17374.hang track=catalog.json error=remote error: 0 (connection error: closed)
-subscribe error: id=1 broadcast=smoke-rust-4382-17374.hang track=0.avc3 error=remote error: 0 (connection error: closed)
+subscribe error: id=1 broadcast=smoke-rust-4230-31027.hang track=0.avc3 error=remote error: 0 (connection error: closed)
+subscribe error: id=0 broadcast=smoke-rust-4230-31027.hang track=catalog.json error=remote error: 0 (connection error: closed)

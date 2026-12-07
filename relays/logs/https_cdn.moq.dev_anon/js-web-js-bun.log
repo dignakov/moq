@@ -1,14 +1,14 @@
 https://cdn.moq.dev:443 connected via WebTransport
 https://cdn.moq.dev:443 negotiated ALPN: moq-lite-06
 connected version=moq-lite-06
-announced: prefix=smoke-js-web-4382-24096.hang
+announced: prefix=smoke-js-web-4230-29231.hang
 announce: prefix=
-announced: broadcast=smoke-js-web-4382-24096.hang active=true identity=1669398a23b75e9b3e50fff6fcc6bbf7
-subscribe start: id=0 broadcast=smoke-js-web-4382-24096.hang track=catalog.json
-subscribe ok: id=0 broadcast=smoke-js-web-4382-24096.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-js-web-4382-24096.hang track=video
-subscribe ok: id=1 broadcast=smoke-js-web-4382-24096.hang track=video
-received 7230 bytes from smoke-js-web-4382-24096.hang
+announced: broadcast=smoke-js-web-4230-29231.hang active=true identity=7b529639666b2fcff8748219c8a3bdbf
+subscribe start: id=0 broadcast=smoke-js-web-4230-29231.hang track=catalog.json
+subscribe ok: id=0 broadcast=smoke-js-web-4230-29231.hang track=catalog.json
+subscribe start: id=1 broadcast=smoke-js-web-4230-29231.hang track=video
+subscribe ok: id=1 broadcast=smoke-js-web-4230-29231.hang track=video
+received 7036 bytes from smoke-js-web-4230-29231.hang
 broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
   source: "session",
   streamErrorCode: null,
@@ -42,5 +42,5 @@ broadcast discovery failed; broadcasts resolve on request only. WebTransportErro
   DATA_CLONE_ERR: 25,
   toString: [Function: toString],
 }
-subscribe error: id=1 broadcast=smoke-js-web-4382-24096.hang track=video error=remote error: 0 (connection error: closed)
-subscribe error: id=0 broadcast=smoke-js-web-4382-24096.hang track=catalog.json error=remote error: 0 (connection error: closed)
+subscribe error: id=0 broadcast=smoke-js-web-4230-29231.hang track=catalog.json error=remote error: 0 (connection error: closed)
+subscribe error: id=1 broadcast=smoke-js-web-4230-29231.hang track=video error=remote error: 0 (connection error: closed)

@@ -3,15 +3,15 @@ https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 peer SETUP options: vars=[] bytes=[]
 connected version=moq-transport-22
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-rust-4382-10197.hang active=true
-subscribe start: id=2 broadcast=smoke-rust-4382-10197.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-rust-4382-10197.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-rust-4382-10197.hang track=catalog.json
-subscribe start: id=4 broadcast=smoke-rust-4382-10197.hang track=0.avc3
-join head: group=10368 objects=1
-subscribe written: id=4 broadcast=smoke-rust-4382-10197.hang track=0.avc3
-subscribe ok: id=4 broadcast=smoke-rust-4382-10197.hang track=0.avc3
-announced: broadcast=smoke-rust-4382-10197.hang active=false
-subscribe error: id=2 broadcast=smoke-rust-4382-10197.hang track=catalog.json error=remote error: 3 (FETCH object 253966 precedes prior object 282915 in group 66372)
-subscribe error: id=4 broadcast=smoke-rust-4382-10197.hang track=0.avc3 error=remote error: 3 (FETCH object 253966 precedes prior object 282915 in group 66372)
-error: remote error: 3 (FETCH object 253966 precedes prior object 282915 in group 66372)
+announced: broadcast=smoke-rust-4230-32007.hang active=true
+subscribe start: id=2 broadcast=smoke-rust-4230-32007.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-rust-4230-32007.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-rust-4230-32007.hang track=catalog.json
+subscribe start: id=4 broadcast=smoke-rust-4230-32007.hang track=0.avc3
+join head: group=10324 objects=1
+subscribe written: id=4 broadcast=smoke-rust-4230-32007.hang track=0.avc3
+subscribe ok: id=4 broadcast=smoke-rust-4230-32007.hang track=0.avc3
+announced: broadcast=smoke-rust-4230-32007.hang active=false
+subscribe error: id=2 broadcast=smoke-rust-4230-32007.hang track=catalog.json error=remote error: 3 (FETCH object 127467 precedes prior object 162646 in group 59207)
+subscribe error: id=4 broadcast=smoke-rust-4230-32007.hang track=0.avc3 error=remote error: 3 (FETCH object 127467 precedes prior object 162646 in group 59207)
+error: remote error: 3 (FETCH object 127467 precedes prior object 162646 in group 59207)
