@@ -1,23 +1,10 @@
-[2m2026-12-06T17:00:53.978439Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m6520411156497967 [3mconfigured[0m[2m=[0mfalse
-[2m2026-12-06T17:00:53.981356Z[0m [33m WARN[0m [2mmoq_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-06T17:00:53.981371Z[0m [33m WARN[0m [2mmoq_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-06T17:00:53.984132Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connecting [3mpeer[0m[2m=[0mwss://34-72-6-160.sslip.io
-[2m2026-12-06T17:00:53.984162Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-06T17:00:54.450683Z[0m [33m WARN[0m [2mmoq_tokio::websocket[0m[2m:[0m using WebSocket fallback [3mpeer[0m[2m=[0mwss://34-72-6-160.sslip.io
-[2m2026-12-06T17:00:54.450779Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-lite-06
-[2m2026-12-06T17:00:54.450789Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mwss://34-72-6-160.sslip.io
-[2m2026-12-06T17:00:54.755484Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m track info started [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0mcatalog.json [3mrequest[0m[2m=[0mTrack { broadcast: Path("smoke-rust-4184-21012.hang"), track: "catalog.json" }
-[2m2026-12-06T17:00:54.755688Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m track info cancelled [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0mcatalog.json
-[2m2026-12-06T17:00:54.955730Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m track info started [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0mcatalog.json [3mrequest[0m[2m=[0mTrack { broadcast: Path("smoke-rust-4184-21012.hang"), track: "catalog.json" }
-[2m2026-12-06T17:00:54.955902Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m track info cancelled [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0mcatalog.json
-[2m2026-12-06T17:00:55.014807Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m subscribed started [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0mcatalog.json [3mrequest[0m[2m=[0mSubscribe { id: 0, broadcast: Path("smoke-rust-4184-21012.hang"), track: "catalog.json", priority: 100, max_age: 0ns, start_group: None, end_group: None, start_frame: 0, end_frame: None }
-[2m2026-12-06T17:00:55.217909Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m track info started [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0m0.avc3 [3mrequest[0m[2m=[0mTrack { broadcast: Path("smoke-rust-4184-21012.hang"), track: "0.avc3" }
-[2m2026-12-06T17:00:55.218079Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m track info cancelled [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0m0.avc3
-[2m2026-12-06T17:00:55.318128Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m track info started [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0m0.avc3 [3mrequest[0m[2m=[0mTrack { broadcast: Path("smoke-rust-4184-21012.hang"), track: "0.avc3" }
-[2m2026-12-06T17:00:55.318300Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m track info cancelled [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0m0.avc3
-[2m2026-12-06T17:00:55.417395Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m subscribed started [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0m0.avc3 [3mrequest[0m[2m=[0mSubscribe { id: 1, broadcast: Path("smoke-rust-4184-21012.hang"), track: "0.avc3", priority: 0, max_age: 500ms, start_group: None, end_group: None, start_frame: 0, end_frame: None }
-[2m2026-12-06T17:00:55.553605Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m subscribed cancelled [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0m0.avc3
-[2m2026-12-06T17:00:55.553638Z[0m [32m INFO[0m [2mmoq_net::lite::publisher[0m[2m:[0m subscribed cancelled [3mbroadcast[0m[2m=[0msmoke-rust-4184-21012.hang [3mtrack[0m[2m=[0mcatalog.json
-[2m2026-12-06T17:00:55.553925Z[0m [32m INFO[0m [2mmoq_net::lite::session[0m[2m:[0m session terminated
-/home/runner/work/moq/moq/test/smoke/smoke.sh: line 708: 16179 Killed                     ffmpeg_h264
-     16180 Done                       | rust_moq "$URL" --broadcast "$broadcast" import avc3
+[2m2026-12-07T17:19:23.122469Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m6008618122544661
+[2m2026-12-07T17:19:23.127914Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-07T17:19:23.127936Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-07T17:19:23.128171Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-07T17:19:23.128324Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m9e18a9e55267e3a975f0d227d65bf34f
+[2m2026-12-07T17:19:23.128343Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mwss://34-72-6-160.sslip.io
+[2m2026-12-07T17:19:23.385760Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-lite-06 [3mtransport[0m[2m=[0mwebsocket
+[2m2026-12-07T17:19:23.385805Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mwss://34-72-6-160.sslip.io [3mtransport[0m[2m=[0mwebsocket
+[2m2026-12-07T17:19:24.537336Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s
+[2m2026-12-07T17:19:24.537346Z[0m [33m WARN[0m [2mmoq_net::lite::publisher[0m[2m:[0m subscribed error [3mbroadcast[0m[2m=[0msmoke-rust-4382-13329.hang [3mtrack[0m[2m=[0mcatalog.json [3merr[0m[2m=[0minternal error
