@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-08T20:07:37Z",
-    "run_url": "https://github.com/dignakov/moq/actions/runs/48147817610",
+    "generated": "2026-12-09T23:15:19Z",
+    "run_url": "https://github.com/dignakov/moq/actions/runs/48425730137",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -20,11 +20,11 @@
         "total": 6
       },
       "https://lminiero.it:9000": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 6,
+        "passed": 5,
         "total": 6
       },
       "moqt://lminiero.it:9000": {
@@ -116,7 +116,7 @@
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 3,
+        "passed": 4,
         "total": 6
       },
       "https://relay.moqtail.dev": {
@@ -192,19 +192,15 @@
         "total": 6
       },
       "moqt://moq-relay.red5.net:4433": {
-        "ok": true,
-        "versions": [
-          "moq-transport-22"
-        ],
-        "passed": 1,
+        "ok": false,
+        "versions": [],
+        "passed": 0,
         "total": 1
       },
       "https://moq-relay.red5.net:4433/moq": {
         "ok": false,
-        "versions": [
-          "moq-transport-22"
-        ],
-        "passed": 1,
+        "versions": [],
+        "passed": 0,
         "total": 6
       },
       "https://34-72-6-160.sslip.io:443/moq-test": {
