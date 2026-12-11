@@ -1,9 +1,9 @@
-[2m2026-12-11T00:57:01.293210Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m782902067721344
-[2m2026-12-11T00:57:01.297512Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-11T00:57:01.297532Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-11T00:57:01.297766Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-11T00:57:01.297877Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mmoqt://cdn.moq.dev:443
-[2m2026-12-11T00:57:01.298218Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m206d754063dd643115d9fed89592b5cf
-[2m2026-12-11T00:57:01.373044Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-lite-06 [3mtransport[0m[2m=[0mquic
-[2m2026-12-11T00:57:01.373061Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mmoqt://cdn.moq.dev:443 [3mtransport[0m[2m=[0mquic
-[2m2026-12-11T00:57:02.630897Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s
+[2m2026-12-11T23:18:24.658445Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m3922783710972021
+[2m2026-12-11T23:18:24.662943Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-11T23:18:24.662961Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-11T23:18:24.663188Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-11T23:18:24.663266Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m2875b8438db02c9c3feb90f66836d205
+[2m2026-12-11T23:18:24.663325Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mmoqt://cdn.moq.dev:443
+[2m2026-12-11T23:18:24.753235Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-lite-06 [3mtransport[0m[2m=[0mquic
+[2m2026-12-11T23:18:24.753250Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mmoqt://cdn.moq.dev:443 [3mtransport[0m[2m=[0mquic
+[2m2026-12-11T23:18:25.996989Z[0m [32m INFO[0m [2mmoq::publish[0m[2m:[0m input ended; serving the finished broadcast [3mlinger[0m[2m=[0m30s
