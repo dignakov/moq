@@ -4,11 +4,11 @@ Running interop tests...
   Relay:  ghcr.io/englishm/moq-interop-runner-moq-go-relay:latest
   Client: ghcr.io/englishm/moq-interop-runner-moq-dev-js-client:latest
   URL:    https://relay:4443
-time="2026-12-11T23:39:48Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-11T23:39:48Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-11T23:39:48Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-11T23:39:48Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
-time="2026-12-11T23:39:48Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-12T01:26:30Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-12T01:26:30Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-12T01:26:30Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-12T01:26:30Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-12T01:26:30Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
  Container runner-upstream-relay-1 Recreate 
  Container runner-upstream-relay-1 Recreated 
 Attaching to relay-1, test-client-1
@@ -16,10 +16,11 @@ Attaching to relay-1, test-client-1
 relay-1  | Starting moq relay: port=4443 cert=/certs/cert.pem wt-path=/ (serving raw QUIC and WebTransport; MOQT_TRANSPORT=webtransport is informational)
  Container runner-upstream-relay-1 Started 
  Container runner-upstream-relay-1 Waiting 
-relay-1  | [2m23:39:48[0m [92mINF[0m relay listening on [::]:4443 (raw QUIC as moqt://0.0.0.0:4443, WebTransport as https://0.0.0.0:4443/)
-relay-1  | [2m23:39:48[0m [92mINF[0m WebTransport server cert SHA-256: fa898594c222f4f23fe481ac79da6e6500e7728be8ecadfdc6838aaa1261ba9f
-relay-1  | [2m23:39:48[0m [92mINF[0m   → new WebTransport("https://0.0.0.0:4443/", {serverCertificateHashes: [{algorithm: "sha-256", value: new Uint8Array([250,137,133,148,194,34,244,242,63,228,129,172,121,218,110,101,0,231,114,139,232,236,173,253,198,131,138,170,18,97,186,159])}]})
-relay-1  | [2m23:39:48[0m [92mINF[0m relay accept loop starting [2mcomponent=[0mrelay [2maddr=[0m[::]:4443
+relay-1  | [2m01:26:30[0m [92mINF[0m failed to sufficiently increase receive buffer size (was: 1024 kiB, wanted: 7168 kiB, got: 2048 kiB). See https://github.com/quic-go/quic-go/wiki/UDP-Buffer-Sizes for details.
+relay-1  | [2m01:26:30[0m [92mINF[0m relay listening on [::]:4443 (raw QUIC as moqt://0.0.0.0:4443, WebTransport as https://0.0.0.0:4443/)
+relay-1  | [2m01:26:30[0m [92mINF[0m WebTransport server cert SHA-256: dd9fa23cd6d366650565acb4b21b6c098eb581f52395feb9f2d8d4b860b6ae20
+relay-1  | [2m01:26:30[0m [92mINF[0m   → new WebTransport("https://0.0.0.0:4443/", {serverCertificateHashes: [{algorithm: "sha-256", value: new Uint8Array([221,159,162,60,214,211,102,101,5,101,172,180,178,27,108,9,142,181,129,245,35,149,254,185,242,216,212,184,96,182,174,32])}]})
+relay-1  | [2m01:26:30[0m [92mINF[0m relay accept loop starting [2mcomponent=[0mrelay [2maddr=[0m[::]:4443
  Container runner-upstream-relay-1 Healthy 
  Container runner-upstream-test-client-1 Starting 
  Container runner-upstream-test-client-1 Started 
@@ -27,89 +28,89 @@ test-client-1  | TAP version 14
 test-client-1  | # moq-dev-js-client v0.1.0 (@moq/net 0.4.7)
 test-client-1  | # Relay: https://relay:4443
 test-client-1  | 1..8
-relay-1        | [2m23:39:54[0m [92mINF[0m tls: ClientHello from 172.18.0.3:37322 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:54[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:37322 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:54[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:37322 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:36[0m [92mINF[0m tls: ClientHello from 172.18.0.3:48000 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:36[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:48000 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:36[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:48000 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2m23:39:54[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac480 [2merr=[0mEOF
-relay-1        | [2m23:39:54[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac480 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:54[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:36[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae480 [2merr=[0mEOF
+relay-1        | [2m01:26:36[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae480 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:36[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
 test-client-1  | ok 1 - setup-only
 test-client-1  |   ---
-test-client-1  |   duration_ms: 135
+test-client-1  |   duration_ms: 204
 test-client-1  |   ...
-relay-1        | [2m23:39:54[0m [92mINF[0m tls: ClientHello from 172.18.0.3:42021 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:54[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:42021 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:54[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:42021 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:36[0m [92mINF[0m tls: ClientHello from 172.18.0.3:40702 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:36[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:40702 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:36[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:40702 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2m23:39:54[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c000 [2mtype=[0m*message.PublishNamespace
-relay-1        | [2m23:39:55[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c000 [2merr=[0mEOF
-relay-1        | [2m23:39:55[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c000 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:55[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:36[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae600 [2mtype=[0m*message.PublishNamespace
+relay-1        | [2m01:26:36[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae600 [2merr=[0mEOF
+relay-1        | [2m01:26:36[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae600 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:36[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
 test-client-1  | ok 2 - announce-only
 test-client-1  |   ---
-test-client-1  |   duration_ms: 608
+test-client-1  |   duration_ms: 607
 test-client-1  |   ...
-relay-1        | [2m23:39:55[0m [92mINF[0m tls: ClientHello from 172.18.0.3:53307 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:55[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:53307 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:55[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:53307 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:36[0m [92mINF[0m tls: ClientHello from 172.18.0.3:46115 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:37[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:46115 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:37[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:46115 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2m23:39:55[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c180 [2mtype=[0m*message.PublishNamespace
-relay-1        | [2m23:39:56[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c180 [2merr=[0mEOF
-relay-1        | [2m23:39:56[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c180 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:56[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:37[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae780 [2mtype=[0m*message.PublishNamespace
+relay-1        | [2m01:26:37[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae780 [2merr=[0mEOF
+relay-1        | [2m01:26:37[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae780 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:37[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
 test-client-1  | ok 3 - publish-namespace-done
 test-client-1  |   ---
-test-client-1  |   duration_ms: 807
+test-client-1  |   duration_ms: 804
 test-client-1  |   ...
-relay-1        | [2m23:39:56[0m [92mINF[0m tls: ClientHello from 172.18.0.3:46542 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:56[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:46542 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:56[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:46542 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:37[0m [92mINF[0m tls: ClientHello from 172.18.0.3:46385 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:37[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:46385 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:37[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:46385 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2m23:39:56[0m [92mINF[0m tls: ClientHello from 172.18.0.3:58415 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:37[0m [92mINF[0m tls: ClientHello from 172.18.0.3:42471 sni="relay" alpn=[h3] versions=[772]
 test-client-1  | subscribe_namespace written: requestId=0
-relay-1        | [2m23:39:56[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c300 [2mtype=[0m*message.SubscribeNamespace
-relay-1        | [2m23:39:56[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:58415 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:56[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:58415 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:37[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae900 [2mtype=[0m*message.SubscribeNamespace
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2m23:39:56[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac600 [2mtype=[0m*message.PublishNamespace
-test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/fbc5805f8ccce8d56be5ba5fed52b1e1 active=true
-test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/fbc5805f8ccce8d56be5ba5fed52b1e1 active=false
-relay-1        | [2m23:39:56[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac600 [2merr=[0mEOF
-relay-1        | [2m23:39:56[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac600 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:56[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:56[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c300 [2merr=[0mEOF
-relay-1        | [2m23:39:56[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c300 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:56[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:37[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:42471 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:37[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:42471 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:37[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e000 [2mtype=[0m*message.PublishNamespace
+test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/8e15a4a09439364fe1f3c8797ac13da3 active=true
+test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/8e15a4a09439364fe1f3c8797ac13da3 active=false
+relay-1        | [2m01:26:37[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e000 [2merr=[0mEOF
+relay-1        | [2m01:26:37[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e000 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:37[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:37[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae900 [2merr=[0mEOF
+relay-1        | [2m01:26:37[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2ae900 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:37[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
 test-client-1  | ok 4 - subscribe-namespace-lifecycle
 test-client-1  |   ---
-test-client-1  |   duration_ms: 215
+test-client-1  |   duration_ms: 213
 test-client-1  |   test_spec_revision: 1
 test-client-1  |   ...
-relay-1        | [2m23:39:56[0m [92mINF[0m tls: ClientHello from 172.18.0.3:41920 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:56[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:41920 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:56[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:41920 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:38[0m [92mINF[0m tls: ClientHello from 172.18.0.3:57426 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:38[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:57426 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:38[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:57426 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
 test-client-1  | subscribe start: id=2 broadcast=nonexistent/namespace track=test-track
 test-client-1  | subscribe_namespace written: requestId=0
 test-client-1  | subscribe written: id=2 broadcast=nonexistent/namespace track=test-track
-relay-1        | [2m23:39:56[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac780 [2mtype=[0m*message.SubscribeNamespace
-relay-1        | [2m23:39:56[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac780 [2mtype=[0m*message.Subscribe
-relay-1        | [2m23:39:56[0m DBG SUBSCRIBE received [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac780 [2mnamespace=[0m/nonexistent/namespace [2mname=[0mtest-track
-relay-1        | [2m23:39:56[0m DBG SUBSCRIBE no established upstream, trying on-demand [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac780 [2mentry_exists=[0mfalse
-relay-1        | [2m23:39:56[0m DBG subscribeUpstream: namespace registry lookup [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac780 [2mnamespace=[0m/nonexistent/namespace [2mpublishers_found=[0m0
-relay-1        | [2m23:39:56[0m [92mINF[0m subscribeUpstream: no upstream established [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac780 [2mnamespace=[0m/nonexistent/namespace [2mname=[0mtest-track [2mlocal_publishers=[0m0 [2mremote_candidates=[0m0
-relay-1        | [2m23:39:56[0m [92mINF[0m SUBSCRIBE rejected: no publisher for namespace [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac780 [2mnamespace=[0m/nonexistent/namespace [2mname=[0mtest-track [2mrequest_id=[0m2
+relay-1        | [2m01:26:38[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aea80 [2mtype=[0m*message.SubscribeNamespace
+relay-1        | [2m01:26:38[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aea80 [2mtype=[0m*message.Subscribe
+relay-1        | [2m01:26:38[0m DBG SUBSCRIBE received [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aea80 [2mnamespace=[0m/nonexistent/namespace [2mname=[0mtest-track
+relay-1        | [2m01:26:38[0m DBG SUBSCRIBE no established upstream, trying on-demand [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aea80 [2mentry_exists=[0mfalse
+relay-1        | [2m01:26:38[0m DBG subscribeUpstream: namespace registry lookup [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aea80 [2mnamespace=[0m/nonexistent/namespace [2mpublishers_found=[0m0
+relay-1        | [2m01:26:38[0m [92mINF[0m subscribeUpstream: no upstream established [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aea80 [2mnamespace=[0m/nonexistent/namespace [2mname=[0mtest-track [2mlocal_publishers=[0m0 [2mremote_candidates=[0m0
+relay-1        | [2m01:26:38[0m [92mINF[0m SUBSCRIBE rejected: no publisher for namespace [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aea80 [2mnamespace=[0m/nonexistent/namespace [2mname=[0mtest-track [2mrequest_id=[0m2
 test-client-1  | subscribe error: id=2 broadcast=nonexistent/namespace track=test-track error=SUBSCRIBE error: does_not_exist (code=16) relay: no publisher for namespace
-relay-1        | [2m23:39:56[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac780 [2merr=[0mEOF
-relay-1        | [2m23:39:56[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac780 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:56[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:38[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aea80 [2merr=[0mEOF
+relay-1        | [2m01:26:38[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aea80 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:38[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
 test-client-1  | subscribe_namespace error: session error: connection error: closed
 test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
 test-client-1  | 173 |             return false;
@@ -127,42 +128,42 @@ test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/sub
 test-client-1  | 
 test-client-1  | ok 5 - subscribe-error
 test-client-1  |   ---
-test-client-1  |   duration_ms: 412
+test-client-1  |   duration_ms: 409
 test-client-1  |   ...
-relay-1        | [2m23:39:56[0m [92mINF[0m tls: ClientHello from 172.18.0.3:45014 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:56[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:45014 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:56[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:45014 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:38[0m [92mINF[0m tls: ClientHello from 172.18.0.3:32804 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:38[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:32804 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:38[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:32804 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2m23:39:56[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac900 [2mtype=[0m*message.PublishNamespace
-relay-1        | [2m23:39:57[0m [92mINF[0m tls: ClientHello from 172.18.0.3:59660 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:57[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:59660 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:57[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:59660 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:38[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aec00 [2mtype=[0m*message.PublishNamespace
+relay-1        | [2m01:26:38[0m [92mINF[0m tls: ClientHello from 172.18.0.3:47388 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:38[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:47388 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:38[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:47388 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+relay-1        | [2m01:26:38[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e180 [2mtype=[0m*message.SubscribeNamespace
 test-client-1  | subscribe_namespace written: requestId=0
-relay-1        | [2m23:39:57[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c480 [2mtype=[0m*message.SubscribeNamespace
 test-client-1  | announced: broadcast=moq-test/interop active=true
 test-client-1  | subscribe start: id=2 broadcast=moq-test/interop track=test-track
 test-client-1  | subscribe written: id=2 broadcast=moq-test/interop track=test-track
-relay-1        | [2m23:39:57[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c480 [2mtype=[0m*message.Subscribe
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE received [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c480 [2mnamespace=[0m/moq-test/interop [2mname=[0mtest-track
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE no established upstream, trying on-demand [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c480 [2mentry_exists=[0mfalse
-relay-1        | [2m23:39:57[0m DBG subscribeUpstream: namespace registry lookup [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c480 [2mnamespace=[0m/moq-test/interop [2mpublishers_found=[0m1
-relay-1        | [2m23:39:57[0m DBG subscribeUpstream: issuing upstream SUBSCRIBE [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c480 [2msource=[0mlocal-publisher
+relay-1        | [2m01:26:38[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e180 [2mtype=[0m*message.Subscribe
+relay-1        | [2m01:26:38[0m DBG SUBSCRIBE received [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e180 [2mnamespace=[0m/moq-test/interop [2mname=[0mtest-track
+relay-1        | [2m01:26:38[0m DBG SUBSCRIBE no established upstream, trying on-demand [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e180 [2mentry_exists=[0mfalse
+relay-1        | [2m01:26:38[0m DBG subscribeUpstream: namespace registry lookup [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e180 [2mnamespace=[0m/moq-test/interop [2mpublishers_found=[0m1
+relay-1        | [2m01:26:38[0m DBG subscribeUpstream: issuing upstream SUBSCRIBE [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e180 [2msource=[0mlocal-publisher
+relay-1        | [2m01:26:38[0m DBG SUBSCRIBE_OK sent, waiting for subscriber [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e180 [2mname=[0mtest-track [2malias=[0m1
 test-client-1  | publish ok: broadcast=moq-test/interop track=test-track
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE_OK sent, waiting for subscriber [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c480 [2mname=[0mtest-track [2malias=[0m1
 test-client-1  | subscribe ok: id=2 broadcast=moq-test/interop track=test-track
-relay-1        | [2m23:39:57[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac900 [2merr=[0mEOF
-relay-1        | [2m23:39:57[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299ac900 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:57[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:38[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aec00 [2merr=[0mEOF
+relay-1        | [2m01:26:38[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aec00 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:38[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+test-client-1  | announced: broadcast=moq-test/interop active=false
 test-client-1  | publish done: broadcast=moq-test/interop track=test-track
 test-client-1  | publish error: broadcast=moq-test/interop track=test-track error=session error: connection error: closed
-test-client-1  | announced: broadcast=moq-test/interop active=false
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE stream ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c480 [2mname=[0mtest-track
-relay-1        | [2m23:39:57[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c480 [2merr=[0mEOF
-relay-1        | [2m23:39:57[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c480 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:57[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:38[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e180 [2merr=[0mEOF
+relay-1        | [2m01:26:38[0m DBG SUBSCRIBE stream ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e180 [2mname=[0mtest-track
+relay-1        | [2m01:26:38[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e180 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:38[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
 test-client-1  | subscribe_namespace error: session error: connection error: closed
 test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
 test-client-1  | 173 |             return false;
@@ -180,42 +181,42 @@ test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/sub
 test-client-1  | 
 test-client-1  | ok 6 - announce-subscribe
 test-client-1  |   ---
-test-client-1  |   duration_ms: 520
+test-client-1  |   duration_ms: 513
 test-client-1  |   ...
-relay-1        | [2m23:39:57[0m [92mINF[0m tls: ClientHello from 172.18.0.3:36195 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:57[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:36195 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:57[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:36195 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:38[0m [92mINF[0m tls: ClientHello from 172.18.0.3:56563 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:38[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:56563 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:38[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:56563 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
 test-client-1  | subscribe_namespace written: requestId=0
-relay-1        | [2m23:39:57[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c600 [2mtype=[0m*message.SubscribeNamespace
-relay-1        | [2m23:39:57[0m [92mINF[0m tls: ClientHello from 172.18.0.3:34060 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:57[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:34060 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:57[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:34060 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:38[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aed80 [2mtype=[0m*message.SubscribeNamespace
+relay-1        | [2m01:26:39[0m [92mINF[0m tls: ClientHello from 172.18.0.3:50517 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:39[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:50517 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:39[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:50517 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2m23:39:57[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299aca80 [2mtype=[0m*message.PublishNamespace
+relay-1        | [2m01:26:39[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aef00 [2mtype=[0m*message.PublishNamespace
 test-client-1  | announced: broadcast=moq-test/interop active=true
 test-client-1  | subscribe start: id=2 broadcast=moq-test/interop track=test-track
+relay-1        | [2m01:26:39[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aed80 [2mtype=[0m*message.Subscribe
+relay-1        | [2m01:26:39[0m DBG SUBSCRIBE received [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aed80 [2mnamespace=[0m/moq-test/interop [2mname=[0mtest-track
 test-client-1  | subscribe written: id=2 broadcast=moq-test/interop track=test-track
-relay-1        | [2m23:39:57[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c600 [2mtype=[0m*message.Subscribe
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE received [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c600 [2mnamespace=[0m/moq-test/interop [2mname=[0mtest-track
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE no established upstream, trying on-demand [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c600 [2mentry_exists=[0mfalse
-relay-1        | [2m23:39:57[0m DBG subscribeUpstream: namespace registry lookup [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c600 [2mnamespace=[0m/moq-test/interop [2mpublishers_found=[0m1
-relay-1        | [2m23:39:57[0m DBG subscribeUpstream: issuing upstream SUBSCRIBE [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c600 [2msource=[0mlocal-publisher
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE_OK sent, waiting for subscriber [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c600 [2mname=[0mtest-track [2malias=[0m1
+relay-1        | [2m01:26:39[0m DBG SUBSCRIBE no established upstream, trying on-demand [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aed80 [2mentry_exists=[0mfalse
+relay-1        | [2m01:26:39[0m DBG subscribeUpstream: namespace registry lookup [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aed80 [2mnamespace=[0m/moq-test/interop [2mpublishers_found=[0m1
+relay-1        | [2m01:26:39[0m DBG subscribeUpstream: issuing upstream SUBSCRIBE [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aed80 [2msource=[0mlocal-publisher
 test-client-1  | publish ok: broadcast=moq-test/interop track=test-track
+relay-1        | [2m01:26:39[0m DBG SUBSCRIBE_OK sent, waiting for subscriber [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aed80 [2mname=[0mtest-track [2malias=[0m1
 test-client-1  | subscribe ok: id=2 broadcast=moq-test/interop track=test-track
-relay-1        | [2m23:39:57[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299aca80 [2merr=[0mEOF
-relay-1        | [2m23:39:57[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299aca80 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:57[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:39[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aef00 [2merr=[0mEOF
+relay-1        | [2m01:26:39[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aef00 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:39[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+test-client-1  | announced: broadcast=moq-test/interop active=false
 test-client-1  | publish done: broadcast=moq-test/interop track=test-track
 test-client-1  | publish error: broadcast=moq-test/interop track=test-track error=session error: connection error: closed
-test-client-1  | announced: broadcast=moq-test/interop active=false
-relay-1        | [2m23:39:57[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c600 [2merr=[0mEOF
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE stream ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c600 [2mname=[0mtest-track
-relay-1        | [2m23:39:57[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de229b2c600 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:57[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:39[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aed80 [2merr=[0mEOF
+relay-1        | [2m01:26:39[0m DBG SUBSCRIBE stream ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aed80 [2mname=[0mtest-track
+relay-1        | [2m01:26:39[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2aed80 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:39[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
 test-client-1  | subscribe_namespace error: session error: connection error: closed
 test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
 test-client-1  | 173 |             return false;
@@ -233,43 +234,43 @@ test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/sub
 test-client-1  | 
 test-client-1  | ok 7 - subscribe-before-announce
 test-client-1  |   ---
-test-client-1  |   duration_ms: 714
+test-client-1  |   duration_ms: 711
 test-client-1  |   ...
-relay-1        | [2m23:39:57[0m [92mINF[0m tls: ClientHello from 172.18.0.3:42774 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:57[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:42774 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:57[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:42774 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:39[0m [92mINF[0m tls: ClientHello from 172.18.0.3:48640 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:39[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:48640 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:39[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:48640 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2m23:39:57[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acc00 [2mtype=[0m*message.PublishNamespace
-relay-1        | [2m23:39:57[0m [92mINF[0m tls: ClientHello from 172.18.0.3:41125 sni="relay" alpn=[h3] versions=[772]
-relay-1        | [2m23:39:57[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:41125 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
-relay-1        | [2m23:39:57[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:41125 [2mwt_protocol=[0mmoqt-22
+relay-1        | [2m01:26:39[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2af080 [2mtype=[0m*message.PublishNamespace
+relay-1        | [2m01:26:39[0m [92mINF[0m tls: ClientHello from 172.18.0.3:59146 sni="relay" alpn=[h3] versions=[772]
+relay-1        | [2m01:26:39[0m DBG wtconn: upgrade request [2mremote=[0m172.18.0.3:59146 [2mmethod=[0mCONNECT [2mpath=[0m/ [2mproto=[0mwebtransport [2morigin=[0m""
+relay-1        | [2m01:26:39[0m DBG wtconn: upgrade ok [2mremote=[0m172.18.0.3:59146 [2mwt_protocol=[0mmoqt-22
 test-client-1  | https://relay:4443/ connected via WebTransport
 test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
 test-client-1  | subscribe_namespace written: requestId=0
-relay-1        | [2m23:39:57[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acd80 [2mtype=[0m*message.SubscribeNamespace
-test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/6f03c3821d5183a4fe907b447d2e9e8d active=true
-test-client-1  | subscribe start: id=2 broadcast=moq-test/data-subgroup-basic/6f03c3821d5183a4fe907b447d2e9e8d/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | subscribe written: id=2 broadcast=moq-test/data-subgroup-basic/6f03c3821d5183a4fe907b447d2e9e8d/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-relay-1        | [2m23:39:57[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acd80 [2mtype=[0m*message.Subscribe
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE received [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acd80 [2mnamespace=[0m/moq-test/data-subgroup-basic/6f03c3821d5183a4fe907b447d2e9e8d/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [2mname=[0mtrack
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE no established upstream, trying on-demand [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acd80 [2mentry_exists=[0mfalse
-relay-1        | [2m23:39:57[0m DBG subscribeUpstream: namespace registry lookup [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acd80 [2mnamespace=[0m/moq-test/data-subgroup-basic/6f03c3821d5183a4fe907b447d2e9e8d/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [2mpublishers_found=[0m1
-relay-1        | [2m23:39:57[0m DBG subscribeUpstream: issuing upstream SUBSCRIBE [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acd80 [2msource=[0mlocal-publisher
-test-client-1  | publish ok: broadcast=moq-test/data-subgroup-basic/6f03c3821d5183a4fe907b447d2e9e8d/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-relay-1        | [2m23:39:57[0m DBG SUBSCRIBE_OK sent, waiting for subscriber [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acd80 [2mname=[0mtrack [2malias=[0m1
-test-client-1  | subscribe ok: id=2 broadcast=moq-test/data-subgroup-basic/6f03c3821d5183a4fe907b447d2e9e8d/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | publish done: broadcast=moq-test/data-subgroup-basic/6f03c3821d5183a4fe907b447d2e9e8d/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | subscribe close: id=2 broadcast=moq-test/data-subgroup-basic/6f03c3821d5183a4fe907b447d2e9e8d/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-relay-1        | [2m23:39:58[0m DBG SUBSCRIBE stream ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acd80 [2mname=[0mtrack
-relay-1        | [2m23:39:58[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acc00 [2merr=[0mEOF
-relay-1        | [2m23:39:58[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acc00 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:58[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
-test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/6f03c3821d5183a4fe907b447d2e9e8d active=false
+relay-1        | [2m01:26:39[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e300 [2mtype=[0m*message.SubscribeNamespace
+test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/d4e3d71911de8ffdd9518b09ad93c922 active=true
+test-client-1  | subscribe start: id=2 broadcast=moq-test/data-subgroup-basic/d4e3d71911de8ffdd9518b09ad93c922/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe written: id=2 broadcast=moq-test/data-subgroup-basic/d4e3d71911de8ffdd9518b09ad93c922/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+relay-1        | [2m01:26:39[0m DBG relay dispatching request [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e300 [2mtype=[0m*message.Subscribe
+relay-1        | [2m01:26:39[0m DBG SUBSCRIBE received [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e300 [2mnamespace=[0m/moq-test/data-subgroup-basic/d4e3d71911de8ffdd9518b09ad93c922/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [2mname=[0mtrack
+relay-1        | [2m01:26:39[0m DBG SUBSCRIBE no established upstream, trying on-demand [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e300 [2mentry_exists=[0mfalse
+relay-1        | [2m01:26:39[0m DBG subscribeUpstream: namespace registry lookup [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e300 [2mnamespace=[0m/moq-test/data-subgroup-basic/d4e3d71911de8ffdd9518b09ad93c922/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 [2mpublishers_found=[0m1
+relay-1        | [2m01:26:39[0m DBG subscribeUpstream: issuing upstream SUBSCRIBE [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e300 [2msource=[0mlocal-publisher
+relay-1        | [2m01:26:39[0m DBG SUBSCRIBE_OK sent, waiting for subscriber [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e300 [2mname=[0mtrack [2malias=[0m1
+test-client-1  | publish ok: broadcast=moq-test/data-subgroup-basic/d4e3d71911de8ffdd9518b09ad93c922/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe ok: id=2 broadcast=moq-test/data-subgroup-basic/d4e3d71911de8ffdd9518b09ad93c922/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | publish done: broadcast=moq-test/data-subgroup-basic/d4e3d71911de8ffdd9518b09ad93c922/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe close: id=2 broadcast=moq-test/data-subgroup-basic/d4e3d71911de8ffdd9518b09ad93c922/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+relay-1        | [2m01:26:39[0m DBG SUBSCRIBE stream ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e300 [2mname=[0mtrack
+relay-1        | [2m01:26:39[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2af080 [2merr=[0mEOF
+test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/d4e3d71911de8ffdd9518b09ad93c922 active=false
+relay-1        | [2m01:26:39[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e2af080 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:39[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
 test-client-1  | subscribe close: id=2 broadcast=moq-test/interop track=test-track
-relay-1        | [2m23:39:58[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acd80 [2merr=[0mEOF
-relay-1        | [2m23:39:58[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x1de2299acd80 [2merr=[0m"moqt/session: peer closed with code 0x0: "
-relay-1        | [2m23:39:58[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:39[0m DBG relay datagram loop ended; datagrams unavailable on this session [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e300 [2merr=[0mEOF
+relay-1        | [2m01:26:39[0m DBG relay request loop ended [2mcomponent=[0mrelay [2mmoqt.session=[0m0x32e40e51e300 [2merr=[0m"moqt/session: peer closed with code 0x0: "
+relay-1        | [2m01:26:39[0m DBG relay session handler returned [2mcomponent=[0mrelay [2merr=[0m"moqt/session: peer closed with code 0x0: "
 test-client-1  | subscribe_namespace error: session error: connection error: closed
 test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
 test-client-1  | 173 |             return false;
@@ -287,7 +288,7 @@ test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/sub
 test-client-1  | 
 test-client-1  | ok 8 - data-subgroup-basic
 test-client-1  |   ---
-test-client-1  |   duration_ms: 247
+test-client-1  |   duration_ms: 245
 test-client-1  |   test_spec_revision: 2
 test-client-1  |   ...
 [Ktest-client-1 exited with code 0
@@ -295,9 +296,9 @@ test-client-1  |   ...
  Container runner-upstream-test-client-1 Stopping 
  Container runner-upstream-test-client-1 Stopped 
  Container runner-upstream-relay-1 Stopping 
-relay-1        | [2m23:39:58[0m [92mINF[0m relay stopping [2mcomponent=[0mrelay
-relay-1        | [2m23:39:58[0m [92mINF[0m relay accept loop stopped [2mcomponent=[0mrelay
-relay-1        | [2m23:39:58[0m [92mINF[0m relay stopped [2mcomponent=[0mrelay
+relay-1        | [2m01:26:40[0m [92mINF[0m relay stopping [2mcomponent=[0mrelay
+relay-1        | [2m01:26:40[0m [92mINF[0m relay accept loop stopped [2mcomponent=[0mrelay
+relay-1        | [2m01:26:40[0m [92mINF[0m relay stopped [2mcomponent=[0mrelay
  Container runner-upstream-relay-1 Stopped 
 [Krelay-1 exited with code 0
 
