@@ -1,46 +1,18 @@
 https://cdn.moq.dev:443 connected via WebTransport
-https://cdn.moq.dev:443 negotiated ALPN: moq-lite-06
-connected version=moq-lite-06
-announced: prefix=smoke-js-web-4345-31099.hang
-announce: prefix=
-announced: broadcast=smoke-js-web-4345-31099.hang active=true identity=d44c744f97719d26d3efefe9b4444a58
-subscribe start: id=0 broadcast=smoke-js-web-4345-31099.hang track=catalog.json
-subscribe ok: id=0 broadcast=smoke-js-web-4345-31099.hang track=catalog.json
-subscribe start: id=1 broadcast=smoke-js-web-4345-31099.hang track=video
-subscribe ok: id=1 broadcast=smoke-js-web-4345-31099.hang track=video
-received 6059 bytes from smoke-js-web-4345-31099.hang
-broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
-  source: "session",
-  streamErrorCode: null,
-  code: 0,
-  name: "WebTransportError",
-  message: "connection error: closed",
-  INDEX_SIZE_ERR: 1,
-  DOMSTRING_SIZE_ERR: 2,
-  HIERARCHY_REQUEST_ERR: 3,
-  WRONG_DOCUMENT_ERR: 4,
-  INVALID_CHARACTER_ERR: 5,
-  NO_DATA_ALLOWED_ERR: 6,
-  NO_MODIFICATION_ALLOWED_ERR: 7,
-  NOT_FOUND_ERR: 8,
-  NOT_SUPPORTED_ERR: 9,
-  INUSE_ATTRIBUTE_ERR: 10,
-  INVALID_STATE_ERR: 11,
-  SYNTAX_ERR: 12,
-  INVALID_MODIFICATION_ERR: 13,
-  NAMESPACE_ERR: 14,
-  INVALID_ACCESS_ERR: 15,
-  VALIDATION_ERR: 16,
-  TYPE_MISMATCH_ERR: 17,
-  SECURITY_ERR: 18,
-  NETWORK_ERR: 19,
-  ABORT_ERR: 20,
-  URL_MISMATCH_ERR: 21,
-  QUOTA_EXCEEDED_ERR: 22,
-  TIMEOUT_ERR: 23,
-  INVALID_NODE_TYPE_ERR: 24,
-  DATA_CLONE_ERR: 25,
-  toString: [Function: toString],
-}
-subscribe error: id=1 broadcast=smoke-js-web-4345-31099.hang track=video error=remote error: 0 (connection error: closed)
-subscribe error: id=0 broadcast=smoke-js-web-4345-31099.hang track=catalog.json error=remote error: 0 (connection error: closed)
+https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
+connected version=moq-lite-07
+announced: remove= add=smoke-js-web-4336-11228.hang
+announced: broadcast=smoke-js-web-4336-11228.hang start identity=e0c8dfbce93d569f9af7d4bf3624253e
+subscribe start: id=0 broadcast=smoke-js-web-4336-11228.hang track=catalog.json
+announced: broadcast=smoke-js-web-4336-11228.hang start identity=9d17a9f00ccf196835f295caf33cb357
+announced: broadcast=smoke-js-web-4336-11228.hang start identity=35eccddaa34413b4914241caba0a4996
+announced: broadcast=smoke-js-web-4336-11228.hang start identity=d05cbeda42784eb52c81bb5190da73f2
+announced: broadcast=smoke-js-web-4336-11228.hang update identity=d05cbeda42784eb52c81bb5190da73f2
+announced: broadcast=smoke-js-web-4336-11228.hang update identity=35eccddaa34413b4914241caba0a4996
+subscribe ok: id=0 broadcast=smoke-js-web-4336-11228.hang track=catalog.json
+announced: broadcast=smoke-js-web-4336-11228.hang start identity=c737e69d17d63a8755ff57b9bdfe6ae3
+announced: broadcast=smoke-js-web-4336-11228.hang start identity=bd069c60bab01a417f3df60d6e006e6e
+error: broadcast is closed
+announced: broadcast=smoke-js-web-4336-11228.hang update identity=c737e69d17d63a8755ff57b9bdfe6ae3
+announced: broadcast=smoke-js-web-4336-11228.hang update identity=bd069c60bab01a417f3df60d6e006e6e
+subscribe error: id=0 broadcast=smoke-js-web-4336-11228.hang track=catalog.json error=remote error: 0 (connection error: closed)
