@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-11T23:29:02Z",
-    "run_url": "https://github.com/dignakov/moq/actions/runs/48896467585",
+    "generated": "2026-12-12T01:27:00Z",
+    "run_url": "https://github.com/dignakov/moq/actions/runs/48909948851",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -96,11 +96,11 @@
         "total": 1
       },
       "https://draft-18-interop.cloudflare.mediaoverquic.com:443/moq": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 4,
+        "passed": 6,
         "total": 6
       },
       "moqt://moq-ng.cloudflare.mediaoverquic.com:443": {

@@ -7,5 +7,5 @@
 [page] subscribe_namespace written: requestId=0
 [page] subscribe_namespace error: SubscribeNamespace rejected: typeId=0x5
 [page] broadcast discovery failed; broadcasts resolve on request only. Error: SubscribeNamespace rejected: typeId=0x5
-    at http://localhost:43053/assets/connection-DLCX5JOF.js:1:79501
-decoded 0 frames from smoke-js-web-4639-13685.hang (vite)
+    at http://localhost:44385/assets/connection-DLCX5JOF.js:1:79501
+decoded 0 frames from smoke-js-web-4345-30754.hang (vite)

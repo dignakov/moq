@@ -3,16 +3,16 @@
 [page] negotiated protocol: moq-lite-06
 [page] https://34-72-6-160.sslip.io:443 connected via WebTransport
 [page] https://34-72-6-160.sslip.io:443 negotiated ALPN: moq-lite-06
-[page] announced: prefix=smoke-js-web-4639-30841.hang
+[page] announced: prefix=smoke-js-web-4345-29792.hang
 [page] announce: prefix=
-[page] announced: broadcast=smoke-js-web-4639-30841.hang active=true identity=d99ffcc479a1b060ec0634ff479b39d4
-[page] subscribe start: id=0 broadcast=smoke-js-web-4639-30841.hang track=catalog.json
-[page] subscribe ok: id=0 broadcast=smoke-js-web-4639-30841.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4639-30841.hang {video: Object, audio: Object, sync: Object}
-[page] subscribe start: id=1 broadcast=smoke-js-web-4639-30841.hang track=audio
-[page] subscribe start: id=2 broadcast=smoke-js-web-4639-30841.hang track=video
-[page] subscribe ok: id=1 broadcast=smoke-js-web-4639-30841.hang track=audio
-[page] subscribe update: id=1 broadcast=smoke-js-web-4639-30841.hang track=audio
-[page] subscribe ok: id=2 broadcast=smoke-js-web-4639-30841.hang track=video
-[page] subscribe update: id=2 broadcast=smoke-js-web-4639-30841.hang track=video
-decoded 10 frames from smoke-js-web-4639-30841.hang (vite)
+[page] announced: broadcast=smoke-js-web-4345-29792.hang active=true identity=e238c552fc5a8f682bf1df5969d81844
+[page] subscribe start: id=0 broadcast=smoke-js-web-4345-29792.hang track=catalog.json
+[page] subscribe ok: id=0 broadcast=smoke-js-web-4345-29792.hang track=catalog.json
+[page] received catalog hang smoke-js-web-4345-29792.hang {video: Object, audio: Object, sync: Object}
+[page] subscribe start: id=1 broadcast=smoke-js-web-4345-29792.hang track=audio
+[page] subscribe start: id=2 broadcast=smoke-js-web-4345-29792.hang track=video
+[page] subscribe ok: id=1 broadcast=smoke-js-web-4345-29792.hang track=audio
+[page] subscribe update: id=1 broadcast=smoke-js-web-4345-29792.hang track=audio
+[page] subscribe ok: id=2 broadcast=smoke-js-web-4345-29792.hang track=video
+[page] subscribe update: id=2 broadcast=smoke-js-web-4345-29792.hang track=video
+decoded 11 frames from smoke-js-web-4345-29792.hang (vite)

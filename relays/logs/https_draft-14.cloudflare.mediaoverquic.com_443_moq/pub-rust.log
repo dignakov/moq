@@ -1,16 +1,16 @@
-[2m2026-12-11T23:18:31.297579Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m3478153839731731
-[2m2026-12-11T23:18:31.307000Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-11T23:18:31.307022Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-11T23:18:31.307307Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-11T23:18:31.307434Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://draft-14.cloudflare.mediaoverquic.com
-[2m2026-12-11T23:18:31.310913Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m7386dee30f1d0d5d7405252f13884fc3
-[2m2026-12-11T23:18:31.389018Z[0m [33m WARN[0m [2mmoq_net::client[0m[2m:[0m version negotiation failed; the server may accept none of the offered versions [3merr[0m[2m=[0mshort buffer [3moffered[0m[2m=[0m["moq-lite-07", "moq-lite-06", "moq-lite-05", "moq-lite-04", "moq-lite-03", "moq-lite-02", "moq-lite-01"]
-[2m2026-12-11T23:18:31.389113Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mshort buffer
+[2m2026-12-12T01:17:03.235269Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m4873440783973491
+[2m2026-12-12T01:17:03.249133Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-12T01:17:03.252076Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-12T01:17:03.252323Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-12T01:17:03.252418Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m96d71b881ed20132a33636b9f60a7768
+[2m2026-12-12T01:17:03.252833Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://draft-14.cloudflare.mediaoverquic.com
+[2m2026-12-12T01:17:03.299976Z[0m [33m WARN[0m [2mmoq_net::client[0m[2m:[0m version negotiation failed; the server may accept none of the offered versions [3merr[0m[2m=[0mshort buffer [3moffered[0m[2m=[0m["moq-lite-07", "moq-lite-06", "moq-lite-05", "moq-lite-04", "moq-lite-03", "moq-lite-02", "moq-lite-01"]
+[2m2026-12-12T01:17:03.300218Z[0m [31mERROR[0m [2mmoq_tokio::connection[0m[2m:[0m connection loop exited [3merr[0m[2m=[0mshort buffer
 Error: short buffer
-[vost#0:0/libx264 @ 0x5a461431e580] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/libx264 @ 0x638e2963f580] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/h264 @ 0x5a461431e180] Error muxing a packet
-[out#0/h264 @ 0x5a461431e180] Task finished with error code: -32 (Broken pipe)
-[out#0/h264 @ 0x5a461431e180] Terminating thread with return code -32 (Broken pipe)
-[out#0/h264 @ 0x5a461431e180] Error writing trailer: Broken pipe
-[out#0/h264 @ 0x5a461431e180] Error closing file: Broken pipe
+[out#0/h264 @ 0x638e2963f180] Error muxing a packet
+[out#0/h264 @ 0x638e2963f180] Task finished with error code: -32 (Broken pipe)
+[out#0/h264 @ 0x638e2963f180] Terminating thread with return code -32 (Broken pipe)
+[out#0/h264 @ 0x638e2963f180] Error writing trailer: Broken pipe
+[out#0/h264 @ 0x638e2963f180] Error closing file: Broken pipe
