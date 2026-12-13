@@ -1,18 +1,1 @@
-https://cdn.moq.dev:443 connected via WebTransport
-https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
-connected version=moq-lite-07
-announced: remove= add=smoke-js-web-4336-11228.hang
-announced: broadcast=smoke-js-web-4336-11228.hang start identity=e0c8dfbce93d569f9af7d4bf3624253e
-subscribe start: id=0 broadcast=smoke-js-web-4336-11228.hang track=catalog.json
-announced: broadcast=smoke-js-web-4336-11228.hang start identity=9d17a9f00ccf196835f295caf33cb357
-announced: broadcast=smoke-js-web-4336-11228.hang start identity=35eccddaa34413b4914241caba0a4996
-announced: broadcast=smoke-js-web-4336-11228.hang start identity=d05cbeda42784eb52c81bb5190da73f2
-announced: broadcast=smoke-js-web-4336-11228.hang update identity=d05cbeda42784eb52c81bb5190da73f2
-announced: broadcast=smoke-js-web-4336-11228.hang update identity=35eccddaa34413b4914241caba0a4996
-subscribe ok: id=0 broadcast=smoke-js-web-4336-11228.hang track=catalog.json
-announced: broadcast=smoke-js-web-4336-11228.hang start identity=c737e69d17d63a8755ff57b9bdfe6ae3
-announced: broadcast=smoke-js-web-4336-11228.hang start identity=bd069c60bab01a417f3df60d6e006e6e
-error: broadcast is closed
-announced: broadcast=smoke-js-web-4336-11228.hang update identity=c737e69d17d63a8755ff57b9bdfe6ae3
-announced: broadcast=smoke-js-web-4336-11228.hang update identity=bd069c60bab01a417f3df60d6e006e6e
-subscribe error: id=0 broadcast=smoke-js-web-4336-11228.hang track=catalog.json error=remote error: 0 (connection error: closed)
+error: no transport connected: connection error: aborted by peer: the application or application protocol caused the connection to be closed during the handshake

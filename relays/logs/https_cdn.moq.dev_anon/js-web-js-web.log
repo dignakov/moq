@@ -3,32 +3,49 @@
 [page] negotiated protocol: moq-lite-07
 [page] https://cdn.moq.dev:443 connected via WebTransport
 [page] https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
-[page] announced: remove= add=smoke-js-web-4336-11228.hang
-[page] announced: broadcast=smoke-js-web-4336-11228.hang start identity=e0c8dfbce93d569f9af7d4bf3624253e
-[page] subscribe start: id=0 broadcast=smoke-js-web-4336-11228.hang track=catalog.json
-[page] announced: broadcast=smoke-js-web-4336-11228.hang start identity=9d17a9f00ccf196835f295caf33cb357
-[page] subscribe error: id=0 broadcast=smoke-js-web-4336-11228.hang track=catalog.json error=subscribe abandoned before it was accepted
-[page] subscribe start: id=1 broadcast=smoke-js-web-4336-11228.hang track=catalog.json
-[page] announced: broadcast=smoke-js-web-4336-11228.hang start identity=35eccddaa34413b4914241caba0a4996
-[page] announced: broadcast=smoke-js-web-4336-11228.hang start identity=d05cbeda42784eb52c81bb5190da73f2
-[page] announced: broadcast=smoke-js-web-4336-11228.hang update identity=d05cbeda42784eb52c81bb5190da73f2
-[page] announced: broadcast=smoke-js-web-4336-11228.hang update identity=35eccddaa34413b4914241caba0a4996
-[page] subscribe ok: id=1 broadcast=smoke-js-web-4336-11228.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4336-11228.hang {video: Object, audio: Object, sync: Object}
-[page] subscribe start: id=2 broadcast=smoke-js-web-4336-11228.hang track=audio
-[page] subscribe start: id=3 broadcast=smoke-js-web-4336-11228.hang track=video
-[page] announced: broadcast=smoke-js-web-4336-11228.hang start identity=c737e69d17d63a8755ff57b9bdfe6ae3
-[page] announced: broadcast=smoke-js-web-4336-11228.hang start identity=bd069c60bab01a417f3df60d6e006e6e
-[page] announced: broadcast=smoke-js-web-4336-11228.hang update identity=c737e69d17d63a8755ff57b9bdfe6ae3
-[page] announced: broadcast=smoke-js-web-4336-11228.hang update identity=bd069c60bab01a417f3df60d6e006e6e
-[page] subscribe ok: id=2 broadcast=smoke-js-web-4336-11228.hang track=audio
-[page] subscribe ok: id=3 broadcast=smoke-js-web-4336-11228.hang track=video
-[page] subscribe update: id=2 broadcast=smoke-js-web-4336-11228.hang track=audio
-[page] subscribe update: id=3 broadcast=smoke-js-web-4336-11228.hang track=video
-[page] subscribe update: id=3 broadcast=smoke-js-web-4336-11228.hang track=video
-[page] subscribe update: id=3 broadcast=smoke-js-web-4336-11228.hang track=video
-[page] announced: broadcast=smoke-js-web-4336-11228.hang start identity=20c81d01da674f837b462acd0943441c
-[page] announced: broadcast=smoke-js-web-4336-11228.hang update identity=20c81d01da674f837b462acd0943441c
-[page] announced: broadcast=smoke-js-web-4336-11228.hang start identity=27b6be1c4487a8e446a8341174a88141
-[page] announced: broadcast=smoke-js-web-4336-11228.hang update identity=27b6be1c4487a8e446a8341174a88141
-decoded 7 frames from smoke-js-web-4336-11228.hang (vite)
+[page] announced: remove= add=smoke-js-web-4331-3006.hang
+[page] announced: broadcast=smoke-js-web-4331-3006.hang start identity=598895ed5828f2d25c3d9d0d384921e5
+[page] subscribe start: id=0 broadcast=smoke-js-web-4331-3006.hang track=catalog.json
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang start identity=7f900d8894c72e23b967544972cdbfb8
+[page] subscribe ok: id=0 broadcast=smoke-js-web-4331-3006.hang track=catalog.json
+[page] received catalog hang smoke-js-web-4331-3006.hang {video: Object, audio: Object, sync: Object}
+[page] subscribe start: id=1 broadcast=smoke-js-web-4331-3006.hang track=audio
+[page] subscribe start: id=2 broadcast=smoke-js-web-4331-3006.hang track=video
+[page] announced: broadcast=smoke-js-web-4331-3006.hang start identity=4d894c5743c683815dd44b1a185a814c
+[page] announced: broadcast=smoke-js-web-4331-3006.hang start identity=6089592e6ff5e0dbf39bdb866355aaec
+[page] announced: broadcast=smoke-js-web-4331-3006.hang update identity=4d894c5743c683815dd44b1a185a814c
+[page] announced: broadcast=smoke-js-web-4331-3006.hang update identity=6089592e6ff5e0dbf39bdb866355aaec
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang start identity=8fae130588299461d185d2def3d20feb
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang start identity=a21cdb4734bcedc1e26f489cd59833d7
+[page] announced: broadcast=smoke-js-web-4331-3006.hang start identity=b9f8f95d99885887600d04f94c2229ac
+[page] announced: broadcast=smoke-js-web-4331-3006.hang update identity=b9f8f95d99885887600d04f94c2229ac
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang update identity=8fae130588299461d185d2def3d20feb
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang update identity=a21cdb4734bcedc1e26f489cd59833d7
+[page] announced: broadcast=smoke-js-web-4331-3006.hang start identity=124736570c3dd2d38b381ed0eb478115
+[page] announced: broadcast=smoke-js-web-4331-3006.hang start identity=ad7c89a45e88412d712b17da4388f3b9
+[page] announced: broadcast=smoke-js-web-4331-3006.hang active=false lost=false
+[page] announced: broadcast=smoke-js-web-4331-3006.hang start identity=44bd2e0b769afd7803edca5fbe9b77eb
+[page] announced: broadcast=smoke-js-web-4331-3006.hang start identity=aba9857a3d7c4ffa7842228ad4d30927
+[page] announced: broadcast=smoke-js-web-4331-3006.hang active=false lost=false
+[page] announced: broadcast=smoke-js-web-4331-3006.hang update identity=ad7c89a45e88412d712b17da4388f3b9
+[page] announced: broadcast=smoke-js-web-4331-3006.hang update identity=aba9857a3d7c4ffa7842228ad4d30927
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang start identity=f11d28df840133aae26b71be6b631809
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang update identity=f11d28df840133aae26b71be6b631809
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang start identity=2507ab1f160dd4ee41d73f28d61037f8
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang start identity=103af1f9b0765015e96033246b18ed54
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang update identity=2507ab1f160dd4ee41d73f28d61037f8
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang update identity=103af1f9b0765015e96033246b18ed54
+[page] subscribe ok: id=1 broadcast=smoke-js-web-4331-3006.hang track=audio
+[page] subscribe ok: id=2 broadcast=smoke-js-web-4331-3006.hang track=video
+[page] subscribe update: id=1 broadcast=smoke-js-web-4331-3006.hang track=audio
+[page] subscribe update: id=2 broadcast=smoke-js-web-4331-3006.hang track=video
+[page] subscribe update: id=1 broadcast=smoke-js-web-4331-3006.hang track=audio
+[page] subscribe update: id=2 broadcast=smoke-js-web-4331-3006.hang track=video
+[page] subscribe update: id=2 broadcast=smoke-js-web-4331-3006.hang track=video
+[page] announced: broadcast=smoke-js-web-4331-3006.hang start identity=e54938aaa74ea7ad37640c7847b5ad06
+[page] announced: broadcast=smoke-js-web-4331-3006.hang update identity=e54938aaa74ea7ad37640c7847b5ad06
+[page] announced: broadcast=smoke-js-web-4331-3006.hang start identity=84d4cea7f7129e375f8defd33956cf0d
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang start identity=92fb6777ca3e6e9d038e99be09bac249
+[page] announced: broadcast=smoke-js-web-4331-3006.hang update identity=84d4cea7f7129e375f8defd33956cf0d
+[page] announced: broadcast=smoke-js-web-4331-3006.hang/.pro/catalog.hang update identity=92fb6777ca3e6e9d038e99be09bac249
+decoded 7 frames from smoke-js-web-4331-3006.hang (vite)
