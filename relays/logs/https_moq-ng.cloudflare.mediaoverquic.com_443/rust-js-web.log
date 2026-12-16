@@ -5,14 +5,14 @@
 [page] https://moq-ng.cloudflare.mediaoverquic.com:443 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[0x4=4096, 0x8=16] bytes=[0x7:29B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4382-20526.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4382-20526.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4382-20526.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4382-20526.hang track=catalog.json
-[page] received catalog hang smoke-rust-4382-20526.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4382-20526.hang track=0.avc3
-[page] join head: group=10334 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4382-20526.hang track=0.avc3
-[page] subscribe ok: id=4 broadcast=smoke-rust-4382-20526.hang track=0.avc3
-[page] join head: group=65400 objects=600588
-decoded 28 frames from smoke-rust-4382-20526.hang (vite)
+[page] announced: broadcast=smoke-rust-4310-32000.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4310-32000.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4310-32000.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4310-32000.hang track=catalog.json
+[page] received catalog hang smoke-rust-4310-32000.hang {video: Object, sync: Object}
+[page] subscribe start: id=4 broadcast=smoke-rust-4310-32000.hang track=0.avc3
+[page] join head: group=10343 objects=1
+[page] subscribe written: id=4 broadcast=smoke-rust-4310-32000.hang track=0.avc3
+[page] subscribe ok: id=4 broadcast=smoke-rust-4310-32000.hang track=0.avc3
+[page] join head: group=63255 objects=697765
+decoded 26 frames from smoke-rust-4310-32000.hang (vite)
