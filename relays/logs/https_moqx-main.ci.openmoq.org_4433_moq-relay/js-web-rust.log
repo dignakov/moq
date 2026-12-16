@@ -1,13 +1,13 @@
-[2m2026-12-16T03:56:35.711801Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m232737067455083
-[2m2026-12-16T03:56:35.715735Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-16T03:56:35.715761Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-16T03:56:35.716000Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-16T03:56:35.716076Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m651961946fd4ec02cc79e96dc7b41aef
-[2m2026-12-16T03:56:35.716472Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://moqx-main.ci.openmoq.org:4433
-[2m2026-12-16T03:56:35.819305Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-16T03:56:35.819342Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://moqx-main.ci.openmoq.org:4433 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-16T03:56:37.208110Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber[0m[2m:[0m no fill to stitch a mid-group stream onto [3mkey[0m[2m=[0m525900 [3mstart[0m[2m=[0m99300
-[2m2026-12-16T03:56:37.208286Z[0m [33m WARN[0m [2mmoq_mux::container::consumer[0m[2m:[0m current group evicted; skipping to next buffered group [3mtrack[0m[2m=[0m"video" [3mgroup[0m[2m=[0m525900 [3merror[0m[2m=[0mMoq(Stream(NotFound))
-[2m2026-12-16T03:56:39.113215Z[0m [33m WARN[0m [2mmoq_mux::container::source[0m[2m:[0m media skipped upstream; resuming at the next group [3mtrack[0m[2m=[0m"video" [3mat[0m[2m=[0m525900µs [3mskipped[0m[2m=[0m2.0489s
-[2m2026-12-16T03:56:39.113655Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
+[2m2026-12-16T18:54:09.842716Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m2254151619404647
+[2m2026-12-16T18:54:09.848055Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-16T18:54:09.848086Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-16T18:54:09.848294Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-16T18:54:09.848424Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://moqx-main.ci.openmoq.org:4433
+[2m2026-12-16T18:54:09.849042Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0mc173240024343382ff63f64dab74ff16
+[2m2026-12-16T18:54:10.002065Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-16T18:54:10.002104Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://moqx-main.ci.openmoq.org:4433 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-16T18:54:11.425723Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber[0m[2m:[0m no fill to stitch a mid-group stream onto [3mkey[0m[2m=[0m416300 [3mstart[0m[2m=[0m249700
+[2m2026-12-16T18:54:11.425878Z[0m [33m WARN[0m [2mmoq_mux::container::consumer[0m[2m:[0m current group evicted; skipping to next buffered group [3mtrack[0m[2m=[0m"video" [3mgroup[0m[2m=[0m416300 [3merror[0m[2m=[0mMoq(Stream(NotFound))
+[2m2026-12-16T18:54:13.138080Z[0m [33m WARN[0m [2mmoq_mux::container::source[0m[2m:[0m media skipped upstream; resuming at the next group [3mtrack[0m[2m=[0m"video" [3mat[0m[2m=[0m416300µs [3mskipped[0m[2m=[0m2.05s
+[2m2026-12-16T18:54:13.138567Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
 Error: Broken pipe (os error 32)

@@ -1,11 +1,11 @@
-[2m2026-12-16T04:00:34.323621Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m6159086430361335
-[2m2026-12-16T04:00:34.335589Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-16T04:00:34.335619Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-16T04:00:34.338245Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
-[2m2026-12-16T04:00:34.338311Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m65bb37b54e743d4bd046dc969d020dfa
-[2m2026-12-16T04:00:34.339251Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io
-[2m2026-12-16T04:00:34.854148Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-16T04:00:34.854187Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-16T04:00:35.159461Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber[0m[2m:[0m subscribe_namespace error [3merr[0m[2m=[0munauthorized [3mreason[0m[2m=[0mnamespace does not belong to the token's appId
-[2m2026-12-16T04:00:35.159517Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber::namespaces[0m[2m:[0m subscribe_namespace failed, continuing without [3merr[0m[2m=[0munauthorized [3mprefix[0m[2m=[0msmoke-rust-4310-6014.hang
-[2m2026-12-16T04:01:04.320425Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
+[2m2026-12-16T18:58:07.535065Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m4158862334700022
+[2m2026-12-16T18:58:07.542434Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-16T18:58:07.542457Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-16T18:58:07.544299Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m no cluster peers configured; running standalone
+[2m2026-12-16T18:58:07.544406Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m0e110bbd982dc47e4db31423052af6fa
+[2m2026-12-16T18:58:07.547944Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io
+[2m2026-12-16T18:58:07.956556Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-16T18:58:07.956597Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://relay.moqt.research.skyway.io [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-16T18:58:08.160638Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber[0m[2m:[0m subscribe_namespace error [3merr[0m[2m=[0munauthorized [3mreason[0m[2m=[0mnamespace does not belong to the token's appId
+[2m2026-12-16T18:58:08.160707Z[0m [33m WARN[0m [2mmoq_net::ietf::subscriber::namespaces[0m[2m:[0m subscribe_namespace failed, continuing without [3merr[0m[2m=[0munauthorized [3mprefix[0m[2m=[0msmoke-rust-4287-12686.hang
+[2m2026-12-16T18:58:37.532850Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
