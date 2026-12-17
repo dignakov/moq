@@ -3,15 +3,15 @@
 [page] negotiated protocol: moq-lite-07
 [page] https://cdn.moq.dev:443 connected via WebTransport
 [page] https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
-[page] announced: remove= add=smoke-rust-4287-4074.hang
-[page] announced: broadcast=smoke-rust-4287-4074.hang start identity=aa8ef518170574635d269fb4b4879353
-[page] subscribe start: id=0 broadcast=smoke-rust-4287-4074.hang track=catalog.json
-[page] announced: broadcast=smoke-rust-4287-4074.hang/.pro/catalog.hang start identity=bf259db9fe14cc1b65b2657c21b4a99e
-[page] subscribe ok: id=0 broadcast=smoke-rust-4287-4074.hang track=catalog.json
-[page] received catalog hang smoke-rust-4287-4074.hang {video: Object, sync: Object}
-[page] subscribe start: id=1 broadcast=smoke-rust-4287-4074.hang track=0.avc3
-[page] subscribe ok: id=1 broadcast=smoke-rust-4287-4074.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4287-4074.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4287-4074.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4287-4074.hang track=0.avc3
-decoded 16 frames from smoke-rust-4287-4074.hang (vite)
+[page] announced: remove= add=smoke-rust-4505-16764.hang
+[page] announced: broadcast=smoke-rust-4505-16764.hang start identity=6426815aa2a373b86e22fa9c99c1caa6
+[page] subscribe start: id=0 broadcast=smoke-rust-4505-16764.hang track=catalog.json
+[page] announced: broadcast=smoke-rust-4505-16764.hang/.pro/catalog.hang start identity=6752024fa73ac30cd7c6c2ffa6a84178
+[page] subscribe ok: id=0 broadcast=smoke-rust-4505-16764.hang track=catalog.json
+[page] received catalog hang smoke-rust-4505-16764.hang {video: Object, sync: Object}
+[page] subscribe start: id=1 broadcast=smoke-rust-4505-16764.hang track=0.avc3
+[page] subscribe ok: id=1 broadcast=smoke-rust-4505-16764.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4505-16764.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4505-16764.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4505-16764.hang track=0.avc3
+decoded 24 frames from smoke-rust-4505-16764.hang (vite)
