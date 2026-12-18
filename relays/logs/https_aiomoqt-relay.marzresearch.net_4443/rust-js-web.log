@@ -3,16 +3,10 @@
 [page] negotiated protocol: moqt-22
 [page] https://aiomoqt-relay.marzresearch.net:4443 connected via WebTransport
 [page] https://aiomoqt-relay.marzresearch.net:4443 negotiated ALPN: moqt-22
-[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=3698651520699862658] bytes=[0x7:31B]
-[page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4505-15519.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4505-15519.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4505-15519.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4505-15519.hang track=catalog.json
-[page] received catalog hang smoke-rust-4505-15519.hang {video: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-rust-4505-15519.hang track=0.avc3
-[page] join head: group=10364 objects=1
-[page] subscribe written: id=4 broadcast=smoke-rust-4505-15519.hang track=0.avc3
-[page] subscribe ok: id=4 broadcast=smoke-rust-4505-15519.hang track=0.avc3
-[page] join head: group=1016804 objects=125650
-decoded 8 frames from smoke-rust-4505-15519.hang (vite)
+[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=15095511436591536918] bytes=[0x7:31B]
+[page] GOAWAY redirect refused: RefusedRedirect: GOAWAY redirect refused: the GOAWAY redirect leaves the current host
+    at _H (http://localhost:44161/assets/index-CWqGoFRi.js:3:611958)
+    at #O (http://localhost:44161/assets/index-CWqGoFRi.js:3:620649)
+    at http://localhost:44161/assets/index-CWqGoFRi.js:3:618740
+[page] subscribe_namespace error: The WebTransport connection is not open.
+decoded 0 frames from smoke-rust-4221-31456.hang (vite)

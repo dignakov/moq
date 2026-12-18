@@ -3,20 +3,10 @@
 [page] negotiated protocol: moqt-22
 [page] https://aiomoqt-relay.marzresearch.net:4443 connected via WebTransport
 [page] https://aiomoqt-relay.marzresearch.net:4443 negotiated ALPN: moqt-22
-[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=17250754865899526820] bytes=[0x7:31B]
-[page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-js-web-4505-1086.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-js-web-4505-1086.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-js-web-4505-1086.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-js-web-4505-1086.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4505-1086.hang {video: Object, audio: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-js-web-4505-1086.hang track=audio
-[page] subscribe start: id=6 broadcast=smoke-js-web-4505-1086.hang track=video
-[page] join head: group=587 objects=1
-[page] subscribe written: id=4 broadcast=smoke-js-web-4505-1086.hang track=audio
-[page] subscribe written: id=6 broadcast=smoke-js-web-4505-1086.hang track=video
-[page] subscribe ok: id=4 broadcast=smoke-js-web-4505-1086.hang track=audio
-[page] subscribe ok: id=6 broadcast=smoke-js-web-4505-1086.hang track=video
-[page] a head with an End of Range cannot be stitched, joining at the next whole group
-[page] dropping a group with no head: alias=2 group=611100 start=200400
-decoded 1 frames from smoke-js-web-4505-1086.hang (vite)
+[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=10647791131138926875] bytes=[0x7:31B]
+[page] GOAWAY redirect refused: RefusedRedirect: GOAWAY redirect refused: the GOAWAY redirect leaves the current host
+    at _H (http://localhost:40049/assets/index-CWqGoFRi.js:3:611958)
+    at #O (http://localhost:40049/assets/index-CWqGoFRi.js:3:620649)
+    at http://localhost:40049/assets/index-CWqGoFRi.js:3:618740
+[page] subscribe_namespace error: The WebTransport connection is not open.
+decoded 0 frames from smoke-js-web-4221-4874.hang (vite)

@@ -5,18 +5,16 @@
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-js-web-4505-23690.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-js-web-4505-23690.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-js-web-4505-23690.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-js-web-4505-23690.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4505-23690.hang {video: Object, audio: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-js-web-4505-23690.hang track=audio
-[page] subscribe start: id=6 broadcast=smoke-js-web-4505-23690.hang track=video
-[page] subscribe written: id=4 broadcast=smoke-js-web-4505-23690.hang track=audio
-[page] subscribe written: id=6 broadcast=smoke-js-web-4505-23690.hang track=video
-[page] subscribe ok: id=4 broadcast=smoke-js-web-4505-23690.hang track=audio
-[page] subscribe ok: id=6 broadcast=smoke-js-web-4505-23690.hang track=video
-[page] joining fetch: id=8 group=473600
-[page] a gap in the head cannot be stitched, joining at the next whole group
-[page] dropping a group with no head: alias=5809078044849036461 group=473600 start=150000
-decoded 1 frames from smoke-js-web-4505-23690.hang (vite)
+[page] announced: broadcast=smoke-js-web-4221-26735.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-js-web-4221-26735.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-js-web-4221-26735.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-js-web-4221-26735.hang track=catalog.json
+[page] joining fetch: id=4 group=362
+[page] snapshot frame refused; waiting for a newer group: group=362 SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at _Q (http://localhost:38985/assets/index-CWqGoFRi.js:3:679772)
+    at CQ.delta (http://localhost:38985/assets/index-CWqGoFRi.js:3:681405)
+    at #c (http://localhost:38985/assets/index-CWqGoFRi.js:3:682745)
+    at #s (http://localhost:38985/assets/index-CWqGoFRi.js:3:682512)
+[page] join head: group=362 objects=2
+decoded 0 frames from smoke-js-web-4221-26735.hang (vite)
