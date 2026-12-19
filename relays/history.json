@@ -1,22 +1,22 @@
 [
   {
-    "generated": "2026-12-18T14:56:00Z",
-    "run_url": "https://github.com/dignakov/moq/actions/runs/50316482384",
+    "generated": "2026-12-19T14:05:41Z",
+    "run_url": "https://github.com/dignakov/moq/actions/runs/50494646943",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 0,
+        "passed": 1,
         "total": 1
       },
       "https://aiomoqt-relay.marzresearch.net:4443/": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 0,
+        "passed": 6,
         "total": 6
       },
       "https://lminiero.it:9000": {
@@ -36,11 +36,11 @@
         "total": 1
       },
       "https://us-west-2.relay.quicr.org:33437/relay": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 5,
+        "passed": 6,
         "total": 6
       },
       "moqt://us-west-2.relay.quicr.org:33437": {
@@ -96,11 +96,11 @@
         "total": 1
       },
       "https://draft-18-interop.cloudflare.mediaoverquic.com:443/moq": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 4,
+        "passed": 6,
         "total": 6
       },
       "moqt://moq-ng.cloudflare.mediaoverquic.com:443": {

@@ -1,10 +1,9 @@
-publishing smoke-js-web-4221-4874.hang (fake camera, vite) to https://aiomoqt-relay.marzresearch.net:4443/
+publishing smoke-js-web-4366-29300.hang (fake camera, vite) to https://aiomoqt-relay.marzresearch.net:4443/
 [page] negotiated protocol: moqt-22
 [page] https://aiomoqt-relay.marzresearch.net:4443 connected via WebTransport
 [page] https://aiomoqt-relay.marzresearch.net:4443 negotiated ALPN: moqt-22
 [page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
-[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=17692597917005774833] bytes=[0x7:31B]
-[page] GOAWAY redirect refused: RefusedRedirect: GOAWAY redirect refused: the GOAWAY redirect leaves the current host
-    at _H (http://localhost:40941/assets/index-CWqGoFRi.js:3:611958)
-    at #O (http://localhost:40941/assets/index-CWqGoFRi.js:3:620649)
-    at http://localhost:40941/assets/index-CWqGoFRi.js:3:618740
+[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=3501742705678549274] bytes=[0x7:32B]
+[page] publish ok: broadcast=smoke-js-web-4366-29300.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4366-29300.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4366-29300.hang track=audio
