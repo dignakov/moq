@@ -1,2146 +1,5 @@
 {
   "sources": {
-    "bench-rust-standalone": {
-      "commit": "80bc3a07d0c58adf3cc2076998ebf8503d7ad73a",
-      "base": "80bc3a07d0c58adf3cc2076998ebf8503d7ad73a",
-      "threshold_pct": 10,
-      "cases": [
-        {
-          "name": "rust/auth/rs/moq-auth/benches/jwt.rs::jwt::sign[ES256]",
-          "base_ns": 18011.0,
-          "current_ns": 18038.0,
-          "change": {
-            "value": 1.0011,
-            "lower": 0.99986,
-            "upper": 1.0034
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/jwt.rs::jwt::sign[EdDSA]",
-          "base_ns": 13872.0,
-          "current_ns": 13873.0,
-          "change": {
-            "value": 1.0002,
-            "lower": 0.9984,
-            "upper": 1.0017
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/jwt.rs::jwt::sign[HS256]",
-          "base_ns": 474.36,
-          "current_ns": 474.41,
-          "change": {
-            "value": 1.0009,
-            "lower": 0.99727,
-            "upper": 1.0026
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/jwt.rs::jwt::sign[RS256]",
-          "base_ns": 552027,
-          "current_ns": 552757,
-          "change": {
-            "value": 1.0012,
-            "lower": 0.99983,
-            "upper": 1.0023
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/jwt.rs::jwt::verify[ES256]",
-          "base_ns": 38140.0,
-          "current_ns": 38257.0,
-          "change": {
-            "value": 1.0033,
-            "lower": 1.0006,
-            "upper": 1.0071
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/jwt.rs::jwt::verify[EdDSA]",
-          "base_ns": 27111.0,
-          "current_ns": 27780.0,
-          "change": {
-            "value": 1.024,
-            "lower": 1.0149,
-            "upper": 1.0281
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/jwt.rs::jwt::verify[HS256]",
-          "base_ns": 1188.3,
-          "current_ns": 1189.5,
-          "change": {
-            "value": 1.0017,
-            "lower": 0.99894,
-            "upper": 1.0051
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/jwt.rs::jwt::verify[RS256]",
-          "base_ns": 15238.0,
-          "current_ns": 15241.0,
-          "change": {
-            "value": 1.0,
-            "lower": 0.99904,
-            "upper": 1.0014
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[1/dir16]",
-          "base_ns": 77984.0,
-          "current_ns": 77980.0,
-          "change": {
-            "value": 0.99894,
-            "lower": 0.99457,
-            "upper": 1.0098
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[1/file]",
-          "base_ns": 76742.0,
-          "current_ns": 77303.0,
-          "change": {
-            "value": 1.0079,
-            "lower": 1.0004,
-            "upper": 1.0138
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[1/set16]",
-          "base_ns": 77858.0,
-          "current_ns": 77740.0,
-          "change": {
-            "value": 0.99832,
-            "lower": 0.99378,
-            "upper": 1.0025
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[16/dir16]",
-          "base_ns": 314570.0,
-          "current_ns": 315970.0,
-          "change": {
-            "value": 1.0045,
-            "lower": 0.98979,
-            "upper": 1.0234
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[16/file]",
-          "base_ns": 304229,
-          "current_ns": 305160.0,
-          "change": {
-            "value": 1.0018,
-            "lower": 0.98544,
-            "upper": 1.0168
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[16/rotate]",
-          "base_ns": 271400.0,
-          "current_ns": 273830.0,
-          "change": {
-            "value": 1.0079,
-            "lower": 0.99326,
-            "upper": 1.0271
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[16/set16]",
-          "base_ns": 313220.0,
-          "current_ns": 308030,
-          "change": {
-            "value": 0.98318,
-            "lower": 0.96894,
-            "upper": 0.9985
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[64/dir16]",
-          "base_ns": 1092155,
-          "current_ns": 1097123,
-          "change": {
-            "value": 0.99121,
-            "lower": 0.97505,
-            "upper": 1.0103
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[64/file]",
-          "base_ns": 1063692,
-          "current_ns": 1059800.0,
-          "change": {
-            "value": 0.99721,
-            "lower": 0.97951,
-            "upper": 1.0135
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[64/refuse]",
-          "base_ns": 531216,
-          "current_ns": 532560.0,
-          "change": {
-            "value": 1.0034,
-            "lower": 0.98633,
-            "upper": 1.0176
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::clients[64/set16]",
-          "base_ns": 1068088,
-          "current_ns": 1061800.0,
-          "change": {
-            "value": 0.99704,
-            "lower": 0.98001,
-            "upper": 1.0125
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[ES256/dir]",
-          "base_ns": 55561.0,
-          "current_ns": 55335.0,
-          "change": {
-            "value": 0.99406,
-            "lower": 0.98879,
-            "upper": 1.0035
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[ES256/file]",
-          "base_ns": 55293.0,
-          "current_ns": 55512.0,
-          "change": {
-            "value": 1.0036,
-            "lower": 0.99916,
-            "upper": 1.0091
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[ES256/set]",
-          "base_ns": 55397.0,
-          "current_ns": 55071.0,
-          "change": {
-            "value": 0.99469,
-            "lower": 0.98812,
-            "upper": 0.99917
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[ES384/dir]",
-          "base_ns": 151960.0,
-          "current_ns": 151384,
-          "change": {
-            "value": 0.99537,
-            "lower": 0.99304,
-            "upper": 0.99878
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[ES384/file]",
-          "base_ns": 152210,
-          "current_ns": 152230.0,
-          "change": {
-            "value": 1.0005,
-            "lower": 0.99621,
-            "upper": 1.0053
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[ES384/set]",
-          "base_ns": 151840.0,
-          "current_ns": 151590.0,
-          "change": {
-            "value": 0.99816,
-            "lower": 0.99298,
-            "upper": 1.0027
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[EdDSA/dir]",
-          "base_ns": 45949.0,
-          "current_ns": 45560.0,
-          "change": {
-            "value": 0.99182,
-            "lower": 0.98824,
-            "upper": 0.99459
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[EdDSA/file]",
-          "base_ns": 45480.0,
-          "current_ns": 45169.0,
-          "change": {
-            "value": 0.99453,
-            "lower": 0.98786,
-            "upper": 0.99752
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[EdDSA/set]",
-          "base_ns": 45055.0,
-          "current_ns": 45259.0,
-          "change": {
-            "value": 1.0044,
-            "lower": 0.99881,
-            "upper": 1.0073
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[HS256/dir]",
-          "base_ns": 18480.0,
-          "current_ns": 18303.0,
-          "change": {
-            "value": 0.99368,
-            "lower": 0.98467,
-            "upper": 1.0057
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[HS256/file]",
-          "base_ns": 18571.0,
-          "current_ns": 18236.0,
-          "change": {
-            "value": 0.97854,
-            "lower": 0.96769,
-            "upper": 1.0041
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[HS256/set]",
-          "base_ns": 18382.0,
-          "current_ns": 17714.0,
-          "change": {
-            "value": 0.97102,
-            "lower": 0.95054,
-            "upper": 0.98985
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[HS384/dir]",
-          "base_ns": 18845.0,
-          "current_ns": 18688.0,
-          "change": {
-            "value": 0.99189,
-            "lower": 0.98504,
-            "upper": 0.99971
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[HS384/file]",
-          "base_ns": 18209.0,
-          "current_ns": 18293.0,
-          "change": {
-            "value": 1.0027,
-            "lower": 0.99618,
-            "upper": 1.011
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[HS384/set]",
-          "base_ns": 18499.0,
-          "current_ns": 18562.0,
-          "change": {
-            "value": 1.0038,
-            "lower": 0.99643,
-            "upper": 1.011
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[HS512/dir]",
-          "base_ns": 18645.0,
-          "current_ns": 18783.0,
-          "change": {
-            "value": 1.0047,
-            "lower": 0.99354,
-            "upper": 1.016
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[HS512/file]",
-          "base_ns": 18602.0,
-          "current_ns": 18483.0,
-          "change": {
-            "value": 0.99175,
-            "lower": 0.9839,
-            "upper": 0.99825
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[HS512/set]",
-          "base_ns": 18798.0,
-          "current_ns": 18569.0,
-          "change": {
-            "value": 0.98658,
-            "lower": 0.96748,
-            "upper": 0.99811
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[PS256/dir]",
-          "base_ns": 34435.0,
-          "current_ns": 34429.0,
-          "change": {
-            "value": 0.99951,
-            "lower": 0.98967,
-            "upper": 1.0079
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[PS256/file]",
-          "base_ns": 34080.0,
-          "current_ns": 34104.0,
-          "change": {
-            "value": 0.99779,
-            "lower": 0.99321,
-            "upper": 1.0062
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[PS256/set]",
-          "base_ns": 37997.0,
-          "current_ns": 37807.0,
-          "change": {
-            "value": 0.99365,
-            "lower": 0.97569,
-            "upper": 1.0113
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[PS384/dir]",
-          "base_ns": 34467.0,
-          "current_ns": 34308,
-          "change": {
-            "value": 0.99637,
-            "lower": 0.99178,
-            "upper": 0.99964
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[PS384/file]",
-          "base_ns": 34364.0,
-          "current_ns": 34218.0,
-          "change": {
-            "value": 0.99594,
-            "lower": 0.989,
-            "upper": 1.0033
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[PS384/set]",
-          "base_ns": 34309.0,
-          "current_ns": 34228.0,
-          "change": {
-            "value": 0.9983,
-            "lower": 0.99318,
-            "upper": 1.0043
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[PS512/dir]",
-          "base_ns": 34572.0,
-          "current_ns": 34524.0,
-          "change": {
-            "value": 0.99716,
-            "lower": 0.9917,
-            "upper": 1.0017
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[PS512/file]",
-          "base_ns": 34366.0,
-          "current_ns": 34011.0,
-          "change": {
-            "value": 0.99434,
-            "lower": 0.98776,
-            "upper": 0.99951
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[PS512/set]",
-          "base_ns": 34049.0,
-          "current_ns": 33819.0,
-          "change": {
-            "value": 0.99504,
-            "lower": 0.99008,
-            "upper": 1.0006
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[RS256/dir]",
-          "base_ns": 33501.0,
-          "current_ns": 33471.0,
-          "change": {
-            "value": 0.99906,
-            "lower": 0.99199,
-            "upper": 1.0035
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[RS256/file]",
-          "base_ns": 33441.0,
-          "current_ns": 33113.0,
-          "change": {
-            "value": 0.9908,
-            "lower": 0.98602,
-            "upper": 0.99788
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[RS256/set]",
-          "base_ns": 33475.0,
-          "current_ns": 33560.0,
-          "change": {
-            "value": 1.0034,
-            "lower": 0.99719,
-            "upper": 1.0096
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[RS384/dir]",
-          "base_ns": 33258.0,
-          "current_ns": 33996.0,
-          "change": {
-            "value": 1.021,
-            "lower": 1.0101,
-            "upper": 1.0265
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[RS384/file]",
-          "base_ns": 33388.0,
-          "current_ns": 33303.0,
-          "change": {
-            "value": 0.99612,
-            "lower": 0.99223,
-            "upper": 1.0015
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[RS384/set]",
-          "base_ns": 33430.0,
-          "current_ns": 33232.0,
-          "change": {
-            "value": 0.99768,
-            "lower": 0.98911,
-            "upper": 1.0034
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[RS512/dir]",
-          "base_ns": 34021.0,
-          "current_ns": 33582.0,
-          "change": {
-            "value": 0.98861,
-            "lower": 0.98327,
-            "upper": 0.99286
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[RS512/file]",
-          "base_ns": 33328.0,
-          "current_ns": 33527.0,
-          "change": {
-            "value": 1.0067,
-            "lower": 0.99859,
-            "upper": 1.0143
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::decide[RS512/set]",
-          "base_ns": 33340,
-          "current_ns": 33322.0,
-          "change": {
-            "value": 1.0004,
-            "lower": 0.9953,
-            "upper": 1.004
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::http[ES256]",
-          "base_ns": 79915.0,
-          "current_ns": 78655.0,
-          "change": {
-            "value": 0.98705,
-            "lower": 0.97369,
-            "upper": 1.0061
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::http[HS256]",
-          "base_ns": 39669.0,
-          "current_ns": 39717.0,
-          "change": {
-            "value": 1.0051,
-            "lower": 0.98976,
-            "upper": 1.0157
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::refuse[expired]",
-          "base_ns": 55757.0,
-          "current_ns": 55803.0,
-          "change": {
-            "value": 1.0009,
-            "lower": 0.99312,
-            "upper": 1.0123
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::refuse[forged]",
-          "base_ns": 54275.0,
-          "current_ns": 54669.0,
-          "change": {
-            "value": 1.0064,
-            "lower": 0.99818,
-            "upper": 1.0116
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::refuse[malformed]",
-          "base_ns": 329.67,
-          "current_ns": 315.59,
-          "change": {
-            "value": 0.96126,
-            "lower": 0.95614,
-            "upper": 0.98091
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::refuse[missing_kid]",
-          "base_ns": 826.73,
-          "current_ns": 823.92,
-          "change": {
-            "value": 0.99557,
-            "lower": 0.98687,
-            "upper": 1.003
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::refuse[unknown_kid]",
-          "base_ns": 15467.0,
-          "current_ns": 15589.0,
-          "change": {
-            "value": 1.0031,
-            "lower": 0.9964,
-            "upper": 1.0209
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::sessions[0]",
-          "base_ns": 18640.0,
-          "current_ns": 18593.0,
-          "change": {
-            "value": 0.99845,
-            "lower": 0.97976,
-            "upper": 1.0103
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::sessions[1024]",
-          "base_ns": 25257.0,
-          "current_ns": 25113.0,
-          "change": {
-            "value": 0.99694,
-            "lower": 0.97987,
-            "upper": 1.0153
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::sessions[16384]",
-          "base_ns": 350350.0,
-          "current_ns": 337893,
-          "change": {
-            "value": 0.95827,
-            "lower": 0.94268,
-            "upper": 0.97874
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::set[1/first]",
-          "base_ns": 55462.0,
-          "current_ns": 55176.0,
-          "change": {
-            "value": 0.99425,
-            "lower": 0.98514,
-            "upper": 1.0131
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::set[1/last]",
-          "base_ns": 55000.0,
-          "current_ns": 55032.0,
-          "change": {
-            "value": 0.99895,
-            "lower": 0.99359,
-            "upper": 1.0082
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::set[1/missing]",
-          "base_ns": 16477.0,
-          "current_ns": 16263.0,
-          "change": {
-            "value": 0.98931,
-            "lower": 0.97733,
-            "upper": 0.9983
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::set[16/first]",
-          "base_ns": 55129.0,
-          "current_ns": 55105.0,
-          "change": {
-            "value": 0.99894,
-            "lower": 0.99478,
-            "upper": 1.0054
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::set[16/last]",
-          "base_ns": 55469.0,
-          "current_ns": 55206.0,
-          "change": {
-            "value": 0.99484,
-            "lower": 0.99081,
-            "upper": 1.0013
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::set[16/missing]",
-          "base_ns": 16274.0,
-          "current_ns": 16381.0,
-          "change": {
-            "value": 1.0123,
-            "lower": 0.9982,
-            "upper": 1.0316
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::set[256/first]",
-          "base_ns": 55053.0,
-          "current_ns": 55259.0,
-          "change": {
-            "value": 1.003,
-            "lower": 0.9981,
-            "upper": 1.011
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::set[256/last]",
-          "base_ns": 55324.0,
-          "current_ns": 55150.0,
-          "change": {
-            "value": 0.99734,
-            "lower": 0.98969,
-            "upper": 1.0025
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::set[256/missing]",
-          "base_ns": 16230.0,
-          "current_ns": 16397.0,
-          "change": {
-            "value": 1.0188,
-            "lower": 1.0061,
-            "upper": 1.0238
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::header",
-          "base_ns": 276.56,
-          "current_ns": 276.21,
-          "change": {
-            "value": 0.99865,
-            "lower": 0.99421,
-            "upper": 1.0014
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[ES256]",
-          "base_ns": 71.243,
-          "current_ns": 71.28,
-          "change": {
-            "value": 0.99862,
-            "lower": 0.98427,
-            "upper": 1.0137
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[ES384]",
-          "base_ns": 72.77,
-          "current_ns": 72.736,
-          "change": {
-            "value": 0.99816,
-            "lower": 0.98601,
-            "upper": 1.004
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[EdDSA]",
-          "base_ns": 67.858,
-          "current_ns": 68.684,
-          "change": {
-            "value": 1.0048,
-            "lower": 0.99828,
-            "upper": 1.0247
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[HS256]",
-          "base_ns": 68.205,
-          "current_ns": 68.167,
-          "change": {
-            "value": 0.99893,
-            "lower": 0.99197,
-            "upper": 1.0069
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[HS384]",
-          "base_ns": 68.89,
-          "current_ns": 69.451,
-          "change": {
-            "value": 1.0033,
-            "lower": 0.99472,
-            "upper": 1.0201
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[HS512]",
-          "base_ns": 69.089,
-          "current_ns": 69.849,
-          "change": {
-            "value": 1.0175,
-            "lower": 1.0042,
-            "upper": 1.0277
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[PS256]",
-          "base_ns": 77.443,
-          "current_ns": 77.735,
-          "change": {
-            "value": 1.0047,
-            "lower": 0.99489,
-            "upper": 1.0144
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[PS384]",
-          "base_ns": 77.166,
-          "current_ns": 77.294,
-          "change": {
-            "value": 0.99986,
-            "lower": 0.9935,
-            "upper": 1.0134
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[PS512]",
-          "base_ns": 77.566,
-          "current_ns": 77.268,
-          "change": {
-            "value": 0.99597,
-            "lower": 0.9855,
-            "upper": 1.0028
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[RS256]",
-          "base_ns": 77.709,
-          "current_ns": 76.671,
-          "change": {
-            "value": 0.98673,
-            "lower": 0.97758,
-            "upper": 0.99107
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[RS384]",
-          "base_ns": 77.756,
-          "current_ns": 77.286,
-          "change": {
-            "value": 0.99468,
-            "lower": 0.98678,
-            "upper": 0.99922
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::import[RS512]",
-          "base_ns": 76.922,
-          "current_ns": 77.804,
-          "change": {
-            "value": 1.0118,
-            "lower": 1.0047,
-            "upper": 1.0144
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::lookup[16]",
-          "base_ns": 71.693,
-          "current_ns": 71.568,
-          "change": {
-            "value": 0.99848,
-            "lower": 0.99512,
-            "upper": 1.0018
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::lookup[1]",
-          "base_ns": 71.282,
-          "current_ns": 71.221,
-          "change": {
-            "value": 0.99942,
-            "lower": 0.9974,
-            "upper": 1.0017
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::lookup[256]",
-          "base_ns": 57.728,
-          "current_ns": 57.45,
-          "change": {
-            "value": 0.99372,
-            "lower": 0.99018,
-            "upper": 0.99936
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[ES256]",
-          "base_ns": 664.33,
-          "current_ns": 668.94,
-          "change": {
-            "value": 1.0048,
-            "lower": 1.0002,
-            "upper": 1.0132
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[ES384]",
-          "base_ns": 697.6,
-          "current_ns": 694.23,
-          "change": {
-            "value": 0.99871,
-            "lower": 0.9885,
-            "upper": 1.0048
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[EdDSA]",
-          "base_ns": 541.71,
-          "current_ns": 538.09,
-          "change": {
-            "value": 0.9938,
-            "lower": 0.98767,
-            "upper": 0.99732
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[HS256]",
-          "base_ns": 486.55,
-          "current_ns": 478.95,
-          "change": {
-            "value": 0.99175,
-            "lower": 0.97182,
-            "upper": 0.99632
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[HS384]",
-          "base_ns": 500.04,
-          "current_ns": 503.9,
-          "change": {
-            "value": 1.004,
-            "lower": 0.99779,
-            "upper": 1.0138
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[HS512]",
-          "base_ns": 507.17,
-          "current_ns": 507.83,
-          "change": {
-            "value": 1.0026,
-            "lower": 0.99965,
-            "upper": 1.0111
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[PS256]",
-          "base_ns": 853.16,
-          "current_ns": 855.2,
-          "change": {
-            "value": 1.0023,
-            "lower": 0.99282,
-            "upper": 1.0064
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[PS384]",
-          "base_ns": 832.98,
-          "current_ns": 851.07,
-          "change": {
-            "value": 1.0171,
-            "lower": 1.0053,
-            "upper": 1.0242
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[PS512]",
-          "base_ns": 834.9,
-          "current_ns": 835.42,
-          "change": {
-            "value": 1.0031,
-            "lower": 0.99342,
-            "upper": 1.0202
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[RS256]",
-          "base_ns": 832.31,
-          "current_ns": 836.14,
-          "change": {
-            "value": 1.0056,
-            "lower": 0.99844,
-            "upper": 1.0212
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[RS384]",
-          "base_ns": 836.89,
-          "current_ns": 838.24,
-          "change": {
-            "value": 0.99886,
-            "lower": 0.98207,
-            "upper": 1.0103
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_key[RS512]",
-          "base_ns": 834.94,
-          "current_ns": 831.0,
-          "change": {
-            "value": 0.99512,
-            "lower": 0.98641,
-            "upper": 0.99965
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_set[16]",
-          "base_ns": 9884.1,
-          "current_ns": 9921.8,
-          "change": {
-            "value": 1.0027,
-            "lower": 0.99937,
-            "upper": 1.0068
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_set[1]",
-          "base_ns": 666.0,
-          "current_ns": 668.47,
-          "change": {
-            "value": 1.0041,
-            "lower": 0.99863,
-            "upper": 1.0075
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::parse_set[256]",
-          "base_ns": 157390.0,
-          "current_ns": 158060.0,
-          "change": {
-            "value": 1.0047,
-            "lower": 1.0022,
-            "upper": 1.0067
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::read_std",
-          "base_ns": 1859.4,
-          "current_ns": 1850.0,
-          "change": {
-            "value": 0.99403,
-            "lower": 0.98441,
-            "upper": 0.99911
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::read_tokio",
-          "base_ns": 16965.0,
-          "current_ns": 16932.0,
-          "change": {
-            "value": 1.0037,
-            "lower": 0.98359,
-            "upper": 1.0152
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[ES256]",
-          "base_ns": 38213.0,
-          "current_ns": 38229.0,
-          "change": {
-            "value": 0.9999,
-            "lower": 0.99837,
-            "upper": 1.0018
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[ES384]",
-          "base_ns": 133550.0,
-          "current_ns": 133570.0,
-          "change": {
-            "value": 1.0001,
-            "lower": 0.99949,
-            "upper": 1.001
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[EdDSA]",
-          "base_ns": 28406.0,
-          "current_ns": 28389.0,
-          "change": {
-            "value": 0.99932,
-            "lower": 0.99866,
-            "upper": 1.0005
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[HS256]",
-          "base_ns": 1383.2,
-          "current_ns": 1380.5,
-          "change": {
-            "value": 0.99839,
-            "lower": 0.99309,
-            "upper": 1.0081
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[HS384]",
-          "base_ns": 1764.8,
-          "current_ns": 1761.8,
-          "change": {
-            "value": 1.0003,
-            "lower": 0.99389,
-            "upper": 1.0044
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[HS512]",
-          "base_ns": 1781.5,
-          "current_ns": 1778.6,
-          "change": {
-            "value": 0.99792,
-            "lower": 0.9956,
-            "upper": 0.99971
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[PS256]",
-          "base_ns": 16201.0,
-          "current_ns": 16193.0,
-          "change": {
-            "value": 0.9997,
-            "lower": 0.999,
-            "upper": 1.0002
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[PS384]",
-          "base_ns": 16514.0,
-          "current_ns": 16521.0,
-          "change": {
-            "value": 1.0004,
-            "lower": 0.99952,
-            "upper": 1.0008
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[PS512]",
-          "base_ns": 16340.0,
-          "current_ns": 16342.0,
-          "change": {
-            "value": 1.0004,
-            "lower": 0.99921,
-            "upper": 1.0013
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[RS256]",
-          "base_ns": 15604.0,
-          "current_ns": 15591.0,
-          "change": {
-            "value": 0.99902,
-            "lower": 0.9986,
-            "upper": 1.0003
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[RS384]",
-          "base_ns": 15719.0,
-          "current_ns": 15703.0,
-          "change": {
-            "value": 0.99901,
-            "lower": 0.99851,
-            "upper": 1.0002
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_cold[RS512]",
-          "base_ns": 15697.0,
-          "current_ns": 15702.0,
-          "change": {
-            "value": 1.0004,
-            "lower": 0.99947,
-            "upper": 1.0013
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[ES256]",
-          "base_ns": 37967.0,
-          "current_ns": 37973.0,
-          "change": {
-            "value": 0.99983,
-            "lower": 0.99869,
-            "upper": 1.0014
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[ES384]",
-          "base_ns": 133210.0,
-          "current_ns": 133150.0,
-          "change": {
-            "value": 0.99962,
-            "lower": 0.99883,
-            "upper": 1.0005
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[EdDSA]",
-          "base_ns": 28318.0,
-          "current_ns": 28302.0,
-          "change": {
-            "value": 0.99952,
-            "lower": 0.99824,
-            "upper": 1.0004
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[HS256]",
-          "base_ns": 1295.0,
-          "current_ns": 1291.6,
-          "change": {
-            "value": 0.99789,
-            "lower": 0.99412,
-            "upper": 1.0005
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[HS384]",
-          "base_ns": 1654.9,
-          "current_ns": 1657.4,
-          "change": {
-            "value": 1.0026,
-            "lower": 0.99987,
-            "upper": 1.0088
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[HS512]",
-          "base_ns": 1664.2,
-          "current_ns": 1669.4,
-          "change": {
-            "value": 1.0033,
-            "lower": 1.0003,
-            "upper": 1.0061
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[PS256]",
-          "base_ns": 15976.0,
-          "current_ns": 15975.0,
-          "change": {
-            "value": 0.9999,
-            "lower": 0.99908,
-            "upper": 1.0008
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[PS384]",
-          "base_ns": 16287.0,
-          "current_ns": 16280.0,
-          "change": {
-            "value": 0.99955,
-            "lower": 0.99856,
-            "upper": 1.0003
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[PS512]",
-          "base_ns": 16139.0,
-          "current_ns": 16121.0,
-          "change": {
-            "value": 0.99922,
-            "lower": 0.99833,
-            "upper": 0.99968
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[RS256]",
-          "base_ns": 15346.0,
-          "current_ns": 15353.0,
-          "change": {
-            "value": 1.0004,
-            "lower": 0.99926,
-            "upper": 1.0013
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[RS384]",
-          "base_ns": 15453.0,
-          "current_ns": 15466.0,
-          "change": {
-            "value": 1.0005,
-            "lower": 0.9996,
-            "upper": 1.0019
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/auth/rs/moq-auth/benches/verify.rs::stage::verify_warm[RS512]",
-          "base_ns": 15477.0,
-          "current_ns": 15487.0,
-          "change": {
-            "value": 1.0006,
-            "lower": 1.0003,
-            "upper": 1.0014
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/gst/rs/moq-gst/benches/catalog.rs::moqsink_eos::eos[renditions=1/1]",
-          "base_ns": 1655.9,
-          "current_ns": 1659.6,
-          "change": {
-            "value": 1.0021,
-            "lower": 0.99906,
-            "upper": 1.0084
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/gst/rs/moq-gst/benches/catalog.rs::moqsink_eos::eos[renditions=1/64]",
-          "base_ns": 105350.0,
-          "current_ns": 105610.0,
-          "change": {
-            "value": 1.0023,
-            "lower": 0.99627,
-            "upper": 1.0056
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/gst/rs/moq-gst/benches/catalog.rs::moqsink_eos::eos[renditions=1/8]",
-          "base_ns": 13288.0,
-          "current_ns": 13177.0,
-          "change": {
-            "value": 0.99245,
-            "lower": 0.98793,
-            "upper": 0.99948
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/gst/rs/moq-gst/benches/catalog.rs::moqsink_eos::eos[renditions=16/1]",
-          "base_ns": 2355.1,
-          "current_ns": 2346.9,
-          "change": {
-            "value": 0.99671,
-            "lower": 0.99117,
-            "upper": 1.0045
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/gst/rs/moq-gst/benches/catalog.rs::moqsink_eos::eos[renditions=16/64]",
-          "base_ns": 151220.0,
-          "current_ns": 151000.0,
-          "change": {
-            "value": 1.0019,
-            "lower": 0.99794,
-            "upper": 1.011
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/gst/rs/moq-gst/benches/catalog.rs::moqsink_eos::eos[renditions=16/8]",
-          "base_ns": 18827.0,
-          "current_ns": 18914.0,
-          "change": {
-            "value": 1.0033,
-            "lower": 0.99675,
-            "upper": 1.01
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/gst/rs/moq-gst/benches/catalog.rs::moqsink_eos::eos[renditions=64/1]",
-          "base_ns": 4293.3,
-          "current_ns": 4315.8,
-          "change": {
-            "value": 1.0053,
-            "lower": 1.0024,
-            "upper": 1.0102
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/gst/rs/moq-gst/benches/catalog.rs::moqsink_eos::eos[renditions=64/64]",
-          "base_ns": 275380.0,
-          "current_ns": 274380.0,
-          "change": {
-            "value": 0.99669,
-            "lower": 0.99341,
-            "upper": 0.99917
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/gst/rs/moq-gst/benches/catalog.rs::moqsink_eos::eos[renditions=64/8]",
-          "base_ns": 34325.0,
-          "current_ns": 34378.0,
-          "change": {
-            "value": 1.0032,
-            "lower": 0.99835,
-            "upper": 1.0073
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_parse[16tracks/16entries]",
-          "base_ns": 38056.0,
-          "current_ns": 38010.0,
-          "change": {
-            "value": 0.99931,
-            "lower": 0.99676,
-            "upper": 1.0015
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_parse[16tracks/1entries]",
-          "base_ns": 6551.9,
-          "current_ns": 6664.7,
-          "change": {
-            "value": 1.0085,
-            "lower": 0.99837,
-            "upper": 1.0192
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_parse[16tracks/4entries]",
-          "base_ns": 12706.0,
-          "current_ns": 12744.0,
-          "change": {
-            "value": 1.0046,
-            "lower": 1.0009,
-            "upper": 1.0087
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_parse[1tracks/16entries]",
-          "base_ns": 33733.0,
-          "current_ns": 33682.0,
-          "change": {
-            "value": 0.99864,
-            "lower": 0.99507,
-            "upper": 1.0032
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_parse[1tracks/1entries]",
-          "base_ns": 2441.8,
-          "current_ns": 2436.3,
-          "change": {
-            "value": 0.99879,
-            "lower": 0.99678,
-            "upper": 1.0024
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_parse[1tracks/4entries]",
-          "base_ns": 8553.4,
-          "current_ns": 8564.3,
-          "change": {
-            "value": 1.0014,
-            "lower": 0.99973,
-            "upper": 1.0024
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_parse[256tracks/16entries]",
-          "base_ns": 106190.0,
-          "current_ns": 105700.0,
-          "change": {
-            "value": 0.99547,
-            "lower": 0.99036,
-            "upper": 1.0011
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_parse[256tracks/1entries]",
-          "base_ns": 72478.0,
-          "current_ns": 71892.0,
-          "change": {
-            "value": 0.9902,
-            "lower": 0.98515,
-            "upper": 0.99599
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_parse[256tracks/4entries]",
-          "base_ns": 78544.0,
-          "current_ns": 78888.0,
-          "change": {
-            "value": 1.0041,
-            "lower": 0.99601,
-            "upper": 1.0063
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_serialize[16tracks/16entries]",
-          "base_ns": 322890.0,
-          "current_ns": 333350.0,
-          "change": {
-            "value": 1.007,
-            "lower": 1.0005,
-            "upper": 1.018
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_serialize[16tracks/1entries]",
-          "base_ns": 13257.0,
-          "current_ns": 13130.0,
-          "change": {
-            "value": 0.99273,
-            "lower": 0.98951,
-            "upper": 0.99635
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_serialize[16tracks/4entries]",
-          "base_ns": 69560.0,
-          "current_ns": 78036.0,
-          "change": {
-            "value": 1.1218,
-            "lower": 1.0303,
-            "upper": 1.1457
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_serialize[1tracks/16entries]",
-          "base_ns": 10024.0,
-          "current_ns": 10038.0,
-          "change": {
-            "value": 1.0018,
-            "lower": 0.99861,
-            "upper": 1.0063
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_serialize[1tracks/1entries]",
-          "base_ns": 10215.0,
-          "current_ns": 9894.0,
-          "change": {
-            "value": 0.99028,
-            "lower": 0.96862,
-            "upper": 0.99972
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_serialize[1tracks/4entries]",
-          "base_ns": 10552.0,
-          "current_ns": 10526.0,
-          "change": {
-            "value": 0.99867,
-            "lower": 0.99368,
-            "upper": 1.0007
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_serialize[256tracks/16entries]",
-          "base_ns": 379940.0,
-          "current_ns": 379630.0,
-          "change": {
-            "value": 0.99798,
-            "lower": 0.98645,
-            "upper": 1.0062
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_serialize[256tracks/1entries]",
-          "base_ns": 64705.0,
-          "current_ns": 64763.0,
-          "change": {
-            "value": 0.99844,
-            "lower": 0.98946,
-            "upper": 1.0128
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/msf/rs/moq-msf/benches/catalog.rs::msf_serialize[256tracks/4entries]",
-          "base_ns": 116980.0,
-          "current_ns": 116510.0,
-          "change": {
-            "value": 0.99658,
-            "lower": 0.99117,
-            "upper": 0.99986
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-00/1s/1streams]",
-          "base_ns": 82797.0,
-          "current_ns": 83513.0,
-          "change": {
-            "value": 1.0106,
-            "lower": 1.005,
-            "upper": 1.0142
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-00/1s/8streams]",
-          "base_ns": 754330.0,
-          "current_ns": 743634,
-          "change": {
-            "value": 0.98435,
-            "lower": 0.97056,
-            "upper": 1.0032
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-00/64s/1streams]",
-          "base_ns": 6823600.0,
-          "current_ns": 6861000.0,
-          "change": {
-            "value": 1.0081,
-            "lower": 0.99255,
-            "upper": 1.0224
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-00/64s/8streams]",
-          "base_ns": 52688874,
-          "current_ns": 52589736,
-          "change": {
-            "value": 0.99961,
-            "lower": 0.9946,
-            "upper": 1.0119
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-00/8s/1streams]",
-          "base_ns": 850170.0,
-          "current_ns": 822376,
-          "change": {
-            "value": 0.96423,
-            "lower": 0.95122,
-            "upper": 0.98653
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-00/8s/8streams]",
-          "base_ns": 6671100.0,
-          "current_ns": 6676600.0,
-          "change": {
-            "value": 1.0009,
-            "lower": 0.9899,
-            "upper": 1.0174
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-01/1s/1streams]",
-          "base_ns": 74942.0,
-          "current_ns": 74818.0,
-          "change": {
-            "value": 0.99776,
-            "lower": 0.99235,
-            "upper": 1.0078
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-01/1s/8streams]",
-          "base_ns": 667280.0,
-          "current_ns": 648600.0,
-          "change": {
-            "value": 0.98402,
-            "lower": 0.97432,
-            "upper": 0.998
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-01/64s/1streams]",
-          "base_ns": 6360500.0,
-          "current_ns": 6363000.0,
-          "change": {
-            "value": 0.99657,
-            "lower": 0.98772,
-            "upper": 1.0095
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-01/64s/8streams]",
-          "base_ns": 47732502,
-          "current_ns": 47697000.0,
-          "change": {
-            "value": 0.99859,
-            "lower": 0.92482,
-            "upper": 1.0126
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-01/8s/1streams]",
-          "base_ns": 693689,
-          "current_ns": 726470.0,
-          "change": {
-            "value": 1.0448,
-            "lower": 1.0185,
-            "upper": 1.0606
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-01/8s/8streams]",
-          "base_ns": 6011031,
-          "current_ns": 5944707,
-          "change": {
-            "value": 0.99354,
-            "lower": 0.97697,
-            "upper": 1.01
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-02/1s/1streams]",
-          "base_ns": 113970.0,
-          "current_ns": 74088.0,
-          "change": {
-            "value": 0.65052,
-            "lower": 0.64131,
-            "upper": 0.66926
-          },
-          "verdict": "faster"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-02/1s/8streams]",
-          "base_ns": 649790.0,
-          "current_ns": 641731,
-          "change": {
-            "value": 0.98291,
-            "lower": 0.97379,
-            "upper": 0.99979
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-02/64s/1streams]",
-          "base_ns": 6231600.0,
-          "current_ns": 6200790,
-          "change": {
-            "value": 0.99316,
-            "lower": 0.9818,
-            "upper": 1.0098
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-02/64s/8streams]",
-          "base_ns": 47431000.0,
-          "current_ns": 47298991,
-          "change": {
-            "value": 0.99648,
-            "lower": 0.97669,
-            "upper": 1.0055
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-02/8s/1streams]",
-          "base_ns": 691130.0,
-          "current_ns": 664500.0,
-          "change": {
-            "value": 0.96825,
-            "lower": 0.94615,
-            "upper": 0.98278
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[pipe/qmux-02/8s/8streams]",
-          "base_ns": 5923200.0,
-          "current_ns": 5883510,
-          "change": {
-            "value": 0.99731,
-            "lower": 0.98598,
-            "upper": 1.0102
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-00/1s/1streams]",
-          "base_ns": 134710.0,
-          "current_ns": 135350.0,
-          "change": {
-            "value": 1.0056,
-            "lower": 0.99994,
-            "upper": 1.0128
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-00/1s/8streams]",
-          "base_ns": 1206900.0,
-          "current_ns": 1191900.0,
-          "change": {
-            "value": 0.99425,
-            "lower": 0.98205,
-            "upper": 1.0066
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-00/64s/1streams]",
-          "base_ns": 9932300.0,
-          "current_ns": 9954753,
-          "change": {
-            "value": 1.0007,
-            "lower": 0.99002,
-            "upper": 1.0143
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-00/64s/8streams]",
-          "base_ns": 76836760,
-          "current_ns": 76553386,
-          "change": {
-            "value": 0.99715,
-            "lower": 0.98732,
-            "upper": 1.012
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-00/8s/1streams]",
-          "base_ns": 1304022,
-          "current_ns": 1293600.0,
-          "change": {
-            "value": 0.98926,
-            "lower": 0.97298,
-            "upper": 1.0002
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-00/8s/8streams]",
-          "base_ns": 9680600.0,
-          "current_ns": 9648620,
-          "change": {
-            "value": 0.99734,
-            "lower": 0.98373,
-            "upper": 1.0065
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-01/1s/1streams]",
-          "base_ns": 123020.0,
-          "current_ns": 143890.0,
-          "change": {
-            "value": 1.1658,
-            "lower": 1.011,
-            "upper": 1.3386
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-01/1s/8streams]",
-          "base_ns": 1127872,
-          "current_ns": 1106300.0,
-          "change": {
-            "value": 0.97952,
-            "lower": 0.96107,
-            "upper": 0.99969
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-01/64s/1streams]",
-          "base_ns": 8922615,
-          "current_ns": 8856373,
-          "change": {
-            "value": 0.9962,
-            "lower": 0.98536,
-            "upper": 1.0078
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-01/64s/8streams]",
-          "base_ns": 68367000.0,
-          "current_ns": 67895163,
-          "change": {
-            "value": 0.99281,
-            "lower": 0.98169,
-            "upper": 1.0034
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-01/8s/1streams]",
-          "base_ns": 1166258,
-          "current_ns": 1102888,
-          "change": {
-            "value": 0.94464,
-            "lower": 0.9163,
-            "upper": 0.97277
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-01/8s/8streams]",
-          "base_ns": 8583600.0,
-          "current_ns": 8595835,
-          "change": {
-            "value": 0.99843,
-            "lower": 0.99151,
-            "upper": 1.0117
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-02/1s/1streams]",
-          "base_ns": 152560.0,
-          "current_ns": 120059,
-          "change": {
-            "value": 0.79172,
-            "lower": 0.75507,
-            "upper": 0.82009
-          },
-          "verdict": "faster"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-02/1s/8streams]",
-          "base_ns": 1108100.0,
-          "current_ns": 1103424,
-          "change": {
-            "value": 0.996,
-            "lower": 0.98098,
-            "upper": 1.0075
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-02/64s/1streams]",
-          "base_ns": 9014400.0,
-          "current_ns": 8953500.0,
-          "change": {
-            "value": 0.99708,
-            "lower": 0.98178,
-            "upper": 1.0014
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-02/64s/8streams]",
-          "base_ns": 68736934,
-          "current_ns": 68629440,
-          "change": {
-            "value": 0.99782,
-            "lower": 0.99442,
-            "upper": 1.0082
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-02/8s/1streams]",
-          "base_ns": 1140608,
-          "current_ns": 1130576,
-          "change": {
-            "value": 0.98572,
-            "lower": 0.97818,
-            "upper": 1.0063
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/qmux/rs/qmux/benches/receive.rs::qmux_receive[ws/qmux-02/8s/8streams]",
-          "base_ns": 8615608,
-          "current_ns": 8617566,
-          "change": {
-            "value": 0.99583,
-            "lower": 0.97794,
-            "upper": 1.0105
-          },
-          "verdict": "unchanged"
-        }
-      ]
-    },
     "bench-rust-uring": {
       "commit": "80bc3a07d0c58adf3cc2076998ebf8503d7ad73a",
       "base": "80bc3a07d0c58adf3cc2076998ebf8503d7ad73a",
@@ -2148,452 +7,452 @@
       "cases": [
         {
           "name": "rust/uring-echo_quic/rs/moq-uring/benches/echo_quic.rs::echo_quic::udp[all-off]",
-          "base_ns": 13088000.0,
-          "current_ns": 12108990,
+          "base_ns": 14319233,
+          "current_ns": 14157052,
           "change": {
-            "value": 0.9346,
-            "lower": 0.90492,
-            "upper": 0.98222
+            "value": 0.99886,
+            "lower": 0.9721,
+            "upper": 1.0305
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-echo_quic/rs/moq-uring/benches/echo_quic.rs::echo_quic::udp[all-on]",
-          "base_ns": 3203300.0,
-          "current_ns": 3147700.0,
+          "base_ns": 3424428,
+          "current_ns": 3473848,
           "change": {
-            "value": 0.9799,
-            "lower": 0.96552,
-            "upper": 0.99647
+            "value": 1.0129,
+            "lower": 0.99582,
+            "upper": 1.0308
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-echo_quic/rs/moq-uring/benches/echo_quic.rs::echo_quic::udp[no-gro]",
-          "base_ns": 4223848,
-          "current_ns": 4205699,
+          "base_ns": 4513200.0,
+          "current_ns": 4555894,
           "change": {
-            "value": 0.99791,
-            "lower": 0.97697,
-            "upper": 1.0119
+            "value": 1.0026,
+            "lower": 0.98787,
+            "upper": 1.0224
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-echo_quic/rs/moq-uring/benches/echo_quic.rs::echo_quic::udp[no-gso]",
-          "base_ns": 5237786,
-          "current_ns": 5214281,
+          "base_ns": 5463300.0,
+          "current_ns": 5533562,
           "change": {
-            "value": 0.99471,
-            "lower": 0.97838,
-            "upper": 1.0144
+            "value": 0.99869,
+            "lower": 0.98586,
+            "upper": 1.0226
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-echo_quic/rs/moq-uring/benches/echo_quic.rs::echo_quic::udp[oneshot]",
-          "base_ns": 3665411,
-          "current_ns": 3612565,
+          "base_ns": 4018600.0,
+          "current_ns": 3948859,
           "change": {
-            "value": 0.99023,
-            "lower": 0.9721,
-            "upper": 1.0113
+            "value": 0.98485,
+            "lower": 0.9703,
+            "upper": 1.0018
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-session_lite/rs/moq-uring/benches/session_lite.rs::session_lite[all-off]",
-          "base_ns": 17252173,
-          "current_ns": 17134657,
+          "base_ns": 18698570,
+          "current_ns": 19307000.0,
           "change": {
-            "value": 0.99324,
-            "lower": 0.97646,
-            "upper": 1.0138
+            "value": 1.0381,
+            "lower": 1.018,
+            "upper": 1.0607
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-session_lite/rs/moq-uring/benches/session_lite.rs::session_lite[all-on]",
-          "base_ns": 2686927,
-          "current_ns": 2688471,
+          "base_ns": 2900384,
+          "current_ns": 2918280,
           "change": {
-            "value": 0.99766,
-            "lower": 0.98326,
-            "upper": 1.0153
+            "value": 1.0072,
+            "lower": 0.99118,
+            "upper": 1.024
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-session_lite/rs/moq-uring/benches/session_lite.rs::session_lite[no-gro]",
-          "base_ns": 4847598,
-          "current_ns": 4831757,
+          "base_ns": 5074332,
+          "current_ns": 5071660,
           "change": {
-            "value": 0.99803,
-            "lower": 0.98219,
-            "upper": 1.0134
+            "value": 1.0001,
+            "lower": 0.98277,
+            "upper": 1.0061
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-session_lite/rs/moq-uring/benches/session_lite.rs::session_lite[no-gso]",
-          "base_ns": 6395674,
-          "current_ns": 6407500.0,
+          "base_ns": 6661008,
+          "current_ns": 6611800.0,
           "change": {
-            "value": 0.99874,
-            "lower": 0.98452,
-            "upper": 1.0128
+            "value": 0.992,
+            "lower": 0.97343,
+            "upper": 1.0061
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-session_lite/rs/moq-uring/benches/session_lite.rs::session_lite[oneshot]",
-          "base_ns": 3514700.0,
-          "current_ns": 3523500.0,
+          "base_ns": 3732101,
+          "current_ns": 3725600.0,
           "change": {
-            "value": 1.0011,
-            "lower": 0.98589,
-            "upper": 1.0216
+            "value": 0.99774,
+            "lower": 0.98465,
+            "upper": 1.0137
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-timers/rs/moq-uring/benches/timers.rs::timers::rearm[1024]",
-          "base_ns": 74.803,
-          "current_ns": 74.649,
+          "base_ns": 74.797,
+          "current_ns": 74.771,
           "change": {
-            "value": 0.99979,
-            "lower": 0.99529,
-            "upper": 1.0061
+            "value": 0.99984,
+            "lower": 0.99836,
+            "upper": 1.0013
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-timers/rs/moq-uring/benches/timers.rs::timers::rearm[16384]",
-          "base_ns": 88.101,
-          "current_ns": 88.52,
+          "base_ns": 87.93,
+          "current_ns": 88.959,
           "change": {
-            "value": 1.0014,
-            "lower": 0.9974,
-            "upper": 1.0062
+            "value": 0.99956,
+            "lower": 0.99408,
+            "upper": 1.0122
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-timers/rs/moq-uring/benches/timers.rs::timers::rearm[1]",
-          "base_ns": 48.063,
-          "current_ns": 47.731,
+          "base_ns": 47.726,
+          "current_ns": 48.022,
           "change": {
-            "value": 0.99411,
-            "lower": 0.99019,
-            "upper": 0.99981
+            "value": 1.0074,
+            "lower": 1.0011,
+            "upper": 1.0123
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-timers/rs/moq-uring/benches/timers.rs::timers::rearm[64]",
-          "base_ns": 59.509,
-          "current_ns": 59.29,
+          "base_ns": 59.373,
+          "current_ns": 59.252,
           "change": {
-            "value": 0.99766,
-            "lower": 0.99338,
-            "upper": 1.0019
+            "value": 0.99788,
+            "lower": 0.99604,
+            "upper": 0.9998
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmmsg_gro-off_gso-off]",
-          "base_ns": 17239572,
-          "current_ns": 17292702,
+          "base_ns": 17303991,
+          "current_ns": 17319812,
           "change": {
-            "value": 1.0036,
-            "lower": 0.99872,
-            "upper": 1.007
+            "value": 1.0009,
+            "lower": 0.99542,
+            "upper": 1.0071
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmmsg_gro-off_gso-on]",
-          "base_ns": 7699615,
-          "current_ns": 7683700.0,
+          "base_ns": 7792220,
+          "current_ns": 7748200.0,
           "change": {
-            "value": 0.99995,
-            "lower": 0.9885,
-            "upper": 1.0066
+            "value": 0.99376,
+            "lower": 0.97581,
+            "upper": 1.0075
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmmsg_gro-on_gso-off]",
-          "base_ns": 17263296,
-          "current_ns": 17268544,
+          "base_ns": 17326582,
+          "current_ns": 17266000.0,
           "change": {
-            "value": 0.99944,
-            "lower": 0.99238,
-            "upper": 1.0043
+            "value": 0.99639,
+            "lower": 0.99005,
+            "upper": 1.0047
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmmsg_gro-on_gso-on]",
-          "base_ns": 1704382,
-          "current_ns": 1699800.0,
+          "base_ns": 1707200.0,
+          "current_ns": 1706778,
           "change": {
-            "value": 0.99724,
-            "lower": 0.99524,
-            "upper": 1.0003
+            "value": 1.0002,
+            "lower": 0.99651,
+            "upper": 1.0018
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmsg_gro-off_gso-off]",
-          "base_ns": 19527000.0,
-          "current_ns": 19524976,
+          "base_ns": 19557414,
+          "current_ns": 19514425,
           "change": {
-            "value": 1.0012,
-            "lower": 0.99201,
-            "upper": 1.0056
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmsg_gro-off_gso-on]",
-          "base_ns": 9901960,
-          "current_ns": 9891952,
-          "change": {
-            "value": 0.99929,
-            "lower": 0.99613,
-            "upper": 1.0038
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmsg_gro-on_gso-off]",
-          "base_ns": 19506000.0,
-          "current_ns": 19534000.0,
-          "change": {
-            "value": 1.0006,
-            "lower": 0.99562,
-            "upper": 1.0087
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmsg_gro-on_gso-on]",
-          "base_ns": 1638640,
-          "current_ns": 1637500.0,
-          "change": {
-            "value": 0.99932,
-            "lower": 0.99435,
-            "upper": 1.003
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/uring-udp_uring/rs/moq-uring/benches/udp_uring.rs::udp_io_uring[recvmsg-multishot_gro-off_gso-off]",
-          "base_ns": 17552625,
-          "current_ns": 17565650,
-          "change": {
-            "value": 1.0002,
-            "lower": 0.98534,
-            "upper": 1.0061
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/uring-udp_uring/rs/moq-uring/benches/udp_uring.rs::udp_io_uring[recvmsg-multishot_gro-off_gso-on]",
-          "base_ns": 7324346,
-          "current_ns": 7345891,
-          "change": {
-            "value": 1.0007,
-            "lower": 0.99109,
-            "upper": 1.0084
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/uring-udp_uring/rs/moq-uring/benches/udp_uring.rs::udp_io_uring[recvmsg-multishot_gro-on_gso-off]",
-          "base_ns": 17670221,
-          "current_ns": 17587243,
-          "change": {
-            "value": 0.99758,
-            "lower": 0.98173,
-            "upper": 1.0044
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/uring-udp_uring/rs/moq-uring/benches/udp_uring.rs::udp_io_uring[recvmsg-multishot_gro-on_gso-on]",
-          "base_ns": 1797942,
-          "current_ns": 1771953,
-          "change": {
-            "value": 0.98723,
-            "lower": 0.97887,
-            "upper": 0.99689
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-1/1]",
-          "base_ns": 37522.0,
-          "current_ns": 37425,
-          "change": {
-            "value": 0.99952,
-            "lower": 0.97709,
-            "upper": 1.0087
-          },
-          "verdict": "unchanged"
-        },
-        {
-          "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-1/64]",
-          "base_ns": 2620771,
-          "current_ns": 2618791,
-          "change": {
-            "value": 0.99892,
-            "lower": 0.98203,
+            "value": 0.99811,
+            "lower": 0.98672,
             "upper": 1.0113
           },
           "verdict": "unchanged"
         },
         {
-          "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-1/8]",
-          "base_ns": 314530.0,
-          "current_ns": 314550.0,
+          "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmsg_gro-off_gso-on]",
+          "base_ns": 9908500.0,
+          "current_ns": 9934600.0,
           "change": {
-            "value": 0.99982,
-            "lower": 0.99263,
-            "upper": 1.0044
+            "value": 1.0036,
+            "lower": 0.99273,
+            "upper": 1.0151
+          },
+          "verdict": "unchanged"
+        },
+        {
+          "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmsg_gro-on_gso-off]",
+          "base_ns": 19513275,
+          "current_ns": 19570000.0,
+          "change": {
+            "value": 1.0015,
+            "lower": 0.99512,
+            "upper": 1.009
+          },
+          "verdict": "unchanged"
+        },
+        {
+          "name": "rust/uring-udp_tokio/rs/moq-uring/benches/udp_tokio.rs::udp_tokio_epoll[recvmsg_gro-on_gso-on]",
+          "base_ns": 1654700.0,
+          "current_ns": 1647800.0,
+          "change": {
+            "value": 0.99226,
+            "lower": 0.98592,
+            "upper": 0.99876
+          },
+          "verdict": "unchanged"
+        },
+        {
+          "name": "rust/uring-udp_uring/rs/moq-uring/benches/udp_uring.rs::udp_io_uring[recvmsg-multishot_gro-off_gso-off]",
+          "base_ns": 17553692,
+          "current_ns": 17533139,
+          "change": {
+            "value": 1.0005,
+            "lower": 0.99535,
+            "upper": 1.0075
+          },
+          "verdict": "unchanged"
+        },
+        {
+          "name": "rust/uring-udp_uring/rs/moq-uring/benches/udp_uring.rs::udp_io_uring[recvmsg-multishot_gro-off_gso-on]",
+          "base_ns": 7467944,
+          "current_ns": 7366743,
+          "change": {
+            "value": 0.99213,
+            "lower": 0.97664,
+            "upper": 1.0032
+          },
+          "verdict": "unchanged"
+        },
+        {
+          "name": "rust/uring-udp_uring/rs/moq-uring/benches/udp_uring.rs::udp_io_uring[recvmsg-multishot_gro-on_gso-off]",
+          "base_ns": 17576476,
+          "current_ns": 17619700,
+          "change": {
+            "value": 1.0006,
+            "lower": 0.99666,
+            "upper": 1.0067
+          },
+          "verdict": "unchanged"
+        },
+        {
+          "name": "rust/uring-udp_uring/rs/moq-uring/benches/udp_uring.rs::udp_io_uring[recvmsg-multishot_gro-on_gso-on]",
+          "base_ns": 1792165,
+          "current_ns": 1788462,
+          "change": {
+            "value": 0.99947,
+            "lower": 0.99285,
+            "upper": 1.0026
+          },
+          "verdict": "unchanged"
+        },
+        {
+          "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-1/1]",
+          "base_ns": 38511.0,
+          "current_ns": 38550.0,
+          "change": {
+            "value": 0.9987,
+            "lower": 0.98909,
+            "upper": 1.0079
+          },
+          "verdict": "unchanged"
+        },
+        {
+          "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-1/64]",
+          "base_ns": 3135407,
+          "current_ns": 3112607,
+          "change": {
+            "value": 0.99066,
+            "lower": 0.98235,
+            "upper": 1.0046
+          },
+          "verdict": "unchanged"
+        },
+        {
+          "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-1/8]",
+          "base_ns": 338000.0,
+          "current_ns": 336890.0,
+          "change": {
+            "value": 0.99521,
+            "lower": 0.99065,
+            "upper": 1.0047
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-256/1]",
-          "base_ns": 37662.0,
-          "current_ns": 37599.0,
+          "base_ns": 40026.0,
+          "current_ns": 39608.0,
           "change": {
-            "value": 0.99668,
-            "lower": 0.98436,
-            "upper": 1.0045
+            "value": 0.98407,
+            "lower": 0.97817,
+            "upper": 1.0028
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-256/64]",
-          "base_ns": 2646300,
-          "current_ns": 2608458,
+          "base_ns": 2870111,
+          "current_ns": 2857000.0,
           "change": {
-            "value": 0.98627,
-            "lower": 0.97446,
-            "upper": 1.0054
+            "value": 0.99623,
+            "lower": 0.98652,
+            "upper": 1.0
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-256/8]",
-          "base_ns": 318460.0,
-          "current_ns": 317590.0,
+          "base_ns": 341810.0,
+          "current_ns": 340780.0,
           "change": {
-            "value": 0.9948,
-            "lower": 0.98757,
-            "upper": 1.0029
+            "value": 0.99395,
+            "lower": 0.98312,
+            "upper": 1.01
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-4096/1]",
-          "base_ns": 77755,
-          "current_ns": 76711,
+          "base_ns": 81034.0,
+          "current_ns": 79266.0,
           "change": {
-            "value": 0.98658,
-            "lower": 0.98219,
-            "upper": 0.9902
+            "value": 0.9754,
+            "lower": 0.96928,
+            "upper": 0.98079
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-4096/64]",
-          "base_ns": 2712859,
-          "current_ns": 2632240,
+          "base_ns": 3075800.0,
+          "current_ns": 2888000.0,
           "change": {
-            "value": 0.96846,
-            "lower": 0.058876,
-            "upper": 0.98748
+            "value": 0.93914,
+            "lower": 0.93127,
+            "upper": 0.95256
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-unreachable_dials/rs/moq-uring/benches/unreachable_dials.rs::unreachable_dials[handshakes-4096/8]",
-          "base_ns": 367760.0,
-          "current_ns": 349887,
+          "base_ns": 452920.0,
+          "current_ns": 414240.0,
           "change": {
-            "value": 0.95869,
-            "lower": 0.92503,
-            "upper": 0.98133
+            "value": 0.91532,
+            "lower": 0.90336,
+            "upper": 0.92802
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-web_headers/rs/moq-uring/benches/web_headers.rs::web_headers[pending-0/ready-16]",
-          "base_ns": 201295,
-          "current_ns": 198730.0,
+          "base_ns": 204378,
+          "current_ns": 200720.0,
           "change": {
-            "value": 0.99926,
-            "lower": 0.88565,
-            "upper": 1.1131
+            "value": 0.98798,
+            "lower": 0.89322,
+            "upper": 1.038
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-web_headers/rs/moq-uring/benches/web_headers.rs::web_headers[pending-0/ready-1]",
-          "base_ns": 109427,
-          "current_ns": 109050.0,
+          "base_ns": 108103,
+          "current_ns": 110340.0,
           "change": {
-            "value": 0.99832,
-            "lower": 0.93785,
-            "upper": 1.1342
+            "value": 1.0039,
+            "lower": 0.66356,
+            "upper": 1.1907
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-web_headers/rs/moq-uring/benches/web_headers.rs::web_headers[pending-256/ready-16]",
-          "base_ns": 1052525,
-          "current_ns": 1067900.0,
+          "base_ns": 1073000.0,
+          "current_ns": 1077257,
           "change": {
-            "value": 1.0133,
-            "lower": 0.9746,
-            "upper": 1.0962
+            "value": 1.0002,
+            "lower": 0.92891,
+            "upper": 1.0249
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-web_headers/rs/moq-uring/benches/web_headers.rs::web_headers[pending-256/ready-1]",
-          "base_ns": 964135,
-          "current_ns": 961487,
+          "base_ns": 985202,
+          "current_ns": 973774,
           "change": {
-            "value": 0.99523,
-            "lower": 0.95725,
-            "upper": 1.0244
+            "value": 0.99326,
+            "lower": 0.91201,
+            "upper": 1.0597
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-web_headers/rs/moq-uring/benches/web_headers.rs::web_headers[pending-64/ready-16]",
-          "base_ns": 420820.0,
-          "current_ns": 437098,
+          "base_ns": 424520.0,
+          "current_ns": 423205,
           "change": {
-            "value": 1.0312,
-            "lower": 0.94884,
-            "upper": 1.0683
+            "value": 1.0274,
+            "lower": 0.93044,
+            "upper": 1.0903
           },
           "verdict": "unchanged"
         },
         {
           "name": "rust/uring-web_headers/rs/moq-uring/benches/web_headers.rs::web_headers[pending-64/ready-1]",
-          "base_ns": 331363,
-          "current_ns": 334863,
+          "base_ns": 328350.0,
+          "current_ns": 340390.0,
           "change": {
-            "value": 1.0333,
-            "lower": 0.88134,
-            "upper": 1.0883
+            "value": 1.0403,
+            "lower": 0.93709,
+            "upper": 1.2322
           },
           "verdict": "unchanged"
         }
