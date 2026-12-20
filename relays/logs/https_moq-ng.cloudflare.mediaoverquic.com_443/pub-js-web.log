@@ -1,8 +1,19 @@
-publishing smoke-js-web-4366-6419.hang (fake camera, vite) to https://moq-ng.cloudflare.mediaoverquic.com:443
+publishing smoke-js-web-4261-6187.hang (fake camera, vite) to https://moq-ng.cloudflare.mediaoverquic.com:443
+[page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
 [page] negotiated protocol: moqt-22
 [page] https://moq-ng.cloudflare.mediaoverquic.com:443 connected via WebTransport
 [page] https://moq-ng.cloudflare.mediaoverquic.com:443 negotiated ALPN: moqt-22
 [page] peer SETUP options: vars=[0x4=4096, 0x8=16] bytes=[0x7:29B]
-[page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
-[page] publish ok: broadcast=smoke-js-web-4366-6419.hang track=catalog.json
-[page] publish done: broadcast=smoke-js-web-4366-6419.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4261-6187.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4261-6187.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4261-6187.hang track=audio
+[page error] frame timestamp doesn't fit its track
+[page error] must start with a keyframe
+[page error] must start with a keyframe
+[page] publish done: broadcast=smoke-js-web-4261-6187.hang track=catalog.json
+[page] publish done: broadcast=smoke-js-web-4261-6187.hang track=video
+[page] publish done: broadcast=smoke-js-web-4261-6187.hang track=audio
+[page error] must start with a keyframe
+[page error] must start with a keyframe
+[page error] must start with a keyframe
+[page error] must start with a keyframe

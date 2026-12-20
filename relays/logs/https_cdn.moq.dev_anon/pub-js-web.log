@@ -1,27 +1,40 @@
-publishing smoke-js-web-4366-29005.hang (fake camera, vite) to https://cdn.moq.dev/anon
+publishing smoke-js-web-4261-457.hang (fake camera, vite) to https://cdn.moq.dev/anon
 [page] negotiated protocol: moq-lite-07
 [page] https://cdn.moq.dev:443 connected via WebTransport
 [page] https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
 [page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
-[page] announce: broadcast=smoke-js-web-4366-29005.hang active=true identity=02a49e016c6c4a696e374e9fa7494b77
-[page] publish ok: broadcast=smoke-js-web-4366-29005.hang track=catalog.json
-[page] track info: broadcast=smoke-js-web-4366-29005.hang track=catalog.json
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=catalog.json
-[page] track info: broadcast=smoke-js-web-4366-29005.hang track=audio
-[page] track info: broadcast=smoke-js-web-4366-29005.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=catalog.json
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4366-29005.hang track=audio
-[page] publish ok: broadcast=smoke-js-web-4366-29005.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=catalog.json
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4366-29005.hang track=video
-[page] publish error: broadcast=smoke-js-web-4366-29005.hang track=video error=remote error: 1
-[page] publish error: broadcast=smoke-js-web-4366-29005.hang track=audio error=remote error: 1
+[page] announce: broadcast=smoke-js-web-4261-457.hang active=true identity=c7e1200e7fad31b5eaae09a38296715a
+[page] track info: broadcast=smoke-js-web-4261-457.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4261-457.hang track=catalog.json
+[page] subscribe update: broadcast=smoke-js-web-4261-457.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4261-457.hang track=video
+[page] track info: broadcast=smoke-js-web-4261-457.hang track=video
+[page] track info: broadcast=smoke-js-web-4261-457.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4261-457.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4261-457.hang track=catalog.json
+[page error] frame timestamp doesn't fit its track
+[page] publish cancelled: broadcast=smoke-js-web-4261-457.hang track=video
+[page] publish error: broadcast=smoke-js-web-4261-457.hang track=audio error=The stream was aborted by the remote server
+[page error] must start with a keyframe
+[page] publish ok: broadcast=smoke-js-web-4261-457.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4261-457.hang track=audio
+[page error] must start with a keyframe
+[page] subscribe update: broadcast=smoke-js-web-4261-457.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4261-457.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4261-457.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4261-457.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4261-457.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4261-457.hang track=video
+[page error] must start with a keyframe
+[page error] must start with a keyframe
+[page error] must start with a keyframe
+[page error] must start with a keyframe
+[page error] must start with a keyframe
+[page] subscribe update: broadcast=smoke-js-web-4261-457.hang track=video
+[page] publish cancelled: broadcast=smoke-js-web-4261-457.hang track=audio
+[page] publish error: broadcast=smoke-js-web-4261-457.hang track=video error=The stream was aborted by the remote server
+[page error] must start with a keyframe
+[page error] must start with a keyframe
+[page error] must start with a keyframe
+[page error] must start with a keyframe
+[page error] must start with a keyframe
