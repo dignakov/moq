@@ -4,11 +4,11 @@ Running interop tests...
   Relay:  ghcr.io/nttcom/moq-wasm/interop-relay:latest
   Client: ghcr.io/englishm/moq-interop-runner-moq-dev-js-client:latest
   URL:    moqt://relay:4443
-time="2026-12-20T14:29:11Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-20T14:29:11Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-20T14:29:11Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-20T14:29:11Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
-time="2026-12-20T14:29:11Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-21T17:59:20Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-21T17:59:20Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-21T17:59:20Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-21T17:59:20Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-21T17:59:20Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
  Container runner-upstream-relay-1 Recreate 
  Container runner-upstream-relay-1 Recreated 
  Container runner-upstream-test-client-1 Recreate 
@@ -17,12 +17,12 @@ Attaching to relay-1, test-client-1
  Container runner-upstream-relay-1 Starting 
  Container runner-upstream-relay-1 Started 
  Container runner-upstream-relay-1 Waiting 
-relay-1  | [2m2026-12-20T14:29:11.781518Z[0m [32m INFO[0m [2mtelemetry_otlp[0m[2m:[0m [2m311:[0m logging initialized [3mservice_name[0m[2m=[0mrelay [3mresource_attributes[0m[2m=[0m[("host.name", "9029cab34978"), ("relay.hostname", "9029cab34978"), ("relay.id", "relay-local")] [3motel_enabled[0m[2m=[0mfalse [3motlp_protocol[0m[2m=[0mgrpc
-relay-1  | [2m2026-12-20T14:29:11.781590Z[0m [33m WARN[0m [2mrelay::config[0m[2m:[0m [2m280:[0m authentication disabled; every client session may publish and subscribe to every namespace
-relay-1  | [2m2026-12-20T14:29:11.782172Z[0m [32m INFO[0m [2mmoqt::modules::transport::native::native_connection_creator[0m[2m:[0m [2m127:[0m QUIC and WebTransport server ready [3maddress[0m[2m=[0m[::]:4443
-relay-1  | [2m2026-12-20T14:29:11.782308Z[0m [32m INFO[0m [2mmoqt::modules::transport::websocket::websocket_listener[0m[2m:[0m [2m72:[0m WebSocket server ready [3maddress[0m[2m=[0m[::]:4443
-relay-1  | [2m2026-12-20T14:29:11.782555Z[0m [32m INFO[0m [2mmoqt::modules::transport::quic::quic_connection_creator[0m[2m:[0m [2m63:[0m QUIC server ready [3maddress[0m[2m=[0m[::]:4444
-relay-1  | [2m2026-12-20T14:29:11.782574Z[0m [32m INFO[0m [2mrelay[0m[2m:[0m [2m93:[0m Relay server started with external QUIC + WebTransport and inner QUIC [3mport[0m[2m=[0m4443 [3minner_port[0m[2m=[0m4444
+relay-1  | [2m2026-12-21T17:59:20.482752Z[0m [32m INFO[0m [2mtelemetry_otlp[0m[2m:[0m [2m307:[0m logging initialized [3mservice_name[0m[2m=[0mrelay [3mresource_attributes[0m[2m=[0m[("host.name", "ce7270ad57da"), ("relay.hostname", "ce7270ad57da"), ("relay.id", "relay-local")] [3motel_enabled[0m[2m=[0mfalse [3motlp_protocol[0m[2m=[0mgrpc
+relay-1  | [2m2026-12-21T17:59:20.482832Z[0m [33m WARN[0m [2mrelay::config[0m[2m:[0m [2m281:[0m authentication disabled; every client session may publish and subscribe to every namespace
+relay-1  | [2m2026-12-21T17:59:20.483400Z[0m [32m INFO[0m [2mmoqt::modules::transport::native::native_connection_creator[0m[2m:[0m [2m117:[0m QUIC and WebTransport server ready [3maddress[0m[2m=[0m[::]:4443
+relay-1  | [2m2026-12-21T17:59:20.483522Z[0m [32m INFO[0m [2mmoqt::modules::transport::websocket::websocket_listener[0m[2m:[0m [2m64:[0m WebSocket server ready [3maddress[0m[2m=[0m[::]:4443
+relay-1  | [2m2026-12-21T17:59:20.483731Z[0m [32m INFO[0m [2mmoqt::modules::transport::quic::quic_connection_creator[0m[2m:[0m [2m53:[0m QUIC server ready [3maddress[0m[2m=[0m[::]:4444
+relay-1  | [2m2026-12-21T17:59:20.483747Z[0m [32m INFO[0m [2mrelay[0m[2m:[0m [2m106:[0m Relay server started with external QUIC + WebTransport and inner QUIC [3mlisten_port[0m[2m=[0m4443 [3minner_listen_port[0m[2m=[0m4444
  Container runner-upstream-relay-1 Healthy 
  Container runner-upstream-test-client-1 Starting 
  Container runner-upstream-test-client-1 Started 
@@ -30,53 +30,53 @@ test-client-1  | TAP version 14
 test-client-1  | # moq-dev-js-client v0.1.0 (@moq/net 0.4.7)
 test-client-1  | # Relay: moqt://relay:4443
 test-client-1  | 1..8
-relay-1        | [2m2026-12-20T14:29:17.804991Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797776957765390727 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m9029cab34978[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797776957765390727 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"9029cab34978"
+relay-1        | [2m2026-12-21T17:59:26.371467Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797875966338785648 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0mce7270ad57da[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797875966338785648 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"ce7270ad57da"
 test-client-1  | not ok 1 - setup-only
 test-client-1  |   ---
-test-client-1  |   duration_ms: 506
+test-client-1  |   duration_ms: 577
 test-client-1  |   message: ""
 test-client-1  |   ...
-relay-1        | [2m2026-12-20T14:29:18.168557Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797776958167377418 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m9029cab34978[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797776958167377418 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"9029cab34978"
+relay-1        | [2m2026-12-21T17:59:26.810326Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797875966809256091 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0mce7270ad57da[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797875966809256091 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"ce7270ad57da"
 test-client-1  | not ok 2 - announce-only
 test-client-1  |   ---
 test-client-1  |   duration_ms: 504
 test-client-1  |   message: ""
 test-client-1  |   ...
-relay-1        | [2m2026-12-20T14:29:18.672073Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797776958670955553 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m9029cab34978[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797776958670955553 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"9029cab34978"
+relay-1        | [2m2026-12-21T17:59:27.314021Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797875967313085801 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0mce7270ad57da[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797875967313085801 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"ce7270ad57da"
 test-client-1  | not ok 3 - publish-namespace-done
 test-client-1  |   ---
-test-client-1  |   duration_ms: 502
+test-client-1  |   duration_ms: 503
 test-client-1  |   message: ""
 test-client-1  |   ...
-relay-1        | [2m2026-12-20T14:29:19.174742Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797776959173448520 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m9029cab34978[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797776959173448520 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"9029cab34978"
+relay-1        | [2m2026-12-21T17:59:27.815771Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797875967814782605 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0mce7270ad57da[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797875967814782605 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"ce7270ad57da"
 test-client-1  | not ok 4 - subscribe-namespace-lifecycle
 test-client-1  |   ---
 test-client-1  |   duration_ms: 502
 test-client-1  |   test_spec_revision: 1
 test-client-1  |   message: ""
 test-client-1  |   ...
-relay-1        | [2m2026-12-20T14:29:19.675458Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797776959674137153 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m9029cab34978[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797776959674137153 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"9029cab34978"
+relay-1        | [2m2026-12-21T17:59:28.317700Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797875968316738223 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0mce7270ad57da[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797875968316738223 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"ce7270ad57da"
 test-client-1  | not ok 5 - subscribe-error
 test-client-1  |   ---
 test-client-1  |   duration_ms: 501
 test-client-1  |   message: ""
 test-client-1  |   ...
-relay-1        | [2m2026-12-20T14:29:20.177774Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797776960176357740 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m9029cab34978[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797776960176357740 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"9029cab34978"
+relay-1        | [2m2026-12-21T17:59:28.819673Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797875968818657519 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0mce7270ad57da[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797875968818657519 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"ce7270ad57da"
 test-client-1  | not ok 6 - announce-subscribe
-test-client-1  |   ---
-test-client-1  |   duration_ms: 503
-test-client-1  |   message: ""
-test-client-1  |   ...
-relay-1        | [2m2026-12-20T14:29:20.679895Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797776960678778800 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m9029cab34978[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797776960678778800 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"9029cab34978"
-test-client-1  | not ok 7 - subscribe-before-announce
 test-client-1  |   ---
 test-client-1  |   duration_ms: 502
 test-client-1  |   message: ""
 test-client-1  |   ...
-relay-1        | [2m2026-12-20T14:29:21.183452Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797776961182377884 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m9029cab34978[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797776961182377884 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"9029cab34978"
+relay-1        | [2m2026-12-21T17:59:29.321674Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797875969320694608 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0mce7270ad57da[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797875969320694608 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"ce7270ad57da"
+test-client-1  | not ok 7 - subscribe-before-announce
+test-client-1  |   ---
+test-client-1  |   duration_ms: 501
+test-client-1  |   message: ""
+test-client-1  |   ...
+relay-1        | [2m2026-12-21T17:59:29.824660Z[0m [33m WARN[0m [1mrelay.session[0m[1m{[0m[3msession_id[0m[2m=[0m1797875969823669040 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0mce7270ad57da[1m}[0m[2m:[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m32:[0m failed to establish session [3merror[0m[2m=[0mfailed to exchange h3 connect [3msession_id[0m[2m=[0m1797875969823669040 [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"ce7270ad57da"
 test-client-1  | not ok 8 - data-subgroup-basic
 test-client-1  |   ---
-test-client-1  |   duration_ms: 503
+test-client-1  |   duration_ms: 502
 test-client-1  |   test_spec_revision: 2
 test-client-1  |   message: ""
 test-client-1  |   ...
@@ -85,11 +85,11 @@ test-client-1  |   ...
  Container runner-upstream-test-client-1 Stopping 
  Container runner-upstream-test-client-1 Stopped 
  Container runner-upstream-relay-1 Stopping 
-relay-1        | [2m2026-12-20T14:29:21.844930Z[0m [32m INFO[0m [2mrelay[0m[2m:[0m [2m101:[0m Shutdown signal received; draining client sessions (signal again to exit at once) [3mdrain_timeout_secs[0m[2m=[0m30
-relay-1        | [2m2026-12-20T14:29:21.844986Z[0m [32m INFO[0m [2mrelay::relay_server::drain[0m[2m:[0m [2m59:[0m sending GOAWAY to every session [3mclient_sessions[0m[2m=[0m0 [3mrelay_sessions[0m[2m=[0m0 [3mmigration_target[0m[2m=[0m"" [3mtimeout_secs[0m[2m=[0m30
-relay-1        | [2m2026-12-20T14:29:21.844985Z[0m [32m INFO[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m165:[0m stopped accepting sessions; refusing new connections [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"9029cab34978"
-relay-1        | [2m2026-12-20T14:29:21.844994Z[0m [32m INFO[0m [2mrelay::relay_server::drain[0m[2m:[0m [2m94:[0m every client session has left
-relay-1        | [2m2026-12-20T14:29:21.845031Z[0m [32m INFO[0m [2mrelay[0m[2m:[0m [2m109:[0m Relay server gracefully shutdown.
+relay-1        | [2m2026-12-21T17:59:30.462476Z[0m [32m INFO[0m [2mrelay[0m[2m:[0m [2m114:[0m Shutdown signal received; draining client sessions (signal again to exit at once) [3mdrain_timeout_secs[0m[2m=[0m30
+relay-1        | [2m2026-12-21T17:59:30.462516Z[0m [32m INFO[0m [2mrelay::relay_server::session_handler[0m[2m:[0m [2m164:[0m stopped accepting sessions; refusing new connections [3msession_peer[0m[2m=[0m"client" [3mrelay_hostname[0m[2m=[0m"ce7270ad57da"
+relay-1        | [2m2026-12-21T17:59:30.462525Z[0m [32m INFO[0m [2mrelay::relay_server::drain[0m[2m:[0m [2m66:[0m sending GOAWAY to every session [3mclient_sessions[0m[2m=[0m0 [3mrelay_sessions[0m[2m=[0m0 [3mmigration_targets[0m[2m=[0m [3mdrain_timeout_secs[0m[2m=[0m30
+relay-1        | [2m2026-12-21T17:59:30.462531Z[0m [32m INFO[0m [2mrelay::relay_server::drain[0m[2m:[0m [2m104:[0m every client session has left
+relay-1        | [2m2026-12-21T17:59:30.462550Z[0m [32m INFO[0m [2mrelay[0m[2m:[0m [2m122:[0m Relay server gracefully shutdown.
  Container runner-upstream-relay-1 Stopped 
 [Krelay-1 exited with code 0
 
