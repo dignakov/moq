@@ -1,17 +1,10 @@
-publishing smoke-js-web-4261-1588.hang (fake camera, vite) to https://aiomoqt-relay.marzresearch.net:4443/
+publishing smoke-js-web-4249-30046.hang (fake camera, vite) to https://aiomoqt-relay.marzresearch.net:4443/
 [page] negotiated protocol: moqt-22
 [page] https://aiomoqt-relay.marzresearch.net:4443 connected via WebTransport
 [page] https://aiomoqt-relay.marzresearch.net:4443 negotiated ALPN: moqt-22
+[page] audio encoder delay opus 48000 312 samples
 [page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
-[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=17094030452201228826] bytes=[0x7:32B]
-[page] publish ok: broadcast=smoke-js-web-4261-1588.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4261-1588.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4261-1588.hang track=audio
-[page error] frame timestamp doesn't fit its track
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
+[page] peer SETUP options: vars=[0x6=16, 0xa11c1c=8324620372592408536] bytes=[0x7:32B]
+[page] publish ok: broadcast=smoke-js-web-4249-30046.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4249-30046.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4249-30046.hang track=video

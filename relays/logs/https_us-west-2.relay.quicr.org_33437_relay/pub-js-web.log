@@ -1,65 +1,18 @@
-publishing smoke-js-web-4261-4806.hang (fake camera, vite) to https://us-west-2.relay.quicr.org:33437/relay
-[page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
+publishing smoke-js-web-4249-4296.hang (fake camera, vite) to https://us-west-2.relay.quicr.org:33437/relay
 [page] negotiated protocol: moqt-18
 [page] https://us-west-2.relay.quicr.org:33437 connected via WebTransport
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
-[page] publish ok: broadcast=smoke-js-web-4261-4806.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4261-4806.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4261-4806.hang track=audio
-[page error] frame timestamp doesn't fit its track
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page error] must start with a keyframe
-[page] publish done: broadcast=smoke-js-web-4261-4806.hang track=audio
+[page] audio encoder delay opus 48000 312 samples
+[page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
+[page] publish ok: broadcast=smoke-js-web-4249-4296.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4249-4296.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4249-4296.hang track=audio
 [page] error processing bidi stream NetworkError: The stream was aborted by the remote server
-    at e.write (http://localhost:35727/assets/index-BK1I8k5L.js:3:36672)
-    at _z (http://localhost:35727/assets/index-BK1I8k5L.js:3:567452)
-    at async #y (http://localhost:35727/assets/connection-Jt6C8zYA.js:1:49018)
-    at async #v (http://localhost:35727/assets/connection-Jt6C8zYA.js:1:46709)
-    at async e.serve (http://localhost:35727/assets/connection-Jt6C8zYA.js:1:41193)
-    at async #g (http://localhost:35727/assets/connection-Jt6C8zYA.js:1:128345)
-[page] error processing bidi stream NetworkError: The stream was aborted by the remote server
-    at e.write (http://localhost:35727/assets/index-BK1I8k5L.js:3:36672)
-    at _z (http://localhost:35727/assets/index-BK1I8k5L.js:3:567452)
-    at async #y (http://localhost:35727/assets/connection-Jt6C8zYA.js:1:49018)
-    at async #v (http://localhost:35727/assets/connection-Jt6C8zYA.js:1:46709)
-    at async e.serve (http://localhost:35727/assets/connection-Jt6C8zYA.js:1:41193)
-    at async #g (http://localhost:35727/assets/connection-Jt6C8zYA.js:1:128345)
+    at e.write (http://localhost:44149/assets/index-Dfruelk2.js:3:36671)
+    at _z (http://localhost:44149/assets/index-Dfruelk2.js:3:567456)
+    at async #y (http://localhost:44149/assets/connection-DbWuP0Qg.js:1:49012)
+    at async #v (http://localhost:44149/assets/connection-DbWuP0Qg.js:1:46702)
+    at async e.serve (http://localhost:44149/assets/connection-DbWuP0Qg.js:1:41191)
+    at async #g (http://localhost:44149/assets/connection-DbWuP0Qg.js:1:128342)
+[page] publish done: broadcast=smoke-js-web-4249-4296.hang track=audio
