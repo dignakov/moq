@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-21T17:42:46Z",
-    "run_url": "https://github.com/dignakov/moq/actions/runs/50857795033",
+    "generated": "2026-12-22T16:15:30Z",
+    "run_url": "https://github.com/dignakov/moq/actions/runs/51095809471",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,
@@ -60,11 +60,11 @@
         "total": 1
       },
       "https://cdn.moq.dev/anon": {
-        "ok": false,
+        "ok": true,
         "versions": [
           "moq-lite-07"
         ],
-        "passed": 4,
+        "passed": 6,
         "total": 6
       },
       "wss://cdn.moq.dev/anon": {
@@ -96,11 +96,11 @@
         "total": 1
       },
       "https://draft-18-interop.cloudflare.mediaoverquic.com:443/moq": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 6,
+        "passed": 4,
         "total": 6
       },
       "moqt://moq-ng.cloudflare.mediaoverquic.com:443": {
@@ -124,7 +124,7 @@
         "versions": [
           "moq-transport-22"
         ],
-        "passed": 4,
+        "passed": 3,
         "total": 6
       },
       "moqt://moqt.nokiaresearch.com:8443/moq": {
@@ -172,11 +172,11 @@
         "total": 1
       },
       "https://fb.mvfst.net:9448/moq-relay": {
-        "ok": true,
+        "ok": false,
         "versions": [
           "moq-transport-18"
         ],
-        "passed": 6,
+        "passed": 4,
         "total": 6
       },
       "moqt://fb.mvfst.net:9448/moq-relay": {

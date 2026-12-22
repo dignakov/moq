@@ -5,19 +5,18 @@
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4249-25753.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4249-25753.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-rust-4249-25753.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-rust-4249-25753.hang track=catalog.json
-[page] joining fetch: id=4 group=10345
-[page] received catalog hang smoke-rust-4249-25753.hang {video: Object, sync: Object}
-[page] subscribe start: id=6 broadcast=smoke-rust-4249-25753.hang track=0.avc3
-[page] join head: group=10345 objects=1
-[page] subscribe written: id=6 broadcast=smoke-rust-4249-25753.hang track=0.avc3
-[page] subscribe ok: id=6 broadcast=smoke-rust-4249-25753.hang track=0.avc3
-[page] joining fetch: id=8 group=1014027
+[page] announced: broadcast=smoke-rust-4047-31077.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4047-31077.hang track=catalog.json
+[page] subscribe written: id=2 broadcast=smoke-rust-4047-31077.hang track=catalog.json
+[page] subscribe ok: id=2 broadcast=smoke-rust-4047-31077.hang track=catalog.json
+[page] joining fetch: id=4 group=10328
+[page] received catalog hang smoke-rust-4047-31077.hang {video: Object, sync: Object}
+[page] subscribe start: id=6 broadcast=smoke-rust-4047-31077.hang track=0.avc3
+[page] join head: group=10328 objects=1
+[page] subscribe written: id=6 broadcast=smoke-rust-4047-31077.hang track=0.avc3
+[page] subscribe ok: id=6 broadcast=smoke-rust-4047-31077.hang track=0.avc3
+[page] joining fetch: id=8 group=62389
 [page] a gap in the head cannot be stitched, joining at the next whole group
-[page] dropping a group with no head: alias=498937529872915773 group=1014027 start=63137
-[page] received catalog hang smoke-rust-4249-25753.hang {video: Object, sync: Object}
-[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31675
-decoded 1 frames from smoke-rust-4249-25753.hang (vite)
+[page] dropping a group with no head: alias=18200048568935816544 group=62389 start=856031
+[page] unsupported object gap: object IDs must start at 0 and increment by 1, got a delta of 31651
+decoded 1 frames from smoke-rust-4047-31077.hang (vite)
