@@ -4,11 +4,11 @@ Running interop tests...
   Relay:  ghcr.io/englishm/moq-interop-runner-xquic-relay:latest
   Client: ghcr.io/englishm/moq-interop-runner-moq-dev-js-client:latest
   URL:    https://relay:4443
-time="2026-12-22T16:21:54Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-22T16:21:54Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-22T16:21:54Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
-time="2026-12-22T16:21:54Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
-time="2026-12-22T16:21:54Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-23T16:04:10Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-23T16:04:10Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-23T16:04:10Z" level=warning msg="The \"PORT\" variable is not set. Defaulting to a blank string."
+time="2026-12-23T16:04:10Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
+time="2026-12-23T16:04:10Z" level=warning msg="The \"HEX\" variable is not set. Defaulting to a blank string."
  Container runner-upstream-test-client-1 Recreate 
  Container runner-upstream-test-client-1 Recreated 
 Attaching to relay-1, test-client-1
@@ -20,216 +20,295 @@ relay-1  | relay server moqt-22 transport=dual UDP/4443
  Container runner-upstream-test-client-1 Starting 
  Container runner-upstream-test-client-1 Started 
 test-client-1  | TAP version 14
-test-client-1  | # moq-dev-js-client v0.1.0 (@moq/net 0.4.7)
+test-client-1  | # moq-dev-js-client v0.1.0 (@moq/net 0.22.2)
 test-client-1  | # Relay: https://relay:4443
 test-client-1  | 1..8
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2026/12/22 16:22:00 317660] [report] |scid:e3b40b3129aa166f|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956520230988|blkd:0|nblkd:0|hdr_b:3|hdr_e:11|bdy_b:5614|fin:5611|recv_end:5618|hrd_send:44|bdy_send:5637|fin_send:5677|fin_ack:5732|last_send:5677|last_recv:5726|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-375-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:5677|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,24925,49850,0)|end_state:(0,16,0,0,40210,80421,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
 test-client-1  | ok 1 - setup-only
-relay-1        | [2026/12/22 16:22:00 338319] [error] |scid:e3b40b3129aa166f|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
 test-client-1  |   ---
-test-client-1  |   duration_ms: 136
+test-client-1  |   duration_ms: 107
 test-client-1  |   ...
-relay-1        | [2026/12/22 16:22:00 338328] [error] |scid:e3b40b3129aa166f|xqc_process_conn_close_frame|conn:000055D4D915E100|err:0x52e4a40fa8db|l-0.0.0.0-4443-e3b40b3129aa166f p-172.18.0.3-41399-528eacc5964c922a|
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2026/12/22 16:22:00 420600] [report] |scid:e3b40b3129aa166f|xqc_conn_destroy|000055D4D915E100|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1569|first_send_delay:1764|conn_persist:191339|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-e3b40b3129aa166f p-172.18.0.3-41399-528eacc5964c922a|hsk_recv:1470|close_recv:109058|close_send:109105|last_recv:109020|last_send:109105|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,25,22,19,76,0,299,i0,4,35,44,40004,18,109,0,4,24,33,4,16,7,0,4,24,33,4,17,7,0,4,35,40000,24,109,4,19,10,17,7,4,20,80,18,7,0-2,0-2,0-0,0-0,0-0,0-0,0-3554,0-8894,0-19,0-19,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:19|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:1|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:1|
-relay-1        | [2026/12/22 16:22:00 945177] [error] |scid:3d5e3cc808900a48|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:00 945191] [error] |scid:3d5e3cc808900a48|xqc_process_conn_close_frame|conn:000055D4D919ACB0|err:0x52e4a40fa8db|l-0.0.0.0-4443-3d5e3cc808900a48 p-172.18.0.3-49118-4d5b12c9baeebe87|
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
+relay-1        | [2026/12/23 16:04:16 915663] [report] |scid:f62dfe12e7d2d0a9|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041856818982|blkd:0|nblkd:0|hdr_b:3|hdr_e:12|bdy_b:17603|fin:17596|recv_end:17612|hrd_send:52|bdy_send:17644|fin_send:17727|fin_ack:17816|last_send:17727|last_recv:17800|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,1)#0-2-2-26-192-206-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:17727|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,61921,123843,0)|end_state:(0,16,0,0,75221,150442,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:16 937569] [error] |scid:f62dfe12e7d2d0a9|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/12/23 16:04:16 937587] [error] |scid:f62dfe12e7d2d0a9|xqc_process_conn_close_frame|conn:00005560D540B100|err:0x52e4a40fa8db|l-0.0.0.0-4443-f62dfe12e7d2d0a9 p-172.18.0.3-48920-37f53e72d0b40e8e|
+relay-1        | [2026/12/23 16:04:17 018085] [report] |scid:f62dfe12e7d2d0a9|xqc_conn_destroy|00005560D540B100|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1492|first_send_delay:1733|conn_persist:200791|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-f62dfe12e7d2d0a9 p-172.18.0.3-48920-37f53e72d0b40e8e|hsk_recv:1156|close_recv:120275|close_send:120333|last_recv:120236|last_send:120333|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,24,21,18,76,0,271,i0,4,31,40,80,13,19,0,4,22,31,4,14,19,0,4,33,42,40004,15,120,0,4,19,10,17,19,4,20,80,18,19,4,35,40000,19,120,0-2,0-2,0-0,0-0,0-0,0-0,0-3516,0-8941,0-19,0-18,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:19|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:1|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:1|
 test-client-1  | ok 2 - announce-only
 test-client-1  |   ---
-test-client-1  |   duration_ms: 608
+test-client-1  |   duration_ms: 509
 test-client-1  |   ...
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2026/12/22 16:22:01 006177] [report] |scid:3d5e3cc808900a48|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956520342286|blkd:0|nblkd:0|hdr_b:2|hdr_e:10|bdy_b:502206|fin:502200|recv_end:502211|hrd_send:44|bdy_send:502244|fin_send:502355|fin_ack:502430|last_send:602938|last_recv:602844|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-2890-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:502355|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,74200,148401,0)|end_state:(0,16,0,0,5154,10309,3)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
-relay-1        | [2026/12/22 16:22:01 095945] [report] |scid:3d5e3cc808900a48|xqc_conn_destroy|000055D4D919ACB0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1112|first_send_delay:1320|conn_persist:754941|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-3d5e3cc808900a48 p-172.18.0.3-49118-4d5b12c9baeebe87|hsk_recv:847|close_recv:604174|close_send:604221|last_recv:604127|last_send:604221|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,32,28,25,80,0,325,i0,4,33,42,40004,22,604,0,4,39,48,84,20,503,0,4,22,31,4,21,503,0,4,19,4,28,528,4,35,40000,29,604,4,20,80,27,503,0-2,0-2,0-0,0-0,0-0,0-2,0-3793,0-9213,0-22,0-25,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:22|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
-relay-1        | [2026/12/22 16:22:01 752223] [error] |scid:666c4a0d5b912efa|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:01 752239] [error] |scid:666c4a0d5b912efa|xqc_process_conn_close_frame|conn:000055D4D9163FB0|err:0x52e4a40fa8db|l-0.0.0.0-4443-666c4a0d5b912efa p-172.18.0.3-36111-e76926a4776737ae|
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
+relay-1        | [2026/12/23 16:04:17 446016] [error] |scid:b43f9d46a6da4ef8|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/12/23 16:04:17 446036] [error] |scid:b43f9d46a6da4ef8|xqc_process_conn_close_frame|conn:00005560D5447AC0|err:0x52e4a40fa8db|l-0.0.0.0-4443-b43f9d46a6da4ef8 p-172.18.0.3-37253-04bcc1b4a92c7c39|
+relay-1        | [2026/12/23 16:04:17 512095] [report] |scid:b43f9d46a6da4ef8|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041856840471|blkd:0|nblkd:0|hdr_b:2|hdr_e:10|bdy_b:504238|fin:504231|recv_end:504243|hrd_send:39|bdy_send:504266|fin_send:504294|fin_ack:530991|last_send:605592|last_recv:605529|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,1)#0-2-2-26-192-2416-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:504294|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,82562,165124,0)|end_state:(0,16,0,0,6736,13472,2)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:17 576010] [report] |scid:b43f9d46a6da4ef8|xqc_conn_destroy|00005560D5447AC0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1142|first_send_delay:1343|conn_persist:736849|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-b43f9d46a6da4ef8 p-172.18.0.3-37253-04bcc1b4a92c7c39|hsk_recv:863|close_recv:606854|close_send:606902|last_recv:606839|last_send:606902|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,28,27,24,80,0,297,i0,4,22,31,4,19,505,0,4,23,32,4,20,532,0,4,33,42,40004,21,606,0,4,35,40000,27,606,4,19,10,25,505,4,20,80,26,505,0-2,0-2,0-0,0-0,0-0,0-2,0-3662,0-9166,0-21,0-24,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:21|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
 test-client-1  | ok 3 - publish-namespace-done
 test-client-1  |   ---
-test-client-1  |   duration_ms: 806
+test-client-1  |   duration_ms: 706
 test-client-1  |   ...
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
 test-client-1  | subscribe_namespace written: requestId=0
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/a22650b53625fd0c63bdf4a51b9de268 active=true
-relay-1        | [2026/12/22 16:22:01 830463] [report] |scid:666c4a0d5b912efa|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956520949323|blkd:0|nblkd:0|hdr_b:3|hdr_e:12|bdy_b:701955|fin:701947|recv_end:701962|hrd_send:49|bdy_send:702000|fin_send:702117|fin_ack:727500|last_send:802966|last_recv:802843|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-5789-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:702117|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,67370,134741,0)|end_state:(0,16,0,0,5661,11322,2)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
-test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/a22650b53625fd0c63bdf4a51b9de268 active=false
-relay-1        | [2026/12/22 16:22:01 962798] [report] |scid:666c4a0d5b912efa|xqc_conn_destroy|000055D4D9163FB0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1121|first_send_delay:1334|conn_persist:1014772|keyupdate_cnt:1|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-666c4a0d5b912efa p-172.18.0.3-36111-e76926a4776737ae|hsk_recv:830|close_recv:804197|close_send:804263|last_recv:804140|last_send:804263|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,30,31,28,80,0,325,i0,4,33,42,40004,26,804,0,4,22,31,4,24,703,0,4,22,31,4,25,728,0,4,20,80,23,703,4,19,4,24,728,4,35,40000,25,804,0-2,0-2,0-0,0-0,0-0,0-5,0-3735,0-9320,0-21,0-28,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:21|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
-relay-1        | [2026/12/22 16:22:01 969529] [error] |scid:79214289a81d5aad|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:01 969540] [error] |scid:79214289a81d5aad|xqc_process_conn_close_frame|conn:000055D4D91A7410|err:0x52e4a40fa8db|l-0.0.0.0-4443-79214289a81d5aad p-172.18.0.3-41722-a884675218371d5e|
-relay-1        | [2026/12/22 16:22:02 022169] [report] |scid:79214289a81d5aad|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956521760877|blkd:0|nblkd:0|hdr_b:3|hdr_e:11|bdy_b:108269|fin:108265|recv_end:108273|hrd_send:41|bdy_send:108290|fin_send:108322|fin_ack:108374|last_send:208693|last_recv:208620|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-2591-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:108322|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,55573,111146,0)|end_state:(0,16,0,0,5733,11466,2)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
-relay-1        | [2026/12/22 16:22:02 049375] [report] |scid:e7001924c39d2f12|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956521756919|blkd:0|nblkd:0|hdr_b:3|hdr_e:11|bdy_b:212904|fin:212900|recv_end:212909|hrd_send:41|bdy_send:212934|fin_send:212987|fin_ack:213182|last_send:238085|last_recv:213170|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-145-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:212987|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,85188,170376,0)|end_state:(0,17,0,0,118956,237912,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
-relay-1        | [2026/12/22 16:22:02 070568] [error] |scid:e7001924c39d2f12|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:02 070578] [error] |scid:e7001924c39d2f12|xqc_process_conn_close_frame|conn:000055D4D91AFDD0|err:0x52e4a40fa8db|l-0.0.0.0-4443-e7001924c39d2f12 p-172.18.0.3-48942-702b19599e869c2e|
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
+test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/7665965e9e9d31fec0ca159af72cbdd5 active=true
+relay-1        | [2026/12/23 16:04:18 152419] [error] |scid:0e876afbbfcf9b5d|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/12/23 16:04:18 152440] [error] |scid:0e876afbbfcf9b5d|xqc_process_conn_close_frame|conn:00005560D5440E70|err:0x52e4a40fa8db|l-0.0.0.0-4443-0e876afbbfcf9b5d p-172.18.0.3-47276-e5a2f823b1710336|
+test-client-1  | announced: broadcast=moq-test/interop/subscribe-namespace-lifecycle/7665965e9e9d31fec0ca159af72cbdd5 active=false
 test-client-1  | ok 4 - subscribe-namespace-lifecycle
 test-client-1  |   ---
-test-client-1  |   duration_ms: 318
+test-client-1  |   duration_ms: 121
 test-client-1  |   test_spec_revision: 1
 test-client-1  |   ...
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-test-client-1  | subscribe start: id=2 broadcast=nonexistent/namespace track=test-track
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
 test-client-1  | subscribe_namespace written: requestId=0
-test-client-1  | subscribe written: id=2 broadcast=nonexistent/namespace track=test-track
-test-client-1  | subscribe error: id=2 broadcast=nonexistent/namespace track=test-track error=SUBSCRIBE error: does_not_exist (code=16) 
-relay-1        | [2026/12/22 16:22:02 111488] [report] |scid:79214289a81d5aad|xqc_conn_destroy|000055D4D91A7410|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1003|first_send_delay:1270|conn_persist:351849|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-79214289a81d5aad p-172.18.0.3-41722-a884675218371d5e|hsk_recv:909|close_recv:209889|close_send:209931|last_recv:209858|last_send:209931|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,32,29,28,80,0,388,i0,4,24,33,4,25,109,0,4,33,42,40004,26,209,0,4,24,33,4,24,109,0,4,19,4,35,134,4,35,40000,36,209,4,20,80,34,109,0-2,0-2,0-0,0-0,0-0,0-2,0-3811,0-9278,0-21,0-28,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:21|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
-relay-1        | [2026/12/22 16:22:02 151050] [report] |scid:e7001924c39d2f12|xqc_conn_destroy|000055D4D91AFDD0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1108|first_send_delay:1310|conn_persist:395407|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-e7001924c39d2f12 p-172.18.0.3-48942-702b19599e869c2e|hsk_recv:857|close_recv:314925|close_send:314965|last_recv:314894|last_send:314965|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,32,29,26,88,0,388,i0,4,24,33,4,23,214,0,4,33,42,40004,24,314,0,4,37,46,84,22,214,0,4,19,4,39,239,4,35,40000,40,314,4,20,80,38,214,0-2,0-2,0-0,0-0,0-0,0-0,0-3814,0-9306,0-23,0-26,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:23|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
-test-client-1  | subscribe_namespace error: session error: connection error: closed
-test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
-test-client-1  | 173 |             return false;
-test-client-1  | 174 |         }
-test-client-1  | 175 |         // Every read of this stream funnels through here, so decoding the peer's reset code
-test-client-1  | 176 |         // once is enough to keep the raw transport error out of every caller (and every app).
-test-client-1  | 177 |         const result = await this.#reader.read().catch((err) => {
-test-client-1  |                                                        ^
-test-client-1  | error: session error: connection error: closed
-test-client-1  |  code: "GenericFailure"
-test-client-1  | 
-test-client-1  |       at async #fill (/app/node_modules/@moq/net/stream.js:177:50)
-test-client-1  |       at async done (/app/node_modules/@moq/net/stream.js:343:29)
-test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/subscriber.js:278:58)
-test-client-1  | 
-relay-1        | [2026/12/22 16:22:02 461103] [report] |scid:ab80dc7449c01578|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956522073624|blkd:0|nblkd:0|hdr_b:3|hdr_e:13|bdy_b:307448|fin:307443|recv_end:307455|hrd_send:59|bdy_send:307490|fin_send:307564|fin_ack:307717|last_send:307924|last_recv:307901|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-188-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:307564|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,57922,115845,0)|end_state:(0,17,0,0,82969,165939,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
-relay-1        | [2026/12/22 16:22:02 482078] [error] |scid:ab80dc7449c01578|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:02 482088] [error] |scid:ab80dc7449c01578|xqc_process_conn_close_frame|conn:000055D4D918CE10|err:0x52e4a40fa8db|l-0.0.0.0-4443-ab80dc7449c01578 p-172.18.0.3-57192-963fd219ee5201b7|
+relay-1        | [2026/12/23 16:04:18 213085] [report] |scid:0e876afbbfcf9b5d|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041857347703|blkd:0|nblkd:0|hdr_b:2|hdr_e:10|bdy_b:703772|fin:703766|recv_end:703779|hrd_send:38|bdy_send:703808|fin_send:703873|fin_ack:704019|last_send:804759|last_recv:804704|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,0)#0-2-2-26-192-2844-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:703873|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,94155,188310,0)|end_state:(0,16,0,0,5239,10478,3)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:18 252302] [report] |scid:4ceb60a21c35bb89|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041858054761|blkd:0|nblkd:0|hdr_b:2|hdr_e:15|bdy_b:118318|fin:118318|recv_end:118321|hrd_send:45|bdy_send:118332|fin_send:118364|fin_ack:118463|last_send:118364|last_recv:118460|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,1)#0-2-2-26-192-143-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:118364|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,84739,169479,0)|end_state:(0,16,0,0,114034,228069,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:18 274149] [error] |scid:4ceb60a21c35bb89|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/12/23 16:04:18 274166] [error] |scid:4ceb60a21c35bb89|xqc_process_conn_close_frame|conn:00005560D54793B0|err:0x52e4a40fa8db|l-0.0.0.0-4443-4ceb60a21c35bb89 p-172.18.0.3-40809-d4fe9c73874e4e9b|
+relay-1        | [2026/12/23 16:04:18 274248] [error] |scid:c4e267053606a1c5|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/12/23 16:04:18 274255] [error] |scid:c4e267053606a1c5|xqc_process_conn_close_frame|conn:00005560D546DEC0|err:0x52e4a40fa8db|l-0.0.0.0-4443-c4e267053606a1c5 p-172.18.0.3-49284-8392c7d171f4c82e|
+relay-1        | [2026/12/23 16:04:18 278413] [report] |scid:c4e267053606a1c5|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041858063006|blkd:0|nblkd:0|hdr_b:2|hdr_e:11|bdy_b:109969|fin:109964|recv_end:109975|hrd_send:40|bdy_send:109995|fin_send:136507|fin_ack:136587|last_send:211261|last_recv:211235|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,1,1)#0-4-2-30-192-213-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:110030|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,82562,165124,0)|end_state:(0,16,0,0,72120,144240,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:18 303195] [report] |scid:0e876afbbfcf9b5d|xqc_conn_destroy|00005560D5440E70|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:971|first_send_delay:1172|conn_persist:956631|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-0e876afbbfcf9b5d p-172.18.0.3-47276-e5a2f823b1710336|hsk_recv:902|close_recv:805855|close_send:805899|last_recv:805844|last_send:805899|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,32,26,24,88,0,297,i0,4,22,31,4,21,705,0,4,33,42,40004,22,805,0,4,39,48,84,20,704,0,4,19,4,26,729,4,35,40000,27,805,4,20,80,25,705,0-2,0-2,0-0,0-0,0-0,0-2,0-3810,0-9174,0-23,0-24,0-0,0-1,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:1|snd_pkt:23|spurious_loss:1|detected_loss:1|max_pto:1|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,1",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+relay-1        | [2026/12/23 16:04:18 352809] [report] |scid:4ceb60a21c35bb89|xqc_conn_destroy|00005560D54793B0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1021|first_send_delay:1234|conn_persist:299241|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-4ceb60a21c35bb89 p-172.18.0.3-40809-d4fe9c73874e4e9b|hsk_recv:775|close_recv:220581|close_send:220638|last_recv:220544|last_send:220638|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,30,26,23,88,0,360,i0,4,22,31,4,19,119,0,4,33,42,40004,20,220,0,4,22,31,4,18,119,0,4,19,10,21,119,4,20,80,22,119,4,35,40000,23,220,0-2,0-2,0-0,0-0,0-0,0-0,0-3739,0-9196,0-23,0-23,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:23|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+relay-1        | [2026/12/23 16:04:18 354993] [report] |scid:c4e267053606a1c5|xqc_conn_destroy|00005560D546DEC0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1210|first_send_delay:1425|conn_persist:293378|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-c4e267053606a1c5 p-172.18.0.3-49284-8392c7d171f4c82e|hsk_recv:881|close_recv:212633|close_send:212652|last_recv:212626|last_send:212652|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,30,26,23,84,0,360,i0,4,24,33,4,19,137,0,4,35,44,40004,20,212,0,4,22,31,4,18,111,0,4,20,80,28,137,4,20,80,29,137,4,35,40000,30,212,0-2,0-2,0-0,0-0,0-0,0-0,0-3734,0-9205,0-23,0-23,0-0,0-1,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:1|snd_pkt:23|spurious_loss:1|detected_loss:1|max_pto:1|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,1",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
 test-client-1  | ok 5 - subscribe-error
 test-client-1  |   ---
-test-client-1  |   duration_ms: 412
+test-client-1  |   duration_ms: 307
 test-client-1  |   ...
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-relay-1        | [2026/12/22 16:22:02 560900] [report] |scid:ab80dc7449c01578|xqc_conn_destroy|000055D4D918CE10|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1059|first_send_delay:1237|conn_persist:488479|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-ab80dc7449c01578 p-172.18.0.3-57192-963fd219ee5201b7|hsk_recv:923|close_recv:409657|close_send:409707|last_recv:409623|last_send:409707|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,34,33,30,86,0,359,i0,4,22,31,4,25,308,0,4,28,37,8,26,309,0,4,33,42,40004,27,409,0,4,35,40000,27,409,4,20,80,25,308,4,18,4,26,309,0-2,0-2,0-0,0-0,0-0,0-0,0-3871,0-9407,0-23,0-30,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:23|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+test-client-1  | subscribe_namespace error: connection error: closed (source=session)
+test-client-1  | broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
+test-client-1  |   source: "session",
+test-client-1  |   streamErrorCode: null,
+test-client-1  |   code: 0,
+test-client-1  |   name: "WebTransportError",
+test-client-1  |   message: "connection error: closed",
+test-client-1  |   INDEX_SIZE_ERR: 1,
+test-client-1  |   DOMSTRING_SIZE_ERR: 2,
+test-client-1  |   HIERARCHY_REQUEST_ERR: 3,
+test-client-1  |   WRONG_DOCUMENT_ERR: 4,
+test-client-1  |   INVALID_CHARACTER_ERR: 5,
+test-client-1  |   NO_DATA_ALLOWED_ERR: 6,
+test-client-1  |   NO_MODIFICATION_ALLOWED_ERR: 7,
+test-client-1  |   NOT_FOUND_ERR: 8,
+test-client-1  |   NOT_SUPPORTED_ERR: 9,
+test-client-1  |   INUSE_ATTRIBUTE_ERR: 10,
+test-client-1  |   INVALID_STATE_ERR: 11,
+test-client-1  |   SYNTAX_ERR: 12,
+test-client-1  |   INVALID_MODIFICATION_ERR: 13,
+test-client-1  |   NAMESPACE_ERR: 14,
+test-client-1  |   INVALID_ACCESS_ERR: 15,
+test-client-1  |   VALIDATION_ERR: 16,
+test-client-1  |   TYPE_MISMATCH_ERR: 17,
+test-client-1  |   SECURITY_ERR: 18,
+test-client-1  |   NETWORK_ERR: 19,
+test-client-1  |   ABORT_ERR: 20,
+test-client-1  |   URL_MISMATCH_ERR: 21,
+test-client-1  |   QUOTA_EXCEEDED_ERR: 22,
+test-client-1  |   TIMEOUT_ERR: 23,
+test-client-1  |   INVALID_NODE_TYPE_ERR: 24,
+test-client-1  |   DATA_CLONE_ERR: 25,
+test-client-1  |   toString: [Function: toString],
+test-client-1  | }
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
+relay-1        | [2026/12/23 16:04:18 581646] [error] |scid:f5f4e7a29988c765|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/12/23 16:04:18 581667] [error] |scid:f5f4e7a29988c765|xqc_process_conn_close_frame|conn:00005560D54BD550|err:0x52e4a40fa8db|l-0.0.0.0-4443-f5f4e7a29988c765 p-172.18.0.3-51978-9a4596947a9a5877|
+relay-1        | [2026/12/23 16:04:18 631282] [report] |scid:f5f4e7a29988c765|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041858175540|blkd:0|nblkd:0|hdr_b:2|hdr_e:10|bdy_b:305140|fin:305132|recv_end:305161|hrd_send:37|bdy_send:305202|fin_send:305295|fin_ack:305406|last_send:406180|last_recv:406051|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,1)#0-2-2-26-192-2529-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:305295|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,81723,163447,0)|end_state:(0,16,0,0,5903,11807,2)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:18 724088] [report] |scid:f5f4e7a29988c765|xqc_conn_destroy|00005560D54BD550|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1049|first_send_delay:1227|conn_persist:549743|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-f5f4e7a29988c765 p-172.18.0.3-51978-9a4596947a9a5877|hsk_recv:791|close_recv:407302|close_send:407376|last_recv:407247|last_send:407376|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,30,26,23,80,0,302,i0,4,28,37,8,19,308,0,4,33,42,40004,20,407,0,4,22,31,4,18,306,0,4,20,80,24,306,4,18,4,25,308,4,35,40000,26,407,0-2,0-2,0-0,0-0,0-0,0-2,0-3722,0-9139,0-22,0-23,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:22|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
 test-client-1  | subscribe_namespace written: requestId=0
 test-client-1  | announced: broadcast=moq-test/interop active=true
 test-client-1  | subscribe start: id=2 broadcast=moq-test/interop track=test-track
 test-client-1  | subscribe written: id=2 broadcast=moq-test/interop track=test-track
 test-client-1  | publish ok: broadcast=moq-test/interop track=test-track
 test-client-1  | subscribe ok: id=2 broadcast=moq-test/interop track=test-track
-test-client-1  | publish done: broadcast=moq-test/interop track=test-track
-test-client-1  | publish error: broadcast=moq-test/interop track=test-track error=session error: connection error: closed
-test-client-1  | subscribe error: id=2 broadcast=moq-test/interop track=test-track error=RESET_STREAM: 3
-test-client-1  | announced: broadcast=moq-test/interop active=false
-relay-1        | [2026/12/22 16:22:02 877371] [report] |scid:b5578867128c8eab|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956522485358|blkd:0|nblkd:0|hdr_b:3|hdr_e:12|bdy_b:311886|fin:311883|recv_end:311890|hrd_send:44|bdy_send:311934|fin_send:311998|fin_ack:312068|last_send:312042|last_recv:312062|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-234-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:311998|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,81321,162642,0)|end_state:(0,17,0,0,65459,130919,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
-relay-1        | [2026/12/22 16:22:02 898355] [error] |scid:b5578867128c8eab|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:02 898366] [error] |scid:b5578867128c8eab|xqc_process_conn_close_frame|conn:000055D4D9200FF0|err:0x52e4a40fa8db|l-0.0.0.0-4443-b5578867128c8eab p-172.18.0.3-53741-cbd7b1be30f3d49c|
-test-client-1  | subscribe_namespace error: session error: connection error: closed
-test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
-test-client-1  | 173 |             return false;
-test-client-1  | 174 |         }
-test-client-1  | 175 |         // Every read of this stream funnels through here, so decoding the peer's reset code
-test-client-1  | 176 |         // once is enough to keep the raw transport error out of every caller (and every app).
-test-client-1  | 177 |         const result = await this.#reader.read().catch((err) => {
-test-client-1  |                                                        ^
-test-client-1  | error: session error: connection error: closed
-test-client-1  |  code: "GenericFailure"
-test-client-1  | 
-test-client-1  |       at async #fill (/app/node_modules/@moq/net/stream.js:177:50)
-test-client-1  |       at async done (/app/node_modules/@moq/net/stream.js:343:29)
-test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/subscriber.js:278:58)
-test-client-1  | 
-relay-1        | [2026/12/22 16:22:02 978272] [report] |scid:2fb26090cee1f4cc|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956522789324|blkd:0|nblkd:0|hdr_b:4|hdr_e:14|bdy_b:109382|fin:109377|recv_end:109386|hrd_send:45|bdy_send:109413|fin_send:109470|fin_ack:109545|last_send:109670|last_recv:109659|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-170-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:109470|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,60309,120618,0)|end_state:(0,17,0,0,92382,184765,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
-relay-1        | [2026/12/22 16:22:02 978313] [report] |scid:b5578867128c8eab|xqc_conn_destroy|000055D4D9200FF0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1055|first_send_delay:1242|conn_persist:494162|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-b5578867128c8eab p-172.18.0.3-53741-cbd7b1be30f3d49c|hsk_recv:825|close_recv:414204|close_send:414255|last_recv:414166|last_send:414255|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,34,32,29,126,0,338,i0,4,22,31,4,25,313,0,4,33,42,40004,26,414,0,4,22,31,4,24,313,0,4,35,40000,45,414,4,20,80,37,313,4,18,4,38,313,0-2,0-2,0-0,0-0,0-0,0-0,0-3912,0-9347,0-25,0-29,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:25|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
-relay-1        | [2026/12/22 16:22:03 000480] [error] |scid:2fb26090cee1f4cc|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:03 000488] [error] |scid:2fb26090cee1f4cc|xqc_process_conn_close_frame|conn:000055D4D9207460|err:0x52e4a40fa8db|l-0.0.0.0-4443-2fb26090cee1f4cc p-172.18.0.3-59714-1fd0ccaf22f76647|
 test-client-1  | ok 6 - announce-subscribe
+test-client-1  |   ---
+test-client-1  |   duration_ms: 329
+test-client-1  |   ...
+test-client-1  | publish done: broadcast=moq-test/interop track=test-track
+test-client-1  | announced: broadcast=moq-test/interop active=false
+test-client-1  | subscribe error: id=2 broadcast=moq-test/interop track=test-track error=remote error: 3
+test-client-1  | subscribe_namespace error: connection error: closed (source=session)
+test-client-1  | broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
+test-client-1  |   source: "session",
+test-client-1  |   streamErrorCode: null,
+test-client-1  |   code: 0,
+test-client-1  |   name: "WebTransportError",
+test-client-1  |   message: "connection error: closed",
+test-client-1  |   INDEX_SIZE_ERR: 1,
+test-client-1  |   DOMSTRING_SIZE_ERR: 2,
+test-client-1  |   HIERARCHY_REQUEST_ERR: 3,
+test-client-1  |   WRONG_DOCUMENT_ERR: 4,
+test-client-1  |   INVALID_CHARACTER_ERR: 5,
+test-client-1  |   NO_DATA_ALLOWED_ERR: 6,
+test-client-1  |   NO_MODIFICATION_ALLOWED_ERR: 7,
+test-client-1  |   NOT_FOUND_ERR: 8,
+test-client-1  |   NOT_SUPPORTED_ERR: 9,
+test-client-1  |   INUSE_ATTRIBUTE_ERR: 10,
+test-client-1  |   INVALID_STATE_ERR: 11,
+test-client-1  |   SYNTAX_ERR: 12,
+test-client-1  |   INVALID_MODIFICATION_ERR: 13,
+test-client-1  |   NAMESPACE_ERR: 14,
+test-client-1  |   INVALID_ACCESS_ERR: 15,
+test-client-1  |   VALIDATION_ERR: 16,
+test-client-1  |   TYPE_MISMATCH_ERR: 17,
+test-client-1  |   SECURITY_ERR: 18,
+test-client-1  |   NETWORK_ERR: 19,
+test-client-1  |   ABORT_ERR: 20,
+test-client-1  |   URL_MISMATCH_ERR: 21,
+test-client-1  |   QUOTA_EXCEEDED_ERR: 22,
+test-client-1  |   TIMEOUT_ERR: 23,
+test-client-1  |   INVALID_NODE_TYPE_ERR: 24,
+test-client-1  |   DATA_CLONE_ERR: 25,
+test-client-1  |   toString: [Function: toString],
+test-client-1  | }
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
+test-client-1  | subscribe_namespace written: requestId=0
+relay-1        | [2026/12/23 16:04:18 892575] [report] |scid:33a537160c85d092|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041858789176|blkd:0|nblkd:0|hdr_b:3|hdr_e:14|bdy_b:20150|fin:20149|recv_end:20151|hrd_send:51|bdy_send:20163|fin_send:20207|fin_ack:23325|last_send:47696|last_recv:23314|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,1)#0-2-2-26-192-510-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:20207|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,78919,157839,0)|end_state:(0,17,0,0,122541,245082,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:18 910302] [error] |scid:33a537160c85d092|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/12/23 16:04:18 910314] [error] |scid:33a537160c85d092|xqc_process_conn_close_frame|conn:00005560D54EC4A0|err:0x52e4a40fa8db|l-0.0.0.0-4443-33a537160c85d092 p-172.18.0.3-60997-253e8cd8dd42d134|
+relay-1        | [2026/12/23 16:04:18 910381] [error] |scid:dcebff034d722ced|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/12/23 16:04:18 910387] [error] |scid:dcebff034d722ced|xqc_process_conn_close_frame|conn:00005560D5473F10|err:0x52e4a40fa8db|l-0.0.0.0-4443-dcebff034d722ced p-172.18.0.3-47346-d949f3ee446fec18|
+relay-1        | [2026/12/23 16:04:18 943419] [report] |scid:dcebff034d722ced|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041858484798|blkd:0|nblkd:0|hdr_b:1|hdr_e:11|bdy_b:324356|fin:324351|recv_end:324362|hrd_send:41|bdy_send:324407|fin_send:324465|fin_ack:324613|last_send:425600|last_recv:425575|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,1)#0-2-2-26-192-1964-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:324465|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,74539,149079,0)|end_state:(0,17,0,0,7671,15342,2)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:18 997085] [report] |scid:33a537160c85d092|xqc_conn_destroy|00005560D54EC4A0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1261|first_send_delay:1499|conn_persist:209365|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-33a537160c85d092 p-172.18.0.3-60997-253e8cd8dd42d134|hsk_recv:1175|close_recv:122582|close_send:122629|last_recv:122542|last_send:122629|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,34,27,25,97,0,348,i0,4,22,31,4,20,21,0,4,34,43,c,21,24,0,4,33,42,40004,22,122,0,4,35,40000,32,122,4,20,80,30,21,4,19,4,31,49,0-2,0-2,0-0,0-0,0-0,0-0,0-3890,0-9257,0-26,0-25,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:26|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
+relay-1        | [2026/12/23 16:04:19 036385] [report] |scid:dcebff034d722ced|xqc_conn_destroy|00005560D5473F10|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1146|first_send_delay:1374|conn_persist:552926|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-dcebff034d722ced p-172.18.0.3-47346-d949f3ee446fec18|hsk_recv:853|close_recv:426923|close_send:426940|last_recv:426915|last_send:426940|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,32,27,24,125,0,306,i0,4,24,33,4,19,325,0,4,24,33,4,20,325,0,4,33,42,40004,21,426,0,4,19,4,32,351,4,35,40000,33,426,4,20,80,31,325,0-2,0-2,0-0,0-0,0-0,0-1,0-3847,0-9177,0-24,0-24,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:24|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
+test-client-1  | announced: broadcast=moq-test/interop active=true
+test-client-1  | subscribe start: id=2 broadcast=moq-test/interop track=test-track
+test-client-1  | subscribe written: id=2 broadcast=moq-test/interop track=test-track
+test-client-1  | publish ok: broadcast=moq-test/interop track=test-track
+test-client-1  | subscribe ok: id=2 broadcast=moq-test/interop track=test-track
+test-client-1  | ok 7 - subscribe-before-announce
 test-client-1  |   ---
 test-client-1  |   duration_ms: 518
 test-client-1  |   ...
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-test-client-1  | subscribe_namespace written: requestId=0
-relay-1        | [2026/12/22 16:22:03 079979] [report] |scid:2fb26090cee1f4cc|xqc_conn_destroy|000055D4D9207460|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1140|first_send_delay:1350|conn_persist:291967|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-2fb26090cee1f4cc p-172.18.0.3-59714-1fd0ccaf22f76647|hsk_recv:898|close_recv:212467|close_send:212504|last_recv:212442|last_send:212504|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,37,33,30,135,0,354,i0,4,22,31,4,26,110,0,4,28,37,8,27,110,0,4,33,42,40004,28,212,0,4,35,40000,31,212,4,20,80,29,110,4,18,4,30,110,0-2,0-2,0-0,0-0,0-0,0-0,0-4033,0-9406,0-26,0-30,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:26|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-test-client-1  | announced: broadcast=moq-test/interop active=true
-test-client-1  | subscribe start: id=2 broadcast=moq-test/interop track=test-track
-test-client-1  | subscribe written: id=2 broadcast=moq-test/interop track=test-track
-test-client-1  | publish ok: broadcast=moq-test/interop track=test-track
-test-client-1  | subscribe ok: id=2 broadcast=moq-test/interop track=test-track
 test-client-1  | publish done: broadcast=moq-test/interop track=test-track
-test-client-1  | publish error: broadcast=moq-test/interop track=test-track error=session error: connection error: closed
-test-client-1  | subscribe error: id=2 broadcast=moq-test/interop track=test-track error=RESET_STREAM: 3
+test-client-1  | subscribe error: id=2 broadcast=moq-test/interop track=test-track error=remote error: 3
 test-client-1  | announced: broadcast=moq-test/interop active=false
-relay-1        | [2026/12/22 16:22:03 592121] [report] |scid:ff399436c23be07c|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956523508722|blkd:0|nblkd:0|hdr_b:3|hdr_e:12|bdy_b:4028|fin:4025|recv_end:4032|hrd_send:43|bdy_send:4088|fin_send:4173|fin_ack:4269|last_send:4234|last_recv:4264|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-157-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:4173|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,70006,140013,0)|end_state:(0,17,0,0,101678,203357,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
-relay-1        | [2026/12/22 16:22:03 613678] [error] |scid:ff399436c23be07c|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:03 613691] [error] |scid:ff399436c23be07c|xqc_process_conn_close_frame|conn:000055D4D91F5D00|err:0x52e4a40fa8db|l-0.0.0.0-4443-ff399436c23be07c p-172.18.0.3-45966-10dcbc3dbeb5ccf0|
-test-client-1  | subscribe_namespace error: session error: connection error: closed
-test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
-test-client-1  | 173 |             return false;
-test-client-1  | 174 |         }
-test-client-1  | 175 |         // Every read of this stream funnels through here, so decoding the peer's reset code
-test-client-1  | 176 |         // once is enough to keep the raw transport error out of every caller (and every app).
-test-client-1  | 177 |         const result = await this.#reader.read().catch((err) => {
-test-client-1  |                                                        ^
-test-client-1  | error: session error: connection error: closed
-test-client-1  |  code: "GenericFailure"
-test-client-1  | 
-test-client-1  |       at async #fill (/app/node_modules/@moq/net/stream.js:177:50)
-test-client-1  |       at async done (/app/node_modules/@moq/net/stream.js:343:29)
-test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/subscriber.js:278:58)
-test-client-1  | 
-relay-1        | [2026/12/22 16:22:03 693725] [report] |scid:a6a5b956ee8aef17|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956523003483|blkd:0|nblkd:0|hdr_b:3|hdr_e:16|bdy_b:610547|fin:610542|recv_end:610552|hrd_send:56|bdy_send:610581|fin_send:610646|fin_ack:610697|last_send:610816|last_recv:610799|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-116-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:610646|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,87508,175016,0)|end_state:(0,17,0,0,135773,271546,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
-relay-1        | [2026/12/22 16:22:03 693773] [report] |scid:ff399436c23be07c|xqc_conn_destroy|000055D4D91F5D00|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1090|first_send_delay:1294|conn_persist:186309|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-ff399436c23be07c p-172.18.0.3-45966-10dcbc3dbeb5ccf0|hsk_recv:854|close_recv:106214|close_send:106265|last_recv:106166|last_send:106265|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,36,32,29,126,0,338,i0,4,22,31,4,26,5,0,4,33,42,40004,27,106,0,4,22,31,4,25,5,0,4,20,80,27,5,4,18,4,28,5,4,35,40000,29,106,0-2,0-2,0-0,0-0,0-0,0-0,0-3977,0-9342,0-25,0-29,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:25|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
-relay-1        | [2026/12/22 16:22:03 714921] [error] |scid:a6a5b956ee8aef17|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:03 714936] [error] |scid:a6a5b956ee8aef17|xqc_process_conn_close_frame|conn:000055D4D9200FF0|err:0x52e4a40fa8db|l-0.0.0.0-4443-a6a5b956ee8aef17 p-172.18.0.3-47465-300d65bb977fe673|
-test-client-1  | ok 7 - subscribe-before-announce
-test-client-1  |   ---
-test-client-1  |   duration_ms: 715
-test-client-1  |   ...
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
-test-client-1  | https://relay:4443/ connected via WebTransport
-test-client-1  | https://relay:4443/ negotiated ALPN: moqt-22
+test-client-1  | subscribe_namespace error: connection error: closed (source=session)
+test-client-1  | broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
+test-client-1  |   source: "session",
+test-client-1  |   streamErrorCode: null,
+test-client-1  |   code: 0,
+test-client-1  |   name: "WebTransportError",
+test-client-1  |   message: "connection error: closed",
+test-client-1  |   INDEX_SIZE_ERR: 1,
+test-client-1  |   DOMSTRING_SIZE_ERR: 2,
+test-client-1  |   HIERARCHY_REQUEST_ERR: 3,
+test-client-1  |   WRONG_DOCUMENT_ERR: 4,
+test-client-1  |   INVALID_CHARACTER_ERR: 5,
+test-client-1  |   NO_DATA_ALLOWED_ERR: 6,
+test-client-1  |   NO_MODIFICATION_ALLOWED_ERR: 7,
+test-client-1  |   NOT_FOUND_ERR: 8,
+test-client-1  |   NOT_SUPPORTED_ERR: 9,
+test-client-1  |   INUSE_ATTRIBUTE_ERR: 10,
+test-client-1  |   INVALID_STATE_ERR: 11,
+test-client-1  |   SYNTAX_ERR: 12,
+test-client-1  |   INVALID_MODIFICATION_ERR: 13,
+test-client-1  |   NAMESPACE_ERR: 14,
+test-client-1  |   INVALID_ACCESS_ERR: 15,
+test-client-1  |   VALIDATION_ERR: 16,
+test-client-1  |   TYPE_MISMATCH_ERR: 17,
+test-client-1  |   SECURITY_ERR: 18,
+test-client-1  |   NETWORK_ERR: 19,
+test-client-1  |   ABORT_ERR: 20,
+test-client-1  |   URL_MISMATCH_ERR: 21,
+test-client-1  |   QUOTA_EXCEEDED_ERR: 22,
+test-client-1  |   TIMEOUT_ERR: 23,
+test-client-1  |   INVALID_NODE_TYPE_ERR: 24,
+test-client-1  |   DATA_CLONE_ERR: 25,
+test-client-1  |   toString: [Function: toString],
+test-client-1  | }
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
+test-client-1  | https://relay:4443 connected via WebTransport
+test-client-1  | https://relay:4443 negotiated ALPN: moqt-22
+test-client-1  | peer SETUP options: vars=[0x8=1] bytes=[]
 test-client-1  | subscribe_namespace written: requestId=0
-test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/7d7dfaa3a08b274bb05b7b0496136eaf active=true
-test-client-1  | subscribe start: id=2 broadcast=moq-test/data-subgroup-basic/7d7dfaa3a08b274bb05b7b0496136eaf/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | subscribe written: id=2 broadcast=moq-test/data-subgroup-basic/7d7dfaa3a08b274bb05b7b0496136eaf/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | publish ok: broadcast=moq-test/data-subgroup-basic/7d7dfaa3a08b274bb05b7b0496136eaf/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | subscribe ok: id=2 broadcast=moq-test/data-subgroup-basic/7d7dfaa3a08b274bb05b7b0496136eaf/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | publish done: broadcast=moq-test/data-subgroup-basic/7d7dfaa3a08b274bb05b7b0496136eaf/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | subscribe close: id=2 broadcast=moq-test/data-subgroup-basic/7d7dfaa3a08b274bb05b7b0496136eaf/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
-test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/7d7dfaa3a08b274bb05b7b0496136eaf active=false
-relay-1        | [2026/12/22 16:22:03 793853] [report] |scid:a6a5b956ee8aef17|xqc_conn_destroy|000055D4D9200FF0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1071|first_send_delay:1319|conn_persist:791641|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-a6a5b956ee8aef17 p-172.18.0.3-47465-300d65bb977fe673|hsk_recv:969|close_recv:712709|close_send:712772|last_recv:712645|last_send:712772|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,38,35,33,135,0,354,i0,4,28,37,8,29,612,0,4,33,42,40004,30,712,0,4,24,33,4,28,611,0,4,18,4,39,612,4,35,40000,40,712,4,20,80,38,611,0-2,0-2,0-0,0-0,0-0,0-0,0-4066,0-9501,0-27,0-33,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:27|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
-relay-1        | [2026/12/22 16:22:03 846234] [report] |scid:7f5ad92e13202fe2|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956523719194|blkd:0|nblkd:0|hdr_b:2|hdr_e:11|bdy_b:47233|fin:47228|recv_end:47237|hrd_send:40|bdy_send:47277|fin_send:47331|fin_ack:47379|last_send:47364|last_recv:47370|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,1)#0-2-2-26-233-140-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:47331|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,73518,147037,0)|end_state:(0,17,0,0,110653,221307,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
-relay-1        | [2026/12/22 16:22:03 867280] [error] |scid:7f5ad92e13202fe2|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:03 867293] [error] |scid:7f5ad92e13202fe2|xqc_process_conn_close_frame|conn:000055D4D91F5D00|err:0x52e4a40fa8db|l-0.0.0.0-4443-7f5ad92e13202fe2 p-172.18.0.3-47131-aa3f4ad1e1bd5bbb|
-test-client-1  | subscribe_namespace error: session error: connection error: closed
-test-client-1  | broadcast discovery failed; broadcasts resolve on request only. 172 |         if (!this.#reader) {
-test-client-1  | 173 |             return false;
-test-client-1  | 174 |         }
-test-client-1  | 175 |         // Every read of this stream funnels through here, so decoding the peer's reset code
-test-client-1  | 176 |         // once is enough to keep the raw transport error out of every caller (and every app).
-test-client-1  | 177 |         const result = await this.#reader.read().catch((err) => {
-test-client-1  |                                                        ^
-test-client-1  | error: session error: connection error: closed
-test-client-1  |  code: "GenericFailure"
-test-client-1  | 
-test-client-1  |       at async #fill (/app/node_modules/@moq/net/stream.js:177:50)
-test-client-1  |       at async done (/app/node_modules/@moq/net/stream.js:343:29)
-test-client-1  |       at async <anonymous> (/app/node_modules/@moq/net/ietf/subscriber.js:278:58)
-test-client-1  | 
-relay-1        | [2026/12/22 16:22:03 947056] [report] |scid:7f5ad92e13202fe2|xqc_conn_destroy|000055D4D91F5D00|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1100|first_send_delay:1289|conn_persist:229117|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-7f5ad92e13202fe2 p-172.18.0.3-47131-aa3f4ad1e1bd5bbb|hsk_recv:857|close_recv:149341|close_send:149391|last_recv:149298|last_send:149391|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,72,125,122,212,0,1097,i0,4,23,32,4,120,48,0,4,34,43,40004,121,149,0,4,29,38,8,118,48,0,4,20,80,67,48,4,19,4,68,48,4,35,40000,69,149,0-2,0-2,0-0,0-0,0-0,0-0,0-5364,0-12977,0-24,0-122,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:24|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:6|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
-relay-1        | [2026/12/22 16:22:03 969576] [error] |scid:0ae2619a8fbbe337|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
-relay-1        | [2026/12/22 16:22:03 969587] [error] |scid:0ae2619a8fbbe337|xqc_process_conn_close_frame|conn:000055D4D919CB30|err:0x52e4a40fa8db|l-0.0.0.0-4443-0ae2619a8fbbe337 p-172.18.0.3-43532-7970b6cd297fd66f|
+test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/7e190da8413e2146a83a86625433aee8 active=true
+test-client-1  | subscribe start: id=2 broadcast=moq-test/data-subgroup-basic/7e190da8413e2146a83a86625433aee8/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe written: id=2 broadcast=moq-test/data-subgroup-basic/7e190da8413e2146a83a86625433aee8/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | publish ok: broadcast=moq-test/data-subgroup-basic/7e190da8413e2146a83a86625433aee8/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe ok: id=2 broadcast=moq-test/data-subgroup-basic/7e190da8413e2146a83a86625433aee8/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+relay-1        | [2026/12/23 16:04:19 407543] [report] |scid:cb9d8c222e4bed67|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041859321370|blkd:0|nblkd:0|hdr_b:3|hdr_e:12|bdy_b:5637|fin:5635|recv_end:5639|hrd_send:42|bdy_send:5669|fin_send:5720|fin_ack:5867|last_send:5720|last_recv:5864|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,1)#0-2-2-26-192-165-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:5720|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,80107,160214,0)|end_state:(0,17,0,0,101603,203206,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:19 409649] [report] |scid:84fe07c6d68c334b|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041858812134|blkd:0|nblkd:0|hdr_b:2|hdr_e:13|bdy_b:515015|fin:515015|recv_end:515017|hrd_send:48|bdy_send:515026|fin_send:515074|fin_ack:516973|last_send:542999|last_recv:516995|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,1)#0-2-2-26-192-343-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:515074|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,64141,128283,0)|end_state:(0,17,0,0,59393,118786,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:19 428491] [error] |scid:84fe07c6d68c334b|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/12/23 16:04:19 428503] [error] |scid:84fe07c6d68c334b|xqc_process_conn_close_frame|conn:00005560D54798C0|err:0x52e4a40fa8db|l-0.0.0.0-4443-84fe07c6d68c334b p-172.18.0.3-37196-2351aba8ba0aa9cd|
+relay-1        | [2026/12/23 16:04:19 428542] [error] |scid:cb9d8c222e4bed67|xqc_process_conn_close_frame|with err:0x52e4a40fa8db|
+relay-1        | [2026/12/23 16:04:19 428546] [error] |scid:cb9d8c222e4bed67|xqc_process_conn_close_frame|conn:00005560D54EC4A0|err:0x52e4a40fa8db|l-0.0.0.0-4443-cb9d8c222e4bed67 p-172.18.0.3-44331-9fd0385a207cee2b|
+test-client-1  | publish done: broadcast=moq-test/data-subgroup-basic/7e190da8413e2146a83a86625433aee8/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
+test-client-1  | subscribe close: id=2 broadcast=moq-test/data-subgroup-basic/7e190da8413e2146a83a86625433aee8/moq-test-00/0/0/0/2/4/5/64/32/2/1/1/0/-1/-1/0 track=track
 test-client-1  | ok 8 - data-subgroup-basic
 test-client-1  |   ---
-test-client-1  |   duration_ms: 254
+test-client-1  |   duration_ms: 111
 test-client-1  |   test_spec_revision: 2
 test-client-1  |   ...
-relay-1        | [2026/12/22 16:22:04 030099] [report] |scid:0ae2619a8fbbe337|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:-1542477605|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:249|snd_hdr_sz:30|create:1797956523723404|blkd:0|nblkd:0|hdr_b:2|hdr_e:9|bdy_b:144228|fin:144222|recv_end:144234|hrd_send:33|bdy_send:144286|fin_send:144399|fin_ack:144524|last_send:246228|last_recv:246123|mp_state:0|path_info:(1,0,0/0/0/a/0,26,233,0,0,0)#0-2-2-26-233-2834-2|comp_hdr_s:22|comp_hdr_r:221|fst_fin_snd:144399|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,112598,225196,0)|end_state:(0,18,0,0,5597,11194,3)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+test-client-1  | subscribe_namespace error: connection error: closed (source=session)
+test-client-1  | announced: broadcast=moq-test/data-subgroup-basic/7e190da8413e2146a83a86625433aee8 active=false
+test-client-1  | broadcast discovery failed; broadcasts resolve on request only. WebTransportError {
+test-client-1  |   source: "session",
+test-client-1  |   streamErrorCode: null,
+test-client-1  |   code: 0,
+test-client-1  |   name: "WebTransportError",
+test-client-1  |   message: "connection error: closed",
+test-client-1  |   INDEX_SIZE_ERR: 1,
+test-client-1  |   DOMSTRING_SIZE_ERR: 2,
+test-client-1  |   HIERARCHY_REQUEST_ERR: 3,
+test-client-1  |   WRONG_DOCUMENT_ERR: 4,
+test-client-1  |   INVALID_CHARACTER_ERR: 5,
+test-client-1  |   NO_DATA_ALLOWED_ERR: 6,
+test-client-1  |   NO_MODIFICATION_ALLOWED_ERR: 7,
+test-client-1  |   NOT_FOUND_ERR: 8,
+test-client-1  |   NOT_SUPPORTED_ERR: 9,
+test-client-1  |   INUSE_ATTRIBUTE_ERR: 10,
+test-client-1  |   INVALID_STATE_ERR: 11,
+test-client-1  |   SYNTAX_ERR: 12,
+test-client-1  |   INVALID_MODIFICATION_ERR: 13,
+test-client-1  |   NAMESPACE_ERR: 14,
+test-client-1  |   INVALID_ACCESS_ERR: 15,
+test-client-1  |   VALIDATION_ERR: 16,
+test-client-1  |   TYPE_MISMATCH_ERR: 17,
+test-client-1  |   SECURITY_ERR: 18,
+test-client-1  |   NETWORK_ERR: 19,
+test-client-1  |   ABORT_ERR: 20,
+test-client-1  |   URL_MISMATCH_ERR: 21,
+test-client-1  |   QUOTA_EXCEEDED_ERR: 22,
+test-client-1  |   TIMEOUT_ERR: 23,
+test-client-1  |   INVALID_NODE_TYPE_ERR: 24,
+test-client-1  |   DATA_CLONE_ERR: 25,
+test-client-1  |   toString: [Function: toString],
+test-client-1  | }
+relay-1        | [2026/12/23 16:04:19 507421] [report] |scid:cb9d8c222e4bed67|xqc_conn_destroy|00005560D54EC4A0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1081|first_send_delay:1274|conn_persist:187288|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-cb9d8c222e4bed67 p-172.18.0.3-44331-9fd0385a207cee2b|hsk_recv:1015|close_recv:108409|close_send:108424|last_recv:108401|last_send:108424|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,31,26,24,125,0,306,i0,4,22,31,4,21,7,0,4,33,42,40004,22,108,0,4,22,31,4,20,7,0,4,35,40000,24,108,4,19,10,22,6,4,20,80,23,6,0-2,0-2,0-0,0-0,0-0,0-0,0-3812,0-9168,0-24,0-24,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:24|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
+relay-1        | [2026/12/23 16:04:19 509633] [report] |scid:84fe07c6d68c334b|xqc_conn_destroy|00005560D54798C0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:1329|first_send_delay:1563|conn_persist:699022|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-84fe07c6d68c334b p-172.18.0.3-37196-2351aba8ba0aa9cd|hsk_recv:1007|close_recv:617880|close_send:617910|last_recv:617869|last_send:617910|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,37,29,26,97,0,348,i0,4,28,37,8,23,518,0,4,33,42,40004,24,617,0,4,36,45,c,22,518,0,4,35,40000,32,617,4,18,4,30,518,4,19,4,31,544,0-2,0-2,0-0,0-0,0-0,0-0,0-3988,0-9288,0-27,0-26,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:27|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:1|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
+relay-1        | [2026/12/23 16:04:19 518013] [report] |scid:e335219fc2971e13|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041859329638|blkd:0|nblkd:0|hdr_b:2|hdr_e:10|bdy_b:109142|fin:109138|recv_end:109147|hrd_send:38|bdy_send:109175|fin_send:109199|fin_ack:109313|last_send:109199|last_recv:109307|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,0)#0-2-2-26-192-195-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:109199|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,53801,107603,0)|end_state:(0,17,0,0,81622,163244,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
+relay-1        | [2026/12/23 16:04:19 518042] [report] |scid:8e22498d424db35d|xqc_h3_request_destroy|stream_id:0|close_msg:finished|err:0|rcvd_bdy_sz:7|snd_bdy_sz:0|rcvd_hdr_sz:209|snd_hdr_sz:30|create:1798041859332456|blkd:0|nblkd:0|hdr_b:1|hdr_e:7|bdy_b:106522|fin:106521|recv_end:106524|hrd_send:26|bdy_send:106537|fin_send:106586|fin_ack:106735|last_send:106828|last_recv:106812|mp_state:0|path_info:(1,0,0/0/0/a/0,26,192,0,0,0)#0-2-2-26-192-84-2|comp_hdr_s:22|comp_hdr_r:180|fst_fin_snd:106586|sched_blk:0|sched_blk_time:0|cwnd_blk:0|cwnd_blk_time:0|pacing_blk:0|pacing_blk_time:0|begin_state:(0,16,0,0,96997,193994,0)|end_state:(0,18,0,0,223524,447048,0)|is_fec_protected:0|fec_reco_pkt_cnt:0|fec_block_size_mode:0|fst_rpr_ts:0|last_rpr_ts:0|fec_fin_delay:0|external_stream_info:{}|fastpath:0|
 [Ktest-client-1 exited with code 0
  Compose Stopping Aborting on container exit...
  Container runner-upstream-test-client-1 Stopping 
  Container runner-upstream-test-client-1 Stopped 
  Container runner-upstream-relay-1 Stopping 
-relay-1        | [2026/12/22 16:22:04 091846] [report] |scid:0ae2619a8fbbe337|xqc_conn_destroy|000055D4D919CB30|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:896|first_send_delay:1065|conn_persist:369481|keyupdate_cnt:0|err:0x52e4a40fa8db|close_msg:remote error|l-0.0.0.0-4443-0ae2619a8fbbe337 p-172.18.0.3-43532-7970b6cd297fd66f|hsk_recv:667|close_recv:247211|close_send:247267|last_recv:247162|last_send:247267|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,55,44,41,809,0,502,i0,4,29,38,8,38,145,0,4,33,42,40004,39,247,0,4,22,31,4,37,145,0,4,35,40000,51,247,4,20,80,49,145,4,18,4,50,145,0-2,0-2,0-0,0-0,0-0,0-2,0-5314,0-9882,0-43,0-41,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:43|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:6|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
+relay-1        | [2026/12/23 16:04:19 582791] [report] |scid:8e22498d424db35d|xqc_conn_destroy|00005560D54DD1B0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:843|first_send_delay:1004|conn_persist:251318|keyupdate_cnt:0|err:0x0|close_msg:local close|l-0.0.0.0-4443-8e22498d424db35d p-172.18.0.3-42845-0595fe85f5dfc79f|hsk_recv:602|close_recv:0|close_send:251294|last_recv:107795|last_send:251294|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,58,39,36,772,0,479,i0,4,36,45,84,31,107,0,4,22,31,4,32,107,0,4,29,38,8,33,107,0,4,28,40000,56,251,4,20,80,54,107,4,18,4,55,107,0-2,0-2,0-0,0-0,0-0,0-0,0-5380,0-9734,0-49,0-36,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:49|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:5|cli_bidi_s:3|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:3|
+relay-1        | [2026/12/23 16:04:19 582923] [report] |scid:e335219fc2971e13|xqc_conn_destroy|00005560D543B0C0|has_0rtt:0|0rtt_accept:0|token_ok:0|handshake_time:992|first_send_delay:1270|conn_persist:254524|keyupdate_cnt:0|err:0x0|close_msg:local close|l-0.0.0.0-4443-e335219fc2971e13 p-172.18.0.3-54081-5edb6590c06aaaa4|hsk_recv:893|close_recv:0|close_send:254318|last_recv:110546|last_send:254318|mp_enable:0|create:1|validated:1|active:1|path_info:0/0/0/a/0,1,1,1,0,0,0,0,0,0,0,53,71,70,211,0,1014,i0,4,36,45,84,67,110,0,4,22,31,4,68,110,0,4,35,44,c,66,109,0,4,20,80,46,110,4,28,40000,47,254,4,19,10,45,110,0-2,0-2,0-0,0-0,0-0,0-0,0-4670,0-11185,0-23,0-70,0-0,0-0,0-0,0-0,0-0,0-0,0-0,0-0|alpn:h3|rebind_count:0|rebind_valid:0|rtx_pkt:0|tlp_pkt:0|snd_pkt:23|spurious_loss:0|detected_loss:0|max_pto:0|finished_streams:6|cli_bidi_s:2|svr_bidi_s:0|fec_exist:0|fec_ensch:NO_FEC|fec_desch:NO_FEC|fec_neg_fail:0|fec_mp_mode:NO_FEC|send_fec_pkts:0|recovered_fec_num:0|max_po_size:1200|max_probing_size:1420|ppo_size:1420|ext_conn_info:{"common": "0,0,0,0,0",}|max_acked_po_size:1200|enable_pmtud:0|avg_closed_time:0|passive_bidi_s_max:2|
 relay-1        | profiling:/src:Cannot create directory
 relay-1        | profiling:/src/build/validation/CMakeFiles/xquic-static.dir/src/common/utils/huffman/xqc_huffman.c.gcda:Skip
 relay-1        | profiling:/src:Cannot create directory
