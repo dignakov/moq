@@ -1,21 +1,13 @@
-publishing smoke-js-web-4269-19933.hang (fake camera, vite) to https://us-west-2.relay.quicr.org:33437/relay
-[page] audio encoder delay opus 48000 312 samples
-[page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
+publishing smoke-js-web-4248-6974.hang (fake camera, vite) to https://us-west-2.relay.quicr.org:33437/relay
 [page] negotiated protocol: moqt-18
 [page] https://us-west-2.relay.quicr.org:33437 connected via WebTransport
 [page] https://us-west-2.relay.quicr.org:33437 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[0xf1:22B]
-[page] publish ok: broadcast=smoke-js-web-4269-19933.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4269-19933.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4269-19933.hang track=audio
-[page] error processing bidi stream Stream: remote error: 0
-    at rn (http://localhost:32975/assets/index-BO2Aadc3.js:3:12400)
-    at http://localhost:32975/assets/index-BO2Aadc3.js:3:36460
-    at async e.write (http://localhost:32975/assets/index-BO2Aadc3.js:3:36421)
-    at async k9 (http://localhost:32975/assets/index-BO2Aadc3.js:3:566354)
-    at async #y (http://localhost:32975/assets/connection-CIa_bQtf.js:1:47508)
-    at async #v (http://localhost:32975/assets/connection-CIa_bQtf.js:1:45198)
-    at async e.serve (http://localhost:32975/assets/connection-CIa_bQtf.js:1:40474)
-    at async #g (http://localhost:32975/assets/connection-CIa_bQtf.js:1:127939)
-[page] publish done: broadcast=smoke-js-web-4269-19933.hang track=audio
-[page] publish done: broadcast=smoke-js-web-4269-19933.hang track=catalog.json
+[page] audio encoder delay opus 48000 312 samples
+[page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
+[page] publish ok: broadcast=smoke-js-web-4248-6974.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4248-6974.hang track=audio
+[page] publish ok: broadcast=smoke-js-web-4248-6974.hang track=video
+[page] publish done: broadcast=smoke-js-web-4248-6974.hang track=video
+[page] publish done: broadcast=smoke-js-web-4248-6974.hang track=audio
+[page] publish done: broadcast=smoke-js-web-4248-6974.hang track=catalog.json
