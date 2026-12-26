@@ -3,13 +3,13 @@
 [page] negotiated protocol: moq-lite-06
 [page] https://34-72-6-160.sslip.io:443 connected via WebTransport
 [page] https://34-72-6-160.sslip.io:443 negotiated ALPN: moq-lite-06
-[page] announced: prefix=smoke-rust-4248-1496.hang
+[page] announced: prefix=smoke-rust-4037-17900.hang
 [page] announce: prefix=
-[page] announced: broadcast=smoke-rust-4248-1496.hang active=true identity=6bb5258e16c3bbac461961d8f699bbca
-[page] subscribe start: id=0 broadcast=smoke-rust-4248-1496.hang track=catalog.json
-[page] subscribe ok: id=0 broadcast=smoke-rust-4248-1496.hang track=catalog.json
-[page] received catalog hang smoke-rust-4248-1496.hang {video: Object, sync: Object}
-[page] subscribe start: id=1 broadcast=smoke-rust-4248-1496.hang track=0.avc3
-[page] subscribe ok: id=1 broadcast=smoke-rust-4248-1496.hang track=0.avc3
-[page] subscribe update: id=1 broadcast=smoke-rust-4248-1496.hang track=0.avc3
-decoded 30 frames from smoke-rust-4248-1496.hang (vite)
+[page] announced: broadcast=smoke-rust-4037-17900.hang active=true identity=31c6cbc97123f3d1e2f7e7fd314efa09
+[page] subscribe start: id=0 broadcast=smoke-rust-4037-17900.hang track=catalog.json
+[page] subscribe ok: id=0 broadcast=smoke-rust-4037-17900.hang track=catalog.json
+[page] received catalog hang smoke-rust-4037-17900.hang {video: Object, sync: Object}
+[page] subscribe start: id=1 broadcast=smoke-rust-4037-17900.hang track=0.avc3
+[page] subscribe ok: id=1 broadcast=smoke-rust-4037-17900.hang track=0.avc3
+[page] subscribe update: id=1 broadcast=smoke-rust-4037-17900.hang track=0.avc3
+decoded 28 frames from smoke-rust-4037-17900.hang (vite)
