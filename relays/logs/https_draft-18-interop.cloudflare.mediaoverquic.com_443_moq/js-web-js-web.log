@@ -5,17 +5,14 @@
 [page] https://draft-18-interop.cloudflare.mediaoverquic.com:443 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-js-web-4244-10656.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-js-web-4244-10656.hang track=catalog.json
-[page] subscribe written: id=2 broadcast=smoke-js-web-4244-10656.hang track=catalog.json
-[page] subscribe ok: id=2 broadcast=smoke-js-web-4244-10656.hang track=catalog.json
-[page] received catalog hang smoke-js-web-4244-10656.hang {video: Object, audio: Object, sync: Object}
-[page] subscribe start: id=4 broadcast=smoke-js-web-4244-10656.hang track=audio
-[page] subscribe start: id=6 broadcast=smoke-js-web-4244-10656.hang track=video
-[page] subscribe written: id=4 broadcast=smoke-js-web-4244-10656.hang track=audio
-[page] subscribe written: id=6 broadcast=smoke-js-web-4244-10656.hang track=video
-[page] subscribe ok: id=4 broadcast=smoke-js-web-4244-10656.hang track=audio
-[page] subscribe ok: id=6 broadcast=smoke-js-web-4244-10656.hang track=video
-[page] joining fetch: id=8 group=591600
-[page] join head: group=591600 objects=200501
-decoded 9 frames from smoke-js-web-4244-10656.hang (vite)
+[page] announced: broadcast=smoke-js-web-4253-474.hang active=true
+[page] announced: broadcast=smoke-js-web-4253-474.hang active=false
+[page] announced: broadcast=smoke-js-web-4253-474.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-js-web-4253-474.hang track=catalog.json
+[page] announced: broadcast=smoke-js-web-4253-474.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-js-web-4253-474.hang track=catalog.json error=broadcast identity retired
+[page] announced: broadcast=smoke-js-web-4253-474.hang active=true
+[page] subscribe start: id=4 broadcast=smoke-js-web-4253-474.hang track=catalog.json
+[page] announced: broadcast=smoke-js-web-4253-474.hang active=false
+[page] subscribe error: id=4 broadcast=smoke-js-web-4253-474.hang track=catalog.json error=broadcast identity retired
+decoded 0 frames from smoke-js-web-4253-474.hang (vite)
