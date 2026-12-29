@@ -1,7 +1,7 @@
 [
   {
-    "generated": "2026-12-28T18:39:24Z",
-    "run_url": "https://github.com/dignakov/moq/actions/runs/52357130767",
+    "generated": "2026-12-29T16:53:59Z",
+    "run_url": "https://github.com/dignakov/moq/actions/runs/52559857447",
     "endpoints": {
       "moqt://aiomoqt-relay.marzresearch.net:4443": {
         "ok": true,

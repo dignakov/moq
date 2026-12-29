@@ -1,11 +1,13 @@
-[2m2026-12-28T18:31:24.839279Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675836211 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
-[2m2026-12-28T18:31:24.839379Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m7040751307159683
-[2m2026-12-28T18:31:24.842932Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2026-12-28T18:31:24.842948Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2026-12-28T18:31:24.844648Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m66414f838cbe4c7d5af6ec248bdf7d22
-[2m2026-12-28T18:31:24.844821Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com
-[2m2026-12-28T18:31:25.152896Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-28T18:31:25.152931Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com [3mtransport[0m[2m=[0mwebtransport
-[2m2026-12-28T18:31:40.379921Z[0m [33m WARN[0m [2mmoq::follow[0m[2m:[0m catalog not served, waiting for the next identity [3merr[0m[2m=[0mmoq: unroutable [3mpath[0m[2m=[0msmoke-rust-4253-30929.hang [3mformat[0m[2m=[0mHang
-[2m2026-12-28T18:31:40.379983Z[0m [32m INFO[0m [2mmoq::follow[0m[2m:[0m offline, waiting for it to return [3mpath[0m[2m=[0msmoke-rust-4253-30929.hang
-[2m2026-12-28T18:31:54.836052Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
+[2m2026-12-29T16:46:05.666096Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675835801 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
+[2m2026-12-29T16:46:05.666176Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m7650201277077735
+[2m2026-12-29T16:46:05.672645Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2026-12-29T16:46:05.672660Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2026-12-29T16:46:05.672905Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0mcf071973cb4525b696ab1e619593d2ff
+[2m2026-12-29T16:46:05.673244Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com
+[2m2026-12-29T16:46:05.884627Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-29T16:46:05.884659Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com [3mtransport[0m[2m=[0mwebtransport
+[2m2026-12-29T16:46:06.052477Z[0m [33m WARN[0m [2mmoq::follow[0m[2m:[0m catalog not served, waiting for the next identity [3merr[0m[2m=[0mmoq: unroutable [3mpath[0m[2m=[0msmoke-rust-4040-24534.hang [3mformat[0m[2m=[0mHang
+[2m2026-12-29T16:46:06.052536Z[0m [32m INFO[0m [2mmoq::follow[0m[2m:[0m offline, waiting for it to return [3mpath[0m[2m=[0msmoke-rust-4040-24534.hang
+[2m2026-12-29T16:46:21.165590Z[0m [33m WARN[0m [2mmoq::follow[0m[2m:[0m catalog not served, waiting for the next identity [3merr[0m[2m=[0mmoq: unroutable [3mpath[0m[2m=[0msmoke-rust-4040-24534.hang [3mformat[0m[2m=[0mHang
+[2m2026-12-29T16:46:21.165658Z[0m [32m INFO[0m [2mmoq::follow[0m[2m:[0m offline, waiting for it to return [3mpath[0m[2m=[0msmoke-rust-4040-24534.hang
+[2m2026-12-29T16:46:35.661736Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation

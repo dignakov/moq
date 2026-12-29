@@ -5,10 +5,10 @@
 [page] https://draft-18-interop.cloudflare.mediaoverquic.com:443 negotiated ALPN: moqt-18
 [page] peer SETUP options: vars=[] bytes=[]
 [page] subscribe_namespace written: requestId=0
-[page] announced: broadcast=smoke-rust-4253-30929.hang active=true
-[page] announced: broadcast=smoke-rust-4253-30929.hang active=false
-[page] announced: broadcast=smoke-rust-4253-30929.hang active=true
-[page] subscribe start: id=2 broadcast=smoke-rust-4253-30929.hang track=catalog.json
-[page] announced: broadcast=smoke-rust-4253-30929.hang active=false
-[page] subscribe error: id=2 broadcast=smoke-rust-4253-30929.hang track=catalog.json error=broadcast identity retired
-decoded 0 frames from smoke-rust-4253-30929.hang (vite)
+[page] announced: broadcast=smoke-rust-4040-24534.hang active=true
+[page] announced: broadcast=smoke-rust-4040-24534.hang active=false
+[page] announced: broadcast=smoke-rust-4040-24534.hang active=true
+[page] subscribe start: id=2 broadcast=smoke-rust-4040-24534.hang track=catalog.json
+[page] announced: broadcast=smoke-rust-4040-24534.hang active=false
+[page] subscribe error: id=2 broadcast=smoke-rust-4040-24534.hang track=catalog.json error=broadcast identity retired
+decoded 0 frames from smoke-rust-4040-24534.hang (vite)
