@@ -1,1 +1,1 @@
-error: no transport connected: connection error: the cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798645919 (UNIX), but certificate is not valid after 1798130728 (515191 seconds ago)
+error: no transport connected: connection error: the cryptographic handshake failed: error 45: invalid peer certificate: certificate expired: verification time 1798733713 (UNIX), but certificate is not valid after 1798130728 (602985 seconds ago)

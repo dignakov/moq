@@ -3,16 +3,16 @@ https://moq-relay.red5.net:4433 negotiated ALPN: moqt-22
 peer SETUP options: vars=[] bytes=[]
 connected version=moq-transport-22
 subscribe_namespace written: requestId=0
-announced: broadcast=smoke-rust-4054-8681.hang active=true
-subscribe start: id=2 broadcast=smoke-rust-4054-8681.hang track=catalog.json
-subscribe written: id=2 broadcast=smoke-rust-4054-8681.hang track=catalog.json
-subscribe ok: id=2 broadcast=smoke-rust-4054-8681.hang track=catalog.json
-subscribe start: id=4 broadcast=smoke-rust-4054-8681.hang track=0.avc3
-join head: group=10332 objects=1
-subscribe written: id=4 broadcast=smoke-rust-4054-8681.hang track=0.avc3
-subscribe ok: id=4 broadcast=smoke-rust-4054-8681.hang track=0.avc3
-received 6709 bytes from smoke-rust-4054-8681.hang
-join head: group=65095 objects=252231
-announced: broadcast=smoke-rust-4054-8681.hang active=false
-subscribe error: id=2 broadcast=smoke-rust-4054-8681.hang track=catalog.json error=remote error: 0
-subscribe error: id=4 broadcast=smoke-rust-4054-8681.hang track=0.avc3 error=remote error: 0
+announced: broadcast=smoke-rust-4044-14551.hang active=true
+subscribe start: id=2 broadcast=smoke-rust-4044-14551.hang track=catalog.json
+subscribe written: id=2 broadcast=smoke-rust-4044-14551.hang track=catalog.json
+subscribe ok: id=2 broadcast=smoke-rust-4044-14551.hang track=catalog.json
+subscribe start: id=4 broadcast=smoke-rust-4044-14551.hang track=0.avc3
+join head: group=10346 objects=1
+subscribe written: id=4 broadcast=smoke-rust-4044-14551.hang track=0.avc3
+subscribe ok: id=4 broadcast=smoke-rust-4044-14551.hang track=0.avc3
+received 6709 bytes from smoke-rust-4044-14551.hang
+subscribe error: id=4 broadcast=smoke-rust-4044-14551.hang track=0.avc3 error=remote error: 0
+subscribe error: id=2 broadcast=smoke-rust-4044-14551.hang track=catalog.json error=remote error: 0
+dropping a group with no head: alias=7 group=66241 start=187402
+announced: broadcast=smoke-rust-4044-14551.hang active=false
