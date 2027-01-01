@@ -564,8 +564,8 @@
       "classification": "ahead",
       "mode": "docker",
       "target": "ghcr.io/englishm/moq-interop-runner-quiche-moq-relay:latest",
-      "status": "pass",
-      "exit_code": 0,
+      "status": "fail",
+      "exit_code": 2,
       "negotiated_versions": []
     },
     {
@@ -702,5 +702,5 @@
     }
   ],
   "target_version": "draft-18",
-  "timestamp": "2026-12-31T16:29:48Z"
+  "timestamp": "2027-01-01T17:02:09Z"
 }
