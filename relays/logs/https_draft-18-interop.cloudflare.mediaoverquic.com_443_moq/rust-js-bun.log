@@ -1,10 +1,1 @@
-https://draft-18-interop.cloudflare.mediaoverquic.com:443 connected via WebTransport
-https://draft-18-interop.cloudflare.mediaoverquic.com:443 negotiated ALPN: moqt-18
-peer SETUP options: vars=[] bytes=[]
-connected version=moq-transport-18
-subscribe_namespace written: requestId=0
-announced: broadcast=smoke-rust-4044-17761.hang active=true
-subscribe start: id=2 broadcast=smoke-rust-4044-17761.hang track=catalog.json
-announced: broadcast=smoke-rust-4044-17761.hang active=false
-subscribe error: id=2 broadcast=smoke-rust-4044-17761.hang track=catalog.json error=broadcast identity retired
-error: track request catalog.json dropped before acceptance
+error: no transport connected: connection error: aborted by peer: the server refused to accept a new connection
