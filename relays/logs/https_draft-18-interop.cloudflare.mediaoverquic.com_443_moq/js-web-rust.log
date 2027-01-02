@@ -1,11 +1,11 @@
-[2m2027-01-01T16:42:38.949039Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675939840 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
-[2m2027-01-01T16:42:38.949185Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m4079732365664706
-[2m2027-01-01T16:42:38.959996Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
-[2m2027-01-01T16:42:38.960023Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
-[2m2027-01-01T16:42:38.963931Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m58301f83a1388d77923f5e85bf9910f6
-[2m2027-01-01T16:42:38.964102Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com
-[2m2027-01-01T16:42:39.155720Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
-[2m2027-01-01T16:42:39.155753Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com [3mtransport[0m[2m=[0mwebtransport
-[2m2027-01-01T16:42:45.613773Z[0m [33m WARN[0m [2mmoq::follow[0m[2m:[0m catalog not served, waiting for the next identity [3merr[0m[2m=[0mmoq: unroutable [3mpath[0m[2m=[0msmoke-js-web-4198-21435.hang [3mformat[0m[2m=[0mHang
-[2m2027-01-01T16:42:45.613833Z[0m [32m INFO[0m [2mmoq::follow[0m[2m:[0m offline, waiting for it to return [3mpath[0m[2m=[0msmoke-js-web-4198-21435.hang
-[2m2027-01-01T16:43:08.944192Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation
+[2m2027-01-02T15:29:18.413083Z[0m [32m INFO[0m [2mmoq_relay::cache[0m[2m:[0m cache governor enabled [3mcapacity[0m[2m=[0mNone [3mheadroom[0m[2m=[0m1675939020 [3mpressure[0m[2m=[0m["/sys/fs/cgroup/system.slice/hosted-compute-agent.service/memory.pressure", "/proc/pressure/memory"]
+[2m2027-01-02T15:29:18.413191Z[0m [32m INFO[0m [2mmoq_relay::cluster[0m[2m:[0m cluster initialized [3mhop_id[0m[2m=[0m6283353908799853
+[2m2027-01-02T15:29:18.416213Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP receive buffer is smaller than requested; raise `net.core.rmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m1048576
+[2m2027-01-02T15:29:18.416227Z[0m [33m WARN[0m [2mkuic_sock::bind[0m[2m:[0m UDP send buffer is smaller than requested; raise `net.core.wmem_max` or expect packet loss under load [3mwanted[0m[2m=[0m8388608 [3mgranted[0m[2m=[0m4194304
+[2m2027-01-02T15:29:18.417420Z[0m [32m INFO[0m [2mmoq[0m[2m:[0m publisher identity [3midentity[0m[2m=[0m2e09459f7da174020ba291d6109f906c
+[2m2027-01-02T15:29:18.417562Z[0m [32m INFO[0m [2mmoq_net::reconnect[0m[2m:[0m connecting [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com
+[2m2027-01-02T15:29:18.597691Z[0m [32m INFO[0m [2mmoq_tokio::client[0m[2m:[0m connected [3mversion[0m[2m=[0mmoq-transport-18 [3mtransport[0m[2m=[0mwebtransport
+[2m2027-01-02T15:29:18.597735Z[0m [32m INFO[0m [2mmoq_tokio::connection[0m[2m:[0m connected [3mpeer[0m[2m=[0mhttps://draft-18-interop.cloudflare.mediaoverquic.com [3mtransport[0m[2m=[0mwebtransport
+[2m2027-01-02T15:29:34.665575Z[0m [33m WARN[0m [2mmoq::follow[0m[2m:[0m catalog not served, waiting for the next identity [3merr[0m[2m=[0mmoq: unroutable [3mpath[0m[2m=[0msmoke-js-web-4047-13733.hang [3mformat[0m[2m=[0mHang
+[2m2027-01-02T15:29:34.665637Z[0m [32m INFO[0m [2mmoq::follow[0m[2m:[0m offline, waiting for it to return [3mpath[0m[2m=[0msmoke-js-web-4047-13733.hang
+[2m2027-01-02T15:29:48.412060Z[0m [33m WARN[0m [2mmoq_net::ietf::session[0m[2m:[0m session error [3merr[0m[2m=[0mprotocol violation

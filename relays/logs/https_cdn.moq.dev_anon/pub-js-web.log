@@ -1,32 +1,31 @@
-publishing smoke-js-web-4198-26052.hang (fake camera, vite) to https://cdn.moq.dev/anon
+publishing smoke-js-web-4047-12508.hang (fake camera, vite) to https://cdn.moq.dev/anon
 [page] negotiated protocol: moq-lite-07
 [page] https://cdn.moq.dev:443 connected via WebTransport
 [page] https://cdn.moq.dev:443 negotiated ALPN: moq-lite-07
 [page] audio encoder delay opus 48000 312 samples
 [page] encoding audio {codec: opus, sampleRate: 48000, numberOfChannels: 2, bitrate: 64000, opus: Object}
-[page] announce: broadcast=smoke-js-web-4198-26052.hang active=true identity=88903739021a74215db4edbdf75cb15a
-[page] track info: broadcast=smoke-js-web-4198-26052.hang track=catalog.json
-[page] publish ok: broadcast=smoke-js-web-4198-26052.hang track=catalog.json
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=catalog.json
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=catalog.json
-[page] track info: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] publish ok: broadcast=smoke-js-web-4198-26052.hang track=audio
-[page] track info: broadcast=smoke-js-web-4198-26052.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=audio
-[page] subscribe update: broadcast=smoke-js-web-4198-26052.hang track=video
-[page] publish cancelled: broadcast=smoke-js-web-4198-26052.hang track=audio
-[page] publish error: broadcast=smoke-js-web-4198-26052.hang track=video error=The stream was aborted by the remote server
+[page] announce: broadcast=smoke-js-web-4047-12508.hang active=true identity=97970d62c46294afea2cdcaebed7e48d
+[page] publish ok: broadcast=smoke-js-web-4047-12508.hang track=catalog.json
+[page] track info: broadcast=smoke-js-web-4047-12508.hang track=catalog.json
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=catalog.json
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=catalog.json
+[page] publish ok: broadcast=smoke-js-web-4047-12508.hang track=video
+[page] track info: broadcast=smoke-js-web-4047-12508.hang track=video
+[page] publish ok: broadcast=smoke-js-web-4047-12508.hang track=audio
+[page] track info: broadcast=smoke-js-web-4047-12508.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=video
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=audio
+[page] subscribe update: broadcast=smoke-js-web-4047-12508.hang track=video
+[page] publish cancelled: broadcast=smoke-js-web-4047-12508.hang track=audio
+[page] publish error: broadcast=smoke-js-web-4047-12508.hang track=video error=The stream was aborted by the remote server
